@@ -88,7 +88,7 @@
           <li>
             <a class="nav-group" href="#research" data-i18n="groups.research">Research</a>
             <ul>
-              <li><a href="#article" data-i18n="rail.article">The energy transition paradox</a></li>
+              <li><a href="#alphaearth" data-i18n="rail.alphaearth">Satellite AI for solar siting</a></li><li><a href="#article" data-i18n="rail.article">The energy transition paradox</a></li>
               <li><a href="#hydrogen" data-i18n="more.h2.title">Hydrogen for general-aviation airports</a></li>
               <li><a href="#ultrasound" data-i18n="more.us.title">Training data for cardiac view classification</a></li>
             </ul>
@@ -125,6 +125,52 @@
 </header>
 
 <!-- .page: on wide screens a two-column grid, the rail and the page body. -->
+<!-- ================================================================
+     Hero: full-bleed photo (the Level 1 flight), text on the sky.
+     Below 760 px the photo sits above the text instead of behind it.
+     ================================================================ -->
+<section class="hero" id="top" aria-labelledby="hero-name">
+  <div class="hero-media">
+    <img src="assets/img/bands/hero-launch.jpg"
+         srcset="assets/img/bands/hero-launch-1200.jpg 1200w, assets/img/bands/hero-launch.jpg 2400w"
+         sizes="100vw" width="2400" height="2028" fetchpriority="high"
+         alt="My yellow and black Level 1 rocket climbing on its certification flight, above a line of trees."
+         data-i18n-attrs="alt:hero.photoAlt">
+  </div>
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <h1 class="hero-name" id="hero-name">Aboud Beroual</h1>
+      <p class="hero-line" data-i18n="hero.line"><span>Aerospace engineering student.</span> <span>I build software and flight hardware.</span></p>
+      <p class="hero-sub" data-i18n="hero.sub">Concordia University, Montreal. Class of 2028.</p>
+      <p class="actions">
+        <a class="btn" data-ico="download" href="assets/Aboud_Beroual_Resume.pdf" data-i18n="hero.resume">Resume (PDF)</a>
+        <a data-ico="github" href="https://github.com/abboudberoual" rel="me">GitHub</a>
+        <a data-ico="linkedin" href="https://www.linkedin.com/in/aboudberoual/" rel="me">LinkedIn</a>
+        <a data-ico="mail" href="mailto:abboudberoual@gmail.com">abboudberoual@gmail.com</a>
+      </p>
+      <div class="now">
+        <h2 class="now-h" data-i18n="hero.now">Now</h2>
+        <ul>
+          <li><b data-i18n="hero.now2org">Canadian Space Agency</b> <span data-i18n="hero.now2">Program Integration Intern</span></li>
+          <li><b>Space Concordia</b> <span data-i18n="hero.now3">Structures and payload liaison, Solid Rocketry</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Key figures: real numbers only, each also stated in its project. -->
+<section class="keyfigs" aria-label="Key figures" data-i18n-attrs="aria-label:kf.label">
+  <div class="wrap">
+    <dl>
+      <div><dd data-i18n="kf.n1">75%+</dd><dt data-i18n="kf.l1">less contract review time with the tool I built at the Canadian Space Agency</dt></div>
+      <div><dd data-i18n="kf.n2">2,100 ft</dd><dt data-i18n="kf.l2">Level 1 high-power rocket certification flight</dt></div>
+      <div><dd data-i18n="kf.n3">3,500+</dd><dt data-i18n="kf.l3">cardiac ultrasound images classified to train an AI model</dt></div>
+      <div><dd data-i18n="kf.n4">3,472</dd><dt data-i18n="kf.l4">US solar farms used to test Google DeepMind’s satellite AI</dt></div>
+    </dl>
+  </div>
+</section>
+
 <div class="page">
 
 <!-- ================================================================
@@ -156,7 +202,7 @@
     <li>
       <a class="nav-group" href="#research" data-i18n="groups.research">Research</a>
       <ul>
-        <li><a href="#article" data-i18n="rail.article">The energy transition paradox</a></li>
+        <li><a href="#alphaearth" data-i18n="rail.alphaearth">Satellite AI for solar siting</a></li><li><a href="#article" data-i18n="rail.article">The energy transition paradox</a></li>
         <li><a href="#hydrogen" data-i18n="more.h2.title">Hydrogen for general-aviation airports</a></li>
         <li><a href="#ultrasound" data-i18n="more.us.title">Training data for cardiac view classification</a></li>
       </ul>
@@ -172,43 +218,8 @@
 </nav>
 
 <div class="page-body">
-<main id="top">
+<main id="main">
 
-<!-- ================================================================
-     Hero
-     ================================================================ -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <h1 class="hero-name">Aboud Beroual</h1>
-      <p class="hero-line" data-i18n="hero.line"><span>Aerospace engineering student.</span> <span>I build software and flight hardware.</span></p>
-      <p class="hero-sub" data-i18n="hero.sub">Concordia University, Montreal. Class of 2028.</p>
-      <p class="actions">
-        <a class="btn" data-ico="download" href="assets/Aboud_Beroual_Resume.pdf" data-i18n="hero.resume">Resume (PDF)</a>
-        <a data-ico="github" href="https://github.com/abboudberoual" rel="me">GitHub</a>
-        <a data-ico="linkedin" href="https://www.linkedin.com/in/aboudberoual/" rel="me">LinkedIn</a>
-        <a data-ico="mail" href="mailto:abboudberoual@gmail.com">abboudberoual@gmail.com</a>
-      </p>
-      <div class="now">
-        <h2 class="now-h" data-i18n="hero.now">Now</h2>
-        <ul>
-          <li><b data-i18n="hero.now2org">Canadian Space Agency</b> <span data-i18n="hero.now2">Program Integration Intern</span></li>
-          <li><b>Space Concordia</b> <span data-i18n="hero.now3">Structures and payload liaison, Solid Rocketry</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <figure class="hero-photo">
-      <img src="assets/img/l1-launch.jpg"
-           srcset="assets/img/l1-launch-800.jpg 534w, assets/img/l1-launch.jpg 1068w"
-           sizes="(max-width: 820px) min(92vw, 420px), min(30vw, 380px)"
-           width="1068" height="1600" fetchpriority="high"
-           alt="A yellow and black rocket a few metres above the launch pad, trailing a column of white smoke over a field."
-           data-i18n-attrs="alt:hero.photoAlt">
-      <figcaption data-i18n="hero.photoCap">My Level 1 rocket on its certification flight.</figcaption>
-    </figure>
-  </div>
-</section>
 
 <!-- ================================================================
      Hardware
@@ -217,8 +228,11 @@
      link in the rail and in the header's "Contents" list.
      ================================================================ -->
 <section class="section group" id="hardware" aria-labelledby="hardware-h">
+  <div class="band band-photo band-parts">
+    <div class="wrap"><header class="chapter chapter-band"><span class="chapter-n" aria-hidden="true">01</span><h2 class="section-h chapter-h" id="hardware-h" data-i18n="groups.hardware">Hardware</h2><p class="chapter-sub" data-i18n="case.ch.hardware">Flight hardware, test stands and embedded systems</p></header></div>
+    <p class="band-credit" data-i18n="band.hardware">Parts for my Level 1 rocket, laid out before assembly.</p>
+  </div>
   <div class="wrap">
-    <header class="chapter"><span class="chapter-n" aria-hidden="true">01</span><h2 class="section-h chapter-h" id="hardware-h" data-i18n="groups.hardware">Hardware</h2><p class="chapter-sub" data-i18n="case.ch.hardware">Rockets, test stands and a bike trainer</p></header>
 
     <!-- Averell 1, L1 rocket ------------------------------------- -->
 <article class="case case-lg" id="l1-rocket">
@@ -419,8 +433,10 @@
      Software (same structure as Hardware)
      ================================================================ -->
 <section class="section group" id="software" aria-labelledby="software-h">
+  <div class="band band-plain">
+    <div class="wrap"><header class="chapter chapter-band"><span class="chapter-n" aria-hidden="true">02</span><h2 class="section-h chapter-h" id="software-h" data-i18n="groups.software">Software</h2><p class="chapter-sub" data-i18n="case.ch.software">Products, platforms and applied AI</p></header></div>
+  </div>
   <div class="wrap">
-    <header class="chapter"><span class="chapter-n" aria-hidden="true">02</span><h2 class="section-h chapter-h" id="software-h" data-i18n="groups.software">Software</h2><p class="chapter-sub" data-i18n="case.ch.software">Products, tools and AI</p></header>
 
     <!-- Alchemy -------------------------------------------------- -->
 <article class="case case-lg" id="alchemy">
@@ -511,7 +527,7 @@
     <div class="cases">
 
 <article class="case" id="reviewhub">
-  <div class="case-body"><ul class="chips"><li data-i18n="case.rh.c1">Canadian Space Agency internship</li><li data-i18n="case.rh.c2">2026</li><li class="status" data-i18n="more.rh.status">Rollout under review</li></ul><h3 data-i18n="more.rh.title">Canadian Space Agency: engineering document review app</h3><p class="lede" data-i18n="case.rh.lede">A web app where engineers draft and comment on review discrepancies in PDF and Word deliverables.</p><dl class="nums"><div><dd data-i18n="case.rh.n1">~10</dd><dt data-i18n="case.rh.n1l">reviewers surveyed to scope it</dt></div></dl><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.rh.s1">React and TypeScript front end</li><li data-i18n="case.rh.s2">Node, Express and SQLite behind it</li><li data-i18n="case.rh.s3">Shipped as a team server and a Windows app</li><li data-i18n="case.rh.s4">Automation: Selenium, pandas, Power Automate</li></ul></div></div>
+  <div class="case-body"><ul class="chips"><li data-i18n="case.rh.c1">Canadian Space Agency internship</li><li data-i18n="case.rh.c2">2026</li><li class="status" data-i18n="more.rh.status">Rollout under review</li></ul><h3 data-i18n="more.rh.title">Canadian Space Agency: engineering document review app</h3><p class="lede" data-i18n="case.rh.lede">A web app where engineers draft and comment on review discrepancies in PDF and Word deliverables.</p><dl class="nums"><div><dd data-i18n="case.rh.n1">75%+</dd><dt data-i18n="case.rh.n1l">less contract review time, tested with 10 reviewers</dt></div><div><dd data-i18n="case.rh.n2">30+</dd><dt data-i18n="case.rh.n2l">engineers in the department using it</dt></div></dl><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.rh.s1">React and TypeScript front end</li><li data-i18n="case.rh.s2">Node, Express and SQLite behind it</li><li data-i18n="case.rh.s3">Shipped as a team server and a Windows app</li><li data-i18n="case.rh.s4">Automation: Selenium, pandas, Power Automate</li></ul></div></div>
   <figure class="case-fig illus" role="img" aria-label="Illustration: a PDF or Word deliverable, reviewers' comments on it, and the list of discrepancies the app produces." data-i18n-attrs="aria-label:case.rh.figAlt">
 <div class="illus-row"><span class="illus-doc">PDF · Word</span><span class="illus-arrow" aria-hidden="true"></span><span class="illus-doc illus-notes"><span data-i18n="case.rh.i1">Comments</span></span><span class="illus-arrow" aria-hidden="true"></span><span class="illus-doc illus-list"><span data-i18n="case.rh.i2">Discrepancy list</span></span></div>
 <figcaption data-i18n="case.rh.figCap">Illustration of the workflow. The tool itself is internal to the agency.</figcaption></figure>
@@ -597,8 +613,24 @@
      Research (same structure: the article, then the index)
      ================================================================ -->
 <section class="section group" id="research" aria-labelledby="research-h">
+  <div class="band band-photo band-desert">
+    <div class="wrap"><header class="chapter chapter-band"><span class="chapter-n" aria-hidden="true">03</span><h2 class="section-h chapter-h" id="research-h" data-i18n="groups.research">Research</h2><p class="chapter-sub" data-i18n="case.ch.research">Satellite AI, energy, aviation and medical imaging</p></header></div>
+    <p class="band-credit" data-i18n="band.research">Desert Sunlight solar farms, California. Copernicus Sentinel-2 imagery, from my satellite AI study.</p>
+  </div>
   <div class="wrap">
-    <header class="chapter"><span class="chapter-n" aria-hidden="true">03</span><h2 class="section-h chapter-h" id="research-h" data-i18n="groups.research">Research</h2><p class="chapter-sub" data-i18n="case.ch.research">Energy, aviation and medical AI</p></header>
+
+    <!-- AlphaEarth satellite AI study ------------------------------- -->
+<article class="case case-lg" id="alphaearth">
+  <div class="case-body"><ul class="chips"><li data-i18n="case.ae.c1">Independent research</li><li data-i18n="case.ae.c2">November 2026</li><li class="status is-on" data-i18n="case.ae.c3">Results published</li></ul><h3 data-i18n="case.ae.title">Satellite AI: finding solar-ready land near airports</h3><p class="lede" data-i18n="case.ae.lede">Can Google DeepMind’s AlphaEarth satellite model learn what land looks like before a solar farm is built, from only a handful of examples? I tested it on US solar farms, then pointed it at the land around 20 airports.</p><dl class="nums"><div><dd data-i18n="case.ae.n1">10×</dd><dt data-i18n="case.ae.n1l">fewer examples for the same accuracy as ordinary satellite imagery</dt></div><div><dd data-i18n="case.ae.n2">0.85</dd><dt data-i18n="case.ae.n2l">average precision on 217 solar farms that opened in 2025</dt></div><div><dd data-i18n="case.ae.n3">187 km²</dd><dt data-i18n="case.ae.n3l">of usable open land around the 20 airports</dt></div></dl><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.ae.s1">Google Earth Engine: AlphaEarth embeddings and Sentinel-2 imagery</li><li data-i18n="case.ae.s2">Python, scikit-learn, pandas, GeoPandas</li><li data-i18n="case.ae.s3">Hypothesis committed before training; held-out US states for testing</li><li data-i18n="case.ae.s4">Interactive Google Maps results page on GitHub Pages</li></ul></div><p class="actions"><a class="btn ext" href="https://abboudberoual.github.io/alphaearth-airport-solar/" data-i18n="case.ae.cta">Read the results</a> <a data-ico="github" href="https://github.com/abboudberoual/alphaearth-airport-solar" data-i18n="projects.source">Source on GitHub</a></p></div>
+  <figure class="case-fig"><a class="zoomable" href="assets/img/alphaearth/dulles-score.jpg" data-w="1024" data-h="802"><img src="assets/img/alphaearth/dulles-score.jpg" width="1024" height="802" loading="lazy" alt="Satellite view of Washington Dulles International Airport with a 5 km circle; land the model scores as solar-like is shaded orange." data-i18n-attrs="alt:case.ae.leadAlt"></a><figcaption data-i18n="case.ae.leadCap">Model score around Washington Dulles International Airport. Darker orange: more like land where solar farms were later built.</figcaption></figure>
+  <figure class="arch"><h4 class="arch-h" data-i18n="case.ae.archH">How the study works</h4><div class="arch-lane"><p class="arch-name" data-i18n="case.ae.l1">Pipeline</p><ol><li><span class="lgs" aria-hidden="true"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/googleearthengine.svg);mask-image:url(assets/img/logos/googleearthengine.svg)" title="Google Earth Engine"></i></span><b data-i18n="case.ae.l1n1">Sample the land</b><span data-i18n="case.ae.l1n1s">3,472 solar farms and nearby land, in Earth Engine</span></li><li><span class="lgs" aria-hidden="true"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/scikitlearn.svg);mask-image:url(assets/img/logos/scikitlearn.svg)" title="scikit-learn"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/pandas.svg);mask-image:url(assets/img/logos/pandas.svg)" title="pandas"></i></span><b data-i18n="case.ae.l1n2">Train and test</b><span data-i18n="case.ae.l1n2s">10 to 1,000 examples; whole states held out</span></li><li><span class="lgs" aria-hidden="true"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/googlemaps.svg);mask-image:url(assets/img/logos/googlemaps.svg)" title="Google Maps"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/githubpages.svg);mask-image:url(assets/img/logos/githubpages.svg)" title="GitHub Pages"></i></span><b data-i18n="case.ae.l1n3">Map the airports</b><span data-i18n="case.ae.l1n3s">Scores, land and grid lines on an interactive map</span></li></ol></div><figcaption data-i18n="case.ae.archCap">Every number on the results page comes from code in the repository.</figcaption></figure>
+  <details class="more case-more"><summary data-i18n="projects.more">More photos, figures and details</summary>
+<figure class="plot"><a class="zoomable" href="assets/img/alphaearth/fig2_site_over_time.webp" data-w="1714" data-h="526"><img src="assets/img/alphaearth/fig2_site_over_time.webp" width="1714" height="526" loading="lazy" alt="Three satellite views of one site in Yuma County, Arizona: untouched desert in 2021, cleared ground in 2022, an operating solar farm in 2024." data-i18n-attrs="alt:case.ae.figAlt"></a><figcaption data-i18n="case.ae.figCap">One Arizona site before, during and after construction. The model learns from the land two years before the panels.</figcaption></figure>
+<figure class="plot"><a class="zoomable" href="assets/img/alphaearth/fig1_label_efficiency.webp" data-w="1708" data-h="677"><img src="assets/img/alphaearth/fig1_label_efficiency.webp" width="1708" height="677" loading="lazy" alt="Two charts of average precision against the number of training examples, AlphaEarth embeddings above ordinary Sentinel-2 imagery at every size." data-i18n-attrs="alt:case.ae.f1alt"></a><figcaption data-i18n="case.ae.f1cap">Accuracy against number of examples, on US states the model never saw. AlphaEarth with 100 examples matches ordinary imagery with 1,000.</figcaption></figure>
+<figure class="plot"><a class="zoomable" href="assets/img/alphaearth/fig5_airport_supply.webp" data-w="1748" data-h="1136"><img src="assets/img/alphaearth/fig5_airport_supply.webp" width="1748" height="1136" loading="lazy" alt="Bar chart of usable open land and the hydrogen it could supply for each of the 20 airports." data-i18n-attrs="alt:case.ae.f5alt"></a><figcaption data-i18n="case.ae.f5cap">Usable open land around each airport and the hydrogen solar on it could make (an upper bound).</figcaption></figure>
+<ul class="more-list"><li data-i18n="case.ae.m1">The hypothesis held on the main test but not on the robustness check: one year before opening, ordinary imagery did better.</li><li data-i18n="case.ae.m2">Against open land only, AlphaEarth kept a ROC AUC of 0.73; ordinary imagery fell to 0.59.</li><li data-i18n="case.ae.m3">67% of the usable land lies within 2 km of a transmission line.</li><li data-i18n="case.ae.m4">Limit: land that looks like it got built on is not land that can be built on. Zoning, ownership and grid connections are invisible from space.</li></ul>
+</details>
+</article>
 
     <!-- EconomicSense article ------------------------------------ -->
 <article class="case case-lg" id="article">
@@ -654,7 +686,7 @@
 </article>
 
 <article class="case" id="ultrasound">
-  <div class="case-body"><ul class="chips"><li data-i18n="case.us.c1">Researcher, HERE lab</li><li data-i18n="more.us.when">Apr 2026 – present</li></ul><h3 data-i18n="more.us.title">Training data for cardiac view classification</h3><p class="lede" data-i18n="case.us.lede">An AI that recognises which standard view a heart ultrasound shows needs labelled examples. I labelled them and wrote the guides other labellers follow.</p><dl class="nums"><div><dd data-i18n="case.us.n1">3,000+</dd><dt data-i18n="case.us.n1l">ultrasounds labelled by view</dt></div></dl><div class="stack"><h4 data-i18n="projects.methods">Methods</h4><ul><li data-i18n="case.us.s1">Labelling by standard view</li><li data-i18n="case.us.s2">Visual labelling guides and a primer</li><li data-i18n="case.us.s3">SolidWorks: probe end-effector</li></ul></div><p class="actions"><a class="ext" href="https://www.heretech.ca/who-we-are" data-i18n="more.us.link">About HERE</a></p></div>
+  <div class="case-body"><ul class="chips"><li data-i18n="case.us.c1">Researcher, HERE lab</li><li data-i18n="more.us.when">Apr 2026 – present</li></ul><h3 data-i18n="more.us.title">Training data for cardiac view classification</h3><p class="lede" data-i18n="case.us.lede">An AI that recognises which standard view a heart ultrasound shows needs labelled examples. I labelled them and wrote the guides other labellers follow.</p><dl class="nums"><div><dd data-i18n="case.us.n1">3,500+</dd><dt data-i18n="case.us.n1l">cardiac ultrasound images classified by imaging angle</dt></div></dl><div class="stack"><h4 data-i18n="projects.methods">Methods</h4><ul><li data-i18n="case.us.s1">Labelling by standard view</li><li data-i18n="case.us.s2">Visual labelling guides and a primer</li><li data-i18n="case.us.s3">SolidWorks: probe end-effector</li></ul></div><p class="actions"><a class="ext" href="https://www.heretech.ca/who-we-are" data-i18n="more.us.link">About HERE</a></p></div>
   <figure class="case-fig"><a class="zoomable" href="assets/img/echo-primer.webp" data-w="1440" data-h="900"><img src="assets/img/echo-primer.webp" width="1440" height="900" loading="lazy" alt="Opening of the echocardiography primer I made, with a schematic of the heart." data-i18n-attrs="alt:case.us.figAlt"></a><figcaption data-i18n="case.us.figCap">The echocardiography primer I made. Schematics only, no patient images.</figcaption></figure>
   <details class="more case-more"><summary data-i18n="projects.more">More photos, figures and details</summary>
         <div class="row-media" data-zoom>
@@ -767,7 +799,10 @@
 <!-- ================================================================
      About
      ================================================================ -->
-<section class="section" id="about" aria-labelledby="about-h">
+<div class="band band-photo band-swim" role="img" aria-label="Swim start of Ironman 70.3 Langkawi, with Aboud wading out in a white cap." data-i18n-attrs="aria-label:band.swimAlt">
+  <p class="band-credit" data-i18n="band.swim">Ironman 70.3 Langkawi, the swim start.</p>
+</div>
+<section class="section section-after-band" id="about" aria-labelledby="about-h">
   <div class="wrap split">
     <h2 class="section-h" id="about-h" data-i18n="about.h">About</h2>
     <div class="about">

@@ -36,7 +36,7 @@ Page order: header, hero (name, one line, photo), then three groups, then Experi
 |---|---|---|
 | Hardware `#hardware` | L1 high-power rocket `#l1-rocket`, propulsive-landing rocket program `#lander` | Mach 3 aft section `#aft-section`, smart trainer controller `#vt-1` |
 | Software `#software` | credit-card rewards routing `#alchemy`, lecture-notes extension `#lectern` | document review app `#reviewhub`, AI endurance coach `#cadence`, patents `#patents` |
-| Research `#research` | energy transition paradox article `#article` | hydrogen for general-aviation airports `#hydrogen`, cardiac view classification data `#ultrasound` |
+| Research `#research` | satellite AI study `#alphaearth`, energy transition paradox article `#article` | hydrogen for general-aviation airports `#hydrogen`, cardiac view classification data `#ultrasound` |
 
 Inside a group the featured projects come first, then the compact index. Hardware leads the
 page with Averell 1: the project with the strongest pictures goes first. The index entries
@@ -64,6 +64,22 @@ keep their `more.*` translation keys.
   (`assets/img/alchemy/`, from the Alchemy repo's own store screenshots; fictional store and
   cards only; never an image showing a real person's name).
 - New strings for the cards live in `I18N.fr.case` (keys `case.<project>.*`).
+
+## Full-bleed design language (owner request, Nov 2026) — overrides older "quiet editorial" notes
+- **Hero** (`section.hero#top`, outside the `.page` grid): the Level 1 flight photo
+  (`assets/img/bands/hero-launch*.jpg`, cropped from the owner's original) fills the window;
+  the text sits on the sky at the left in fixed dark colours (`--sky-ink`, `--sky-muted`), so it
+  reads in both themes. Below 760 px the photo sits above the text.
+- **Key figures** (`section.keyfigs`): one dark band (`--band-dark`) of four real numbers, each
+  also stated in its project card. Yellow appears only as the thin rule beside each number.
+- **Chapter bands**: each group opens with `div.band` holding the chapter header in white over
+  a photo and scrim (`band-parts`, `band-desert`; Software uses `band-plain`, solid dark). Bands
+  run from the content column to the window's right edge from 1100 px (the rail keeps its
+  column) and edge to edge below. An About band (`band-swim`) sits before About. Each photo band
+  carries a one-line `p.band-credit`. Photos are never recoloured; only the scrim darkens them.
+- New projects go in as case cards (see above). The AlphaEarth study (`#alphaearth`) leads
+  Research; its figures in `assets/img/alphaearth/` are copied unchanged from the
+  `alphaearth-airport-solar` repo's own output (rule 1 applies).
 
 ## Contents: the left rail and the "Contents" menu
 

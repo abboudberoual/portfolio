@@ -52,7 +52,63 @@ window.I18N = {
 
   /* ---------------- Français ---------------- */
   fr: {
+    band: {
+      hardware: 'Les pièces de ma fusée de niveau&nbsp;1, avant l’assemblage.',
+      research: 'Parcs solaires Desert Sunlight, Californie. Imagerie Copernicus Sentinel-2, tirée de mon étude d’IA satellitaire.',
+      swim: 'Ironman 70.3 Langkawi, le départ de la natation.',
+      swimAlt: 'Départ de la natation de l’Ironman 70.3 Langkawi; Aboud avance dans l’eau avec un bonnet blanc.'
+    },
+    kf: {
+      label: 'Chiffres clés',
+      n1: '75&nbsp;%+',
+      l1: 'de temps de revue de contrats en moins grâce à l’outil que j’ai créé à l’Agence spatiale canadienne',
+      n2: '2&nbsp;100&nbsp;pi',
+      l2: 'vol de certification de niveau&nbsp;1 en fuséologie de haute puissance',
+      n3: '3&nbsp;500+',
+      l3: 'images d’échographie cardiaque classées pour entraîner un modèle d’IA',
+      n4: '3&nbsp;472',
+      l4: 'parcs solaires américains utilisés pour tester l’IA satellitaire de Google DeepMind'
+    },
     case: {
+      ae: {
+        leadAlt: 'Vue satellite de l’aéroport international Washington Dulles avec un cercle de 5&nbsp;km; les terrains que le modèle juge semblables à des sites solaires sont ombrés en orange.',
+        leadCap: 'Score du modèle autour de l’aéroport international Washington Dulles. Plus l’orange est foncé, plus le terrain ressemble à ceux où des parcs solaires ont été construits.',
+        c1: 'Recherche indépendante',
+        c2: 'Novembre 2026',
+        c3: 'Résultats publiés',
+        title: 'IA satellitaire&nbsp;: trouver des terrains propices au solaire près des aéroports',
+        lede: 'Le modèle satellitaire AlphaEarth de Google DeepMind peut-il apprendre à quoi ressemble un terrain avant la construction d’un parc solaire, à partir d’une poignée d’exemples? Je l’ai testé sur des parcs solaires américains, puis appliqué aux terrains autour de 20 aéroports.',
+        n1: '10×',
+        n1l: 'moins d’exemples pour la même précision que l’imagerie satellitaire ordinaire',
+        n2: '0,85',
+        n2l: 'de précision moyenne sur 217 parcs solaires ouverts en 2025',
+        n3: '187&nbsp;km²',
+        n3l: 'de terrains libres utilisables autour des 20 aéroports',
+        s1: 'Google Earth Engine&nbsp;: plongements AlphaEarth et imagerie Sentinel-2',
+        s2: 'Python, scikit-learn, pandas, GeoPandas',
+        s3: 'Hypothèse déposée avant l’entraînement; tests sur des États américains mis de côté',
+        s4: 'Page de résultats avec carte Google Maps interactive, sur GitHub Pages',
+        cta: 'Lire les résultats',
+        figAlt: 'Trois vues satellite d’un site du comté de Yuma, en Arizona&nbsp;: désert intact en 2021, sol défriché en 2022, parc solaire en exploitation en 2024.',
+        figCap: 'Un site de l’Arizona avant, pendant et après la construction. Le modèle apprend du terrain deux ans avant les panneaux (images en anglais).',
+        archH: 'Comment fonctionne l’étude',
+        l1: 'Chaîne de traitement',
+        l1n1: 'Échantillonner le terrain',
+        l1n1s: '3&nbsp;472 parcs solaires et les terrains voisins, dans Earth Engine',
+        l1n2: 'Entraîner et tester',
+        l1n2s: 'De 10 à 1&nbsp;000 exemples; des États entiers mis de côté',
+        l1n3: 'Cartographier les aéroports',
+        l1n3s: 'Scores, terrains et lignes électriques sur une carte interactive',
+        archCap: 'Chaque chiffre de la page de résultats provient du code du dépôt.',
+        f1alt: 'Deux graphiques de la précision moyenne selon le nombre d’exemples d’entraînement; les plongements AlphaEarth dépassent l’imagerie Sentinel-2 ordinaire à chaque taille.',
+        f1cap: 'Précision selon le nombre d’exemples, sur des États que le modèle n’a jamais vus. AlphaEarth avec 100 exemples égale l’imagerie ordinaire avec 1&nbsp;000 (graphique en anglais).',
+        f5alt: 'Diagramme à barres des terrains libres utilisables et de l’hydrogène qu’ils pourraient fournir pour chacun des 20 aéroports.',
+        f5cap: 'Terrains libres utilisables autour de chaque aéroport et l’hydrogène que le solaire pourrait y produire (borne supérieure; graphique en anglais).',
+        m1: 'L’hypothèse a tenu au test principal, mais pas au test de robustesse&nbsp;: un an avant l’ouverture, l’imagerie ordinaire faisait mieux.',
+        m2: 'Face aux terrains libres seulement, AlphaEarth garde une aire sous la courbe ROC de 0,73; l’imagerie ordinaire tombe à 0,59.',
+        m3: '67&nbsp;% des terrains utilisables se trouvent à moins de 2&nbsp;km d’une ligne de transport d’électricité.',
+        m4: 'Limite&nbsp;: un terrain qui ressemble à un terrain construit n’est pas forcément constructible. Le zonage, la propriété et le raccordement au réseau sont invisibles depuis l’espace.'
+      },
       l1: {
         c1: 'Projet personnel',
         c2: 'Octobre 2026',
@@ -187,6 +243,8 @@ window.I18N = {
         s4: 'Tests de bout en bout Playwright'
       },
       rh: {
+        n2l: 'ingénieurs du service l’utilisent',
+        n2: '30+',
         i1: 'Commentaires',
         i2: 'Liste des écarts',
         figCap: 'Illustration du flux de travail. L’outil lui-même est interne à l’Agence.',
@@ -194,8 +252,8 @@ window.I18N = {
         c1: 'Stage à l’Agence spatiale canadienne',
         c2: '2026',
         lede: 'Une application web où les ingénieurs rédigent et commentent les écarts de revue dans des livrables PDF et Word.',
-        n1: '~10',
-        n1l: 'réviseurs sondés pour la définir',
+        n1: '75&nbsp;%+',
+        n1l: 'de temps de revue de contrats en moins, testé avec 10 réviseurs',
         s1: 'Interface React et TypeScript',
         s2: 'Node, Express et SQLite derrière',
         s3: 'Livrée comme serveur d’équipe et application Windows',
@@ -243,8 +301,8 @@ window.I18N = {
       us: {
         c1: 'Chercheur, laboratoire HERE',
         lede: 'Une IA qui reconnaît la vue standard d’une échographie cardiaque a besoin d’exemples étiquetés. Je les ai étiquetés et j’ai rédigé les guides que suivent les autres.',
-        n1: '3&nbsp;000+',
-        n1l: 'échographies étiquetées par vue',
+        n1: '3&nbsp;500+',
+        n1l: 'images d’échographie cardiaque classées par angle d’imagerie',
         s1: 'Étiquetage par vue standard',
         s2: 'Guides visuels d’étiquetage et une introduction',
         s3: 'SolidWorks&nbsp;: effecteur de la sonde',
@@ -252,9 +310,9 @@ window.I18N = {
         figAlt: 'Ouverture de l’introduction à l’échocardiographie que j’ai créée, avec un schéma du cœur.'
       },
       ch: {
-        hardware: 'Fusées, bancs d’essai et une base d’entraînement vélo',
-        software: 'Produits, outils et IA',
-        research: 'Énergie, aviation et IA médicale'
+        hardware: 'Matériel de vol, bancs d’essai et systèmes embarqués',
+        software: 'Produits, plateformes et IA appliquée',
+        research: 'IA satellitaire, énergie, aviation et imagerie médicale'
       }
     },
 
@@ -279,6 +337,7 @@ window.I18N = {
     /* Sommaire : le rail de gauche (grands écrans) et le menu « Sommaire » (petits écrans).
        Les autres libellés du sommaire réutilisent les titres des projets (more.*.title). */
     rail: {
+      alphaearth: 'IA satellitaire et sites solaires',
       aft: 'Structures, Space Concordia',
       label: 'Sur cette page',
       contents: 'Sommaire',
@@ -325,7 +384,7 @@ window.I18N = {
       now2org: 'Agence spatiale canadienne',
       now2: 'Stagiaire en intégration de programme',
       now3: 'Structures et liaison charge utile, division Solid Rocketry',
-      photoAlt: 'Une fusée jaune et noire à quelques mètres au-dessus de la rampe de lancement, suivie d’une colonne de fumée blanche au-dessus d’un champ.',
+      photoAlt: 'Ma fusée jaune et noire de niveau&nbsp;1 qui s’élève pendant son vol de certification, au-dessus d’une rangée d’arbres.',
       photoCap: 'Ma fusée de niveau 1 pendant son vol de certification.'
     },
 

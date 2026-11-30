@@ -26,7 +26,9 @@ in the header.
 
 ## Edit
 
-- **A new project:** add its `<article>` to the right group in `index.html`, then add its link
+- **A new project:** copy an `<article class="case">` into the right group's `div.tiles` in
+  `index.html` (a tile, then its detail panel; see CLAUDE.md), keep every row of three full,
+  then add its link
   to both contents lists (`ul.toc-list` in the header and `ul.rail-list` in the rail).
 - **Charts** (`alchemy-sim`, `h2-map`, `h2-intensity`, `vtol-*`) are output of the projects'
   own code. Regenerate them from those repositories; do not redraw them.

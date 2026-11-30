@@ -12,7 +12,7 @@ assets/css/site.css     All styles. Design tokens (light + dark) at the top.
 assets/js/i18n.js       French strings (I18N.fr), grouped by section, plus the few
                         English strings that scripts create (I18N.en).
 assets/js/site.js       Language switch, theme switch, lightbox, L1 build slider,
-                        Lectern strip arrows, landing toy, VTOL landing-page link,
+                        Lectern strip arrows, landing toy, VTOL landing-page link, project tiles,
                         contents rail highlighting. Numbered blocks, one job each.
 assets/img/             Photos, print time-lapse (mp4 + poster), Lectern screenshots,
                         CAD views and renders (WebP), and:
@@ -32,38 +32,58 @@ README.md               Short guide for humans.
 Page order: header, hero (name, one line, photo), then three groups, then Experience
 (with Education and Recognition), About, Contact (the footer).
 
-| Group (`<section class="section group">`) | Featured (`<article class="project">`) | Index (`<article class="row">` in `.index`) |
+Each group is one `div.tiles` grid; the order inside it is the order on the page:
+
+| Group (`<section class="section group">`) | Flagship row | Rows of three |
 |---|---|---|
-| Hardware `#hardware` | L1 high-power rocket `#l1-rocket`, propulsive-landing rocket program `#lander` | Mach 3 aft section `#aft-section`, smart trainer controller `#vt-1` |
-| Software `#software` | credit-card rewards routing `#alchemy`, lecture-notes extension `#lectern` | document review app `#reviewhub`, AI endurance coach `#cadence`, patents `#patents` |
-| Research `#research` | satellite AI study `#alphaearth`, energy transition paradox article `#article` | hydrogen for general-aviation airports `#hydrogen`, cardiac view classification data `#ultrasound` |
+| Hardware `#hardware` (4) | L1 high-power rocket `#l1-rocket` (`case-wide`) | self-landing rocket `#lander`, Space Concordia structures `#aft-section`, smart trainer controller `#vt-1` |
+| Software `#software` (5) | rewards routing `#alchemy`, lecture-notes extension `#lectern` (`case-half`) | CSA document review app `#reviewhub`, AI endurance coach `#cadence`, patents `#patents` |
+| Research `#research` (5) | satellite AI study `#alphaearth`, energy transition article `#article` (`case-half`) | hydrogen for GA airports `#hydrogen`, cardiac view classification data `#ultrasound`, spaceport siting `#spaceport` |
 
-Inside a group the featured projects come first, then the compact index. Hardware leads the
-page with Averell 1: the project with the strongest pictures goes first. The index entries
-keep their `more.*` translation keys.
+## Project tiles (owner's choice, option C, Nov 2026) — the current project layout
 
-## Case cards (owner-approved option A, Nov 2026) — the current project layout
+Replaces the case cards (option A). The owner disliked cards side by side at different heights.
 
-- Each group opens with a chapter header: `header.chapter` (number `01`/`02`/`03`, the group
-  name, a one-line subtitle `case.ch.*`) over a dark rule.
-- Every project is an `<article class="case">` with the SAME anatomy, in this order:
-  `ul.chips` (role, dates, status chip with the dot) > `h3` (descriptive title) > `p.lede`
-  (one line anyone understands) > `dl.nums` (up to three REAL numbers, none invented) >
-  `div.stack` ("Tech stack", or "Methods" for research: short bullets) > `p.actions` > one lead
-  picture `figure.case-fig` > optional `figure.arch` > `details.case-more` holding everything else
-  (galleries, extra figures, widgets, long bullets).
-- Featured projects use `case case-lg` (text left, picture right from 960 px); the rest sit in
-  `div.cases`, a two-column grid of smaller cards with the picture on top.
-- `figure.arch` (self-landing rocket, Alchemy): lanes of nodes, each node a tool logo from
+- **Grid:** six tracks. A normal tile spans two (three per row, all the same height),
+  `case-half` spans three, `case-wide` spans the row. Each group leads with its most impressive,
+  best documented project: one wide tile when the count leaves one over (4 projects), two half
+  tiles when it leaves two over (5), then rows of three. Keep rows full: if a project is added or
+  removed, re-pick the flagship row so every row of three stays complete. Two columns below
+  900 px (a lone last tile spans the row: site.js marks it `is-last-odd`), one below 600 px.
+- **Anatomy of every project**, `<article class="case [case-wide|case-half]" id="X">`:
+  1. `div.tile`: `div.tile-fig` (decorative thumbnail, `aria-hidden`, `alt=""`; classes
+     `tile-row` for whole photos side by side with `style="--r:w/h"`, `tile-contain` for
+     outside figures on white, `tile-phone(s)` for phone screens, `tile-illus` for a copy of the
+     token illustration), `ul.chips`, `h3#X-h > a.tile-link[href="#X-d"]` (the `data-i18n` key
+     sits on the link, not the h3), `p.lede`, `span.tile-cue` (Details / Close, both translated).
+  2. `div.case-detail#X-d` (the panel): `div.dt-gallery` (picture first: `div.dt-row` rows of
+     figures whose `style="--r:…"` is the summed width / height of their pictures, so a row
+     shares one height and nothing is cropped; at most three per row; `div.dt-block` for the
+     build slider, screenshot strips and photo rows), then `div.dt-cols` (Results = `dl.nums`
+     with REAL numbers only | What I did = bullets | `div.stack` + `p.actions`; columns
+     without content are left out and the class says how many: `dt-cols-2`/`-3`), then
+     `div.dt-more` (architecture figure, widgets, extra notes).
+- **Behaviour (site.js block 10):** with JavaScript the panels are hidden; choosing a tile moves
+  its panel into the grid after the last tile of the same visual row (full width, a small ink
+  notch points at the tile), one panel per group, Esc or the close button closes it. Rail,
+  "Contents" and shared `#id` links open the project. Without JavaScript every project reads in
+  full, one after another. Nothing animates.
+- The panel is minimal: no boxes inside it, pictures lead, the one yellow mark is the primary
+  button.
+- `figure.arch` (self-landing rocket, Alchemy, satellite AI): lanes of nodes, each node a tool logo from
   `assets/img/logos/` (Simple Icons, CC0, applied as a CSS mask so it takes the ink colour in
   both themes), a name and one short line. The agentic workflow is always a lane.
 - `figure.illus` is the token-only illustration for projects with no screenshots (the CSA
   review app, patent classification). It is labelled as an illustration.
-- Lead pictures: the rocket is shown whole (never cropped); the bike trainer and the AI coach
-  lead with their software screens; Alchemy leads with the extension at a fictional checkout
-  (`assets/img/alchemy/`, from the Alchemy repo's own store screenshots; fictional store and
-  cards only; never an image showing a real person's name).
-- New strings for the cards live in `I18N.fr.case` (keys `case.<project>.*`).
+- Thumbnails and lead pictures: the rocket is shown whole (never cropped); the bike trainer and
+  the AI coach lead with their software screens; Alchemy leads with the extension at a fictional
+  checkout (`assets/img/alchemy/`, fictional store and cards only; never an image showing a real
+  person's name). The OpenRocket profile had its title strip (an internal rocket name) cropped off.
+- Spaceport siting (`#spaceport`, repo `canadian-spaceport-siting`, public): Phase 1, no results
+  yet, so no numbers; its figures in `assets/img/spaceport/` are the repo's own code output
+  (`analysis/orbital_geometry.py`) and its Sentinel-2 scene; the 1968 Churchill photo is a CSA
+  image credited in the caption. Add the study page link only once its GitHub Pages URL is confirmed.
+- New strings live in `I18N.fr.case` (keys `case.<project>.*`); panel headings in `I18N.fr.projects`.
 
 ## Full-bleed design language (owner request, Nov 2026) — overrides older "quiet editorial" notes
 - **Hero** (`section.hero#top`, outside the `.page` grid): the Level 1 flight photo
@@ -77,7 +97,7 @@ keep their `more.*` translation keys.
   run from the content column to the window's right edge from 1100 px (the rail keeps its
   column) and edge to edge below. An About band (`band-swim`) sits before About. Each photo band
   carries a one-line `p.band-credit`. Photos are never recoloured; only the scrim darkens them.
-- New projects go in as case cards (see above). The AlphaEarth study (`#alphaearth`) leads
+- New projects go in as tiles (see above). The AlphaEarth study (`#alphaearth`) leads
   Research; its figures in `assets/img/alphaearth/` are copied unchanged from the
   `alphaearth-airport-solar` repo's own output (rule 1 applies).
 
@@ -171,9 +191,8 @@ included) for placeholder words and for text addressed to the owner; fix any hit
   Empty string = nothing is shown (no placeholder). Paste the full `https://` URL and the
   project gets its primary "Landing page" button, in both languages. Nothing else to change.
 - **"Last updated"** date: `contact.updated` in `index.html` and in `i18n.js`.
-- **A new featured project:** copy an `<article class="project">` inside its group.
-  **A new index entry:** copy an `<article class="row">` inside the group's `.index`.
-  Then add it to the contents (both lists, see above). Images always carry real
+- **A new project:** copy an `<article class="case">` inside its group's `div.tiles` (anatomy
+  above), keep the rows full, then add it to the contents (both lists, see above). Images always carry real
   `width`/`height` and `loading="lazy"` (except the hero photo).
 - **Charts and maps in an index entry** (must not be cropped): `<div class="row-figs" data-zoom>`
   holding two `<figure class="plot">`, as in the hydrogen entry. A single chart in a featured
@@ -227,7 +246,7 @@ The look is quiet and editorial: left-aligned, lots of whitespace, few boxes.
 - **Widgets:** three, no more: L1 build slider (with previous / next arrows), Lectern
   screenshot strip, landing toy (now folded inside a disclosure under the real simulator
   figures), plus the lightbox they share. Everything must stay readable with JavaScript off.
-  The contents rail / "Contents" menu is navigation, not a widget.
+  The contents rail / "Contents" menu and the project tiles are navigation, not widgets.
 - **Figures and diagrams on the page:**
   - from the projects' own code (white ground, hairline border, zoomable, never redrawn):
     the two VTOL simulator figures, the Alchemy simulator chart (`alchemy-sim.webp`) and the

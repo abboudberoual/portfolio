@@ -70,6 +70,30 @@ window.I18N = {
       l4: 'parcs solaires américains utilisés pour tester l’IA satellitaire de Google DeepMind'
     },
     case: {
+      sp: {
+        c1: 'Recherche indépendante',
+        c2: 'Novembre 2026 – aujourd’hui',
+        c3: 'Phase&nbsp;1',
+        title: 'D’où le Canada pourrait-il lancer des fusées? Une étude de choix de site',
+        lede: 'Le Canada a des satellites, des clients et des alliés qui veulent des lancements, mais aucun site de lancement orbital en service. Je construis un outil ouvert qui évalue le territoire canadien pour chaque type d’orbite, et qui se teste d’abord sur de vrais ports spatiaux.',
+        s1: 'Revue de la littérature&nbsp;: une taxonomie des facteurs, de la mécanique orbitale à la réglementation',
+        s2: 'Analyse décisionnelle multicritère pour chaque classe d’orbite, plus la géométrie des directions de lancement',
+        s3: 'Test rétrospectif préenregistré sur des sites de lancement américains et européens',
+        s4: 'Données ouvertes seulement&nbsp;: Python, Google Earth Engine (Sentinel-2), Natural Earth',
+        figAlt: 'Image satellite de la côte à Churchill, au Manitoba, avec la glace de mer sur la baie d’Hudson.',
+        figCap: 'Churchill et la glace de la baie d’Hudson. Images Copernicus Sentinel-2 que j’ai traitées dans Google Earth Engine.',
+        note: '<b>Phase&nbsp;1.</b> Littérature, taxonomie des facteurs, études de cas et catalogue de données. Il n’y a pas encore de résultats de choix de site&nbsp;; ils viendront après le test préenregistré.',
+        f1alt: 'Graphique linéaire de la vitesse vers l’est donnée par la rotation de la Terre selon la latitude&nbsp;: 465&nbsp;m/s à l’équateur, 329 à 45&nbsp;degrés, 233 à 60&nbsp;degrés, zéro au pôle, avec la bande du Canada continental ombrée.',
+        f1cap: 'Vitesse gratuite vers l’est donnée par la rotation de la Terre&nbsp;: environ 465&nbsp;m/s à l’équateur, 329&nbsp;m/s à 45° et 233&nbsp;m/s à 60°. Le Canada continental s’étend d’environ 42 à 72°N.',
+        f2alt: 'Graphique linéaire de l’inclinaison de l’orbite selon la direction de lancement pour des lancements à 30, 45 et 60&nbsp;degrés nord, avec la bande héliosynchrone près de 96 à 99&nbsp;degrés ombrée.',
+        f2cap: 'Inclinaison selon la direction de lancement. Lancer plein est donne l’inclinaison la plus basse, égale à la latitude&nbsp;; les orbites héliosynchrones se situent vers 96–99°.',
+        f3alt: 'Photo en noir et blanc d’une fusée-sonde qui s’élève du Churchill Research Range en 1968.',
+        f3cap: '1968&nbsp;: un lancement au Churchill Research Range, au Manitoba. Le Canada a déjà lancé des fusées. Crédit&nbsp;: Agence spatiale canadienne.',
+        b1: 'Je construis la taxonomie des facteurs à partir de la littérature&nbsp;: mécanique orbitale, sécurité, géographie, météo, infrastructures, environnement, droits des peuples autochtones, réglementation, économie et opérations.',
+        b2: 'Ensuite, les exclusions strictes (population, aires protégées, eaux libres, terrain escarpé), puis un score pour chaque classe d’orbite&nbsp;: polaire et héliosynchrone, inclinaison moyenne, transfert géostationnaire, suborbital et essais de moteurs.',
+        b3: 'Le test préenregistré&nbsp;: le même outil est appliqué aux États-Unis et à l’Europe et doit bien classer les vrais sites de lancement en activité. Ses échecs sont publiés.',
+        b4: 'Je réutilise les masques d’exclusion, la distance au réseau électrique et la méthode de préenregistrement de mon étude d’IA satellitaire.'
+      },
       ae: {
         leadAlt: 'Vue satellite de l’aéroport international Washington Dulles avec un cercle de 5&nbsp;km; les terrains que le modèle juge semblables à des sites solaires sont ombrés en orange.',
         leadCap: 'Score du modèle autour de l’aéroport international Washington Dulles. Plus l’orange est foncé, plus le terrain ressemble à ceux où des parcs solaires ont été construits.',
@@ -348,7 +372,8 @@ window.I18N = {
       reviewhub: 'Revue de documents (ASC)',
       cadence: 'Application d’entraîneur par IA',
       vt: 'Contrôleur de base vélo',
-      article: 'Le paradoxe de la transition énergétique'
+      article: 'Le paradoxe de la transition énergétique',
+      spaceport: 'Sites de lancement au Canada'
     },
 
     /* Titres des trois groupes de projets */
@@ -396,6 +421,10 @@ window.I18N = {
       how: 'Architecture et réalisation',
       what: 'Ce que ça fait',
       details: 'Détails',
+      closeDetails: 'Fermer',
+      results: 'Résultats',
+      did: 'Ce que j’ai fait',
+      argument: 'L’argument',
       source: 'Code source sur GitHub'
     },
 

@@ -239,7 +239,7 @@ a:hover {
 /* ---------- Icons ----------
    One small set, drawn on a 16 px grid with a 1.5 px stroke, applied as a
    CSS mask so they take the text colour and survive the language swap.
-   Usage: data-ico="github" puts the icon before the text;
+   Usage: data-ico="github|close|…" puts the icon before the text;
    class="ext" adds the "opens another site" arrow after it. */
 :root {
   --i-ext: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 11.5l7-7M5.5 4.5h6v6'/%3E%3C/svg%3E");
@@ -248,6 +248,7 @@ a:hover {
   --i-prev: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 8H3M7 4L3 8l4 4'/%3E%3C/svg%3E");
   --i-next: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4'/%3E%3C/svg%3E");
   --i-github: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z'/%3E%3C/svg%3E");
+  --i-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M4 4l8 8M12 4l-8 8'/%3E%3C/svg%3E");
   --i-linkedin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M2.5 1h11A1.5 1.5 0 0 1 15 2.5v11a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 1 13.5v-11A1.5 1.5 0 0 1 2.5 1Zm.9 5.4v6.2h2V6.4h-2Zm1-3.1a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3Zm2.3 3.1v6.2h2V9.4c0-.8.4-1.3 1.1-1.3s1 .5 1 1.3v3.2h2V9c0-1.8-.9-2.8-2.4-2.8-.8 0-1.4.4-1.8.9v-.7H6.7Z'/%3E%3C/svg%3E");
 }
 [data-ico]::before, .ext::after {
@@ -268,6 +269,7 @@ a:hover {
 [data-ico="linkedin"] { --ico: var(--i-linkedin); }
 [data-ico="prev"] { --ico: var(--i-prev); }
 [data-ico="next"] { --ico: var(--i-next); }
+[data-ico="close"] { --ico: var(--i-close); }
 
 /* Square icon button (previous / next). */
 .ibtn {
@@ -1056,7 +1058,7 @@ h4 { font-size: 1rem; font-weight: 600; }
 .chapter-n { font-family: var(--font-display); color: var(--muted); font-size: 1rem; }
 .chapter-h { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.375rem); font-weight: 500; }
 .chapter-sub { margin-left: auto; color: var(--muted); font-size: .9375rem; }
-.case { padding: clamp(2.5rem, 5vw, 3.75rem) 0; border-top: 1px solid var(--rule); }
+.case { min-width: 0; }
 .chapter + .case { border-top: 0; }
 .case-body > * + * { margin-top: 1rem; }
 .case-body > .chips + h3 { margin-top: .9rem; }
@@ -1065,7 +1067,6 @@ h4 { font-size: 1rem; font-weight: 600; }
 .chips li.status { color: var(--ink); font-weight: 500; }
 .case h3 { display: flex; align-items: center; gap: .4em; font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.125rem); font-weight: 600; }
 .case h3 img { width: .9em; height: .9em; border-radius: 22%; }
-.cases .case h3 { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); }
 .case h3.paper-title { display: block; font-size: clamp(1.25rem, 1.05rem + .9vw, 1.625rem); line-height: 1.25; }
 .nums { display: flex; flex-wrap: wrap; gap: 1rem 2.25rem; margin-top: 1.4rem !important; }
 .nums div { display: flex; flex-direction: column; }
@@ -1084,17 +1085,6 @@ h4 { font-size: 1rem; font-weight: 600; }
 .case-fig-phone img { width: auto; max-width: 100%; max-height: 28rem; border: 0; background: none; }
 .case-fig.strip { margin-top: 1.5rem; }
 .case .row-figs { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1.5rem; }
-.case-more { margin-top: 1.75rem; }
-.case-more[open] > *:not(summary) { margin-top: 1.25rem; }
-@media (min-width: 960px) {
-  .case-lg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(2rem, 4vw, 3.5rem); align-items: start; }
-  .case-lg > .case-fig { margin-top: 0; }
-  .case-lg > :not(.case-body):not(.case-fig) { grid-column: 1 / -1; }
-}
-.cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 4vw, 3.5rem); border-top: 1px solid var(--rule); }
-.cases > .case { display: flex; flex-direction: column; }
-.cases > .case > .case-fig { order: -1; margin: 0 0 1.25rem; }
-@media (max-width: 760px) { .cases { grid-template-columns: 1fr; } }
 .pics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .pics img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: var(--radius); }
 .pics figcaption { margin-top: .5rem; color: var(--muted); font-size: .875rem; }
@@ -1139,8 +1129,6 @@ h4 { font-size: 1rem; font-weight: 600; }
 
 /* Rocket photos are shown whole, never cropped. */
 .build-list img, .stage-photo img { object-fit: contain; background: var(--surface); }
-.cases > .case { min-width: 0; }
-@media (max-width: 760px) { .cases { grid-template-columns: minmax(0, 1fr); } }
 
 
 /* ================================================================
@@ -1222,3 +1210,137 @@ html { overflow-x: clip; }
   .band-photo::before { background: linear-gradient(180deg, rgba(9,13,20,.15) 0%, rgba(9,13,20,.78) 100%); }
 }
 .keyfigs, .band-plain { border-top: 1px solid rgba(255,255,255,.08); }
+
+/* ================================================================
+   Project tiles (owner's choice, option C, Nov 2026).
+   A group is one grid of six tracks: a normal tile spans two (three per row),
+   .case-half spans three, .case-wide spans the row. Groups lead with their
+   flagship: one wide tile (4 projects) or two half tiles (5 projects), then rows of three.
+   Each article holds a tile (picture, chips, title, one line) and its detail panel.
+   With JavaScript (block 10 of site.js) the panel is hidden until its tile is chosen,
+   then moved under that tile's row, full width. Without JavaScript every project
+   reads in full, one after another.
+   ================================================================ */
+.tiles { padding-top: clamp(1.75rem, 4vw, 2.75rem); }
+html:not(.js) .tiles > .case + .case { margin-top: 3rem; padding-top: 3rem; border-top: 1px solid var(--rule); }
+html:not(.js) .tile-fig, html:not(.js) .tile-cue { display: none; }
+html:not(.js) .case-detail { margin-top: 1.75rem; }
+
+.js .tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25rem; align-items: stretch; }
+.js .tiles > .case { grid-column: span 2; }
+.js .tiles > .case-half { grid-column: span 3; }
+.js .tiles > .case-wide { grid-column: 1 / -1; }
+.js .case > .case-detail, .js .tiles > .case-detail[hidden] { display: none; }
+.js .tiles > .case-detail { grid-column: 1 / -1; }
+
+.js .tile {
+  position: relative; height: 100%; display: flex; flex-direction: column;
+  background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden;
+}
+.js .tile:hover { border-color: var(--muted); }
+.js .case.is-open .tile { border-color: var(--ink); box-shadow: inset 0 -2px 0 var(--ink); }
+.tile-link { color: inherit; text-decoration: none; }
+.tile-link:hover { background: none; color: inherit; }
+.js .tile-link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: var(--radius); }
+.js .tile-link:focus-visible { outline: none; }
+.js .tile-link:focus-visible::after { outline: 2px solid var(--ink); outline-offset: 2px; }
+.tile-link img { width: .9em; height: .9em; border-radius: 22%; vertical-align: -.08em; margin-right: .3em; }
+
+/* The picture well. Outside figures keep their white ground; nothing is recoloured. */
+.tile-fig { flex: none; height: 12.5rem; overflow: hidden; border-bottom: 1px solid var(--rule); background: var(--surface); }
+.tile-fig img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tile-contain { background: #fff; padding: .5rem; }
+.tile-contain img { object-fit: contain; }
+.tile-phone, .tile-phones { display: flex; justify-content: center; align-items: flex-start; gap: .75rem; padding: 1.1rem 1rem 0; background: var(--bg); }
+.tile-phone img, .tile-phones img { width: 36%; height: auto; object-fit: initial; border-radius: 12px 12px 0 0; }
+.tile-illus { display: flex; flex-direction: column; justify-content: center; min-height: 0; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: 1rem; }
+.tile-illus .illus-doc { padding: 1rem .5rem; font-size: .8125rem; }
+/* Rocket photos side by side, each whole: the flex value is its width / height, so they share one height. */
+.tile-row { display: flex; gap: .5rem; align-items: flex-start; padding: .75rem; height: auto; }
+.tile-row img { flex: var(--r) 1 0; min-width: 0; width: auto; height: auto; object-fit: initial; border-radius: 3px; }
+
+.tile-txt { flex: 1; display: flex; flex-direction: column; gap: .55rem; padding: 1rem 1.15rem 1.1rem; }
+.tile-txt .chips li { font-size: .75rem; }
+.tile-txt h3 { display: block; font-size: 1.1875rem; font-weight: 600; line-height: 1.22; margin: .1rem 0 0; }
+.tile-txt h3.paper-title { font-size: 1.0625rem; }
+.tile-txt .lede { margin: 0; font-size: .9375rem; line-height: 1.5; color: var(--muted); }
+.tile-cue { margin-top: auto; padding-top: .35rem; font-size: .875rem; font-weight: 500; }
+.tile-cue::after { content: ""; display: inline-block; width: .4em; height: .4em; margin-left: .45em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-.2em) rotate(45deg); }
+.cue-close { display: none; }
+.is-open .cue-open { display: none; }
+.is-open .cue-close { display: inline; }
+.is-open .tile-cue::after { transform: translateY(.05em) rotate(-135deg); }
+
+.case-half .tile-fig { height: 15.5rem; }
+.case-half .tile-txt h3 { font-size: clamp(1.25rem, 1.05rem + .6vw, 1.5rem); }
+@media (min-width: 760px) {
+  .js .case-wide .tile { flex-direction: row; }
+  .js .case-wide .tile-fig { width: 58%; height: auto; align-self: stretch; align-items: center; border-bottom: 0; border-right: 1px solid var(--rule); }
+  .case-wide .tile-txt { justify-content: center; padding: clamp(1.25rem, 3vw, 2.25rem); gap: .8rem; }
+  .case-wide .tile-txt h3 { font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2rem); }
+  .case-wide .tile-txt .lede { font-size: 1.0625rem; max-width: 30em; }
+  .case-wide .tile-cue { margin-top: .5rem; }
+}
+
+/* The detail panel: plain, picture first. */
+.js .tiles > .case-detail {
+  position: relative; margin-top: .25rem; padding: clamp(1.25rem, 3.5vw, 2.5rem);
+  background: var(--surface); border-top: 2px solid var(--ink); border-radius: 0 0 var(--radius) var(--radius);
+}
+.js .tiles > .case-detail::before {
+  content: ""; position: absolute; top: -10px; left: calc(var(--notch, 50%) - 9px);
+  border: solid transparent; border-width: 0 9px 9px; border-bottom-color: var(--ink);
+}
+.dt-close { position: absolute; top: .6rem; right: .6rem; z-index: 2; }
+.js .case-detail .dt-gallery { padding-right: 2.75rem; }
+.dt-gallery { display: grid; gap: 1.25rem; }
+.dt-row { display: flex; gap: 1rem; align-items: flex-start; }
+.dt-row > figure { flex: var(--r) 1 0; min-width: 0; max-width: none; margin: 0; }
+.dt-row > figure img, .dt-row > figure video { display: block; width: 100%; height: auto; max-height: none; border: 1px solid var(--rule); border-radius: var(--radius); }
+.dt-row > figure.plot a, .dt-row > figure.plot img { border: 0; }
+.dt-row > figure.plot a { border: 1px solid var(--rule); }
+.dt-row > figure.illus { min-height: 0; align-self: stretch; }
+.dt-row .strip-row img { border: 1px solid var(--rule); }
+.dt-row figcaption, .dt-block .row-cap { margin-top: .55rem; font-size: .8125rem; line-height: 1.45; color: var(--muted); max-width: none; }
+.dt-block > .shots, .dt-block > .build, .dt-block > .row-media { margin-top: 0; }
+
+.dt-cols { display: grid; gap: clamp(1.5rem, 4vw, 3rem); margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--rule); }
+.dt-gallery:empty + .dt-cols, .case-detail > .dt-cols:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.dt-cols-3 { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1.3fr); }
+.dt-cols-2 { grid-template-columns: minmax(0, 2fr) minmax(0, 1.3fr); }
+.dt-col > h4, .dt-col .stack h4 { font-size: .875rem; font-weight: 500; color: var(--muted); margin: 0 0 .75rem; }
+.dt-res .nums { flex-direction: column; gap: 1.15rem; margin-top: 0 !important; }
+.dt-res .nums dd { font-size: 1.875rem; }
+.dt-did ul { margin: 0; padding-left: 1.1em; }
+.dt-did li { line-height: 1.55; }
+.dt-did li + li { margin-top: .55rem; }
+.dt-did > p { margin: 0 0 1rem; line-height: 1.55; }
+.dt-did > ul + ul { margin-top: .55rem; }
+.dt-stack .actions { margin-top: 1.25rem; display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; }
+.dt-more { margin-top: 2rem; }
+.dt-more > * + * { margin-top: 1.5rem; }
+.dt-more > .arch { margin-top: 0; }
+.dt-more > * + .arch { margin-top: 1.5rem; }
+
+@media (max-width: 899.98px) {
+  .js .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .js .tiles > .case, .js .tiles > .case-half { grid-column: span 1; }
+  .js .tiles > .case-wide, .js .tiles > .case.is-last-odd { grid-column: 1 / -1; }
+  .dt-cols-3, .dt-cols-2 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 599.98px) {
+  .js .tiles { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .js .tiles > .case { grid-column: 1 / -1; }
+  .dt-row { flex-direction: column; }
+  .dt-row > figure { flex: none; width: 100%; }
+  .js .case-detail .dt-gallery { padding-right: 0; padding-top: 2.25rem; }
+}
+.tile-link img { display: inline-block; }
+#alchemy .tile-fig img { object-position: 0 0; }
+.tile-illus .illus-row { gap: .45rem; }
+.tile-illus .illus-arrow { flex-basis: .9rem; }
+.tile-illus .illus-doc { padding: .9rem .4rem; font-size: .75rem; line-height: 1.3; overflow-wrap: normal; word-break: normal; hyphens: auto; }
+.dt-gallery { grid-template-columns: minmax(0, 1fr); }
+.dt-block, .js .tiles > .case-detail { min-width: 0; }
+.case-detail .dt-col ul { list-style: disc; padding-left: 1.1em; }
+.case-detail .dt-col li::marker { color: var(--muted); }

@@ -13,6 +13,7 @@
      7. Landing toy       (simplified illustration, NOT project results)
      8. VTOL landing-page link
      9. Contents          (left rail / "Contents" menu: marks where you are)
+    10. Project tiles     (opens a project's details under its row)
 */
 (function () {
   'use strict';
@@ -610,5 +611,115 @@
         paint();
       }, { threshold: [0.98, 1] }).observe(targets[targets.length - 1].node);
     }
+  });
+
+  /* ------------------------------------------------------------------
+     10. Project tiles. Each <article class="case"> holds a tile and its
+         detail panel (.case-detail). The CSS hides the panels when this
+         script can run (html.js); choosing a tile moves its panel into the
+         group's grid, right after the last tile of the same visual row, so
+         the neighbouring tiles stay where they are. One panel per group.
+         The tile's title link points at the panel (#id-d), so without this
+         block it is a plain jump to the details shown in full.
+         Rail and "Contents" links point at the article: they open it too.
+     ------------------------------------------------------------------ */
+  safe('tiles', function () {
+    var grids = $$('.tiles');
+    if (!grids.length) return;
+
+    function parts(art) {
+      return { art: art, link: $('.tile-link', art), panel: document.getElementById(art.id + '-d') };
+    }
+    function tiles(grid) { return $$(':scope > .case', grid); }
+
+    // At two columns a lone last tile spans the row, so rows stay even.
+    function markOdd(grid) {
+      var normal = tiles(grid).filter(function (a) { return !/\bcase-(wide|half)\b/.test(a.className); });
+      normal.forEach(function (a) { a.classList.remove('is-last-odd'); });
+      if (normal.length % 2) normal[normal.length - 1].classList.add('is-last-odd');
+    }
+
+    function place(grid, p) {
+      var row = tiles(grid).filter(function (a) { return a.offsetTop === p.art.offsetTop; });
+      var last = row[row.length - 1] || p.art;
+      grid.insertBefore(p.panel, last.nextElementSibling);
+      var g = grid.getBoundingClientRect(), r = p.art.getBoundingClientRect();
+      p.panel.style.setProperty('--notch', (r.left - g.left + r.width / 2) + 'px');
+    }
+
+    function close(p, focusBack) {
+      p.art.classList.remove('is-open');
+      p.link.setAttribute('aria-expanded', 'false');
+      p.panel.hidden = true;
+      p.art.appendChild(p.panel); // back inside its article
+      if (focusBack) p.link.focus();
+    }
+
+    function open(p, scroll) {
+      var grid = p.art.parentNode;
+      $$('.case.is-open', grid).forEach(function (a) { if (a !== p.art) close(parts(a)); });
+      p.art.classList.add('is-open');
+      p.link.setAttribute('aria-expanded', 'true');
+      p.panel.hidden = false;
+      place(grid, p);
+      window.dispatchEvent(new Event('resize')); // strips in the panel re-measure themselves
+      if (scroll) {
+        var top = ($('.top') ? $('.top').offsetHeight : 56) + 16;
+        var y = p.art.getBoundingClientRect().top + window.pageYOffset - top;
+        window.scrollTo({ top: y, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+      }
+    }
+
+    grids.forEach(function (grid) {
+      markOdd(grid);
+      tiles(grid).forEach(function (art) {
+        var p = parts(art);
+        if (!p.link || !p.panel) return;
+        p.panel.hidden = true;
+        p.link.setAttribute('aria-expanded', 'false');
+        var btn = el('button', { class: 'ibtn dt-close', type: 'button', 'data-ico': 'close' });
+        var label = function () { btn.setAttribute('aria-label', t('ui.close')); btn.title = t('ui.close'); };
+        btn.addEventListener('click', function () { close(p, true); });
+        document.addEventListener('langchange', label);
+        label();
+        p.panel.insertBefore(btn, p.panel.firstChild);
+        p.link.addEventListener('click', function (e) {
+          e.preventDefault();
+          if (art.classList.contains('is-open')) close(p); else open(p, false);
+        });
+        p.panel.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !e.defaultPrevented) close(p, true);
+        });
+      });
+    });
+
+    // Keep an open panel under its row when the columns change.
+    var timer;
+    window.addEventListener('resize', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        grids.forEach(function (grid) {
+          markOdd(grid);
+          var a = $(':scope > .case.is-open', grid);
+          if (a) place(grid, parts(a));
+        });
+      }, 120);
+    });
+
+    // A link to a project (rail, "Contents", a shared URL) opens its details.
+    function fromHash() {
+      var id = decodeURIComponent(location.hash.slice(1)).replace(/-d$/, '');
+      var art = id && document.getElementById(id);
+      if (art && art.classList.contains('case') && art.parentNode.classList.contains('tiles') && !art.classList.contains('is-open')) {
+        open(parts(art), true);
+      }
+    }
+    window.addEventListener('hashchange', fromHash);
+    $$('#rail a[href^="#"], #toc a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (a.getAttribute('href') === location.hash) setTimeout(fromHash, 0);
+      });
+    });
+    fromHash();
   });
 })();

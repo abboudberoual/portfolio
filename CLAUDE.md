@@ -3,8 +3,8 @@
 > **Dec 7, 2026: redesign live.** `index.html` is now a self-contained page (its CSS and JS are
 > inline; it no longer uses `assets/css/site.css`, `assets/js/site.js` or `assets/js/i18n.js`).
 > It is English only and light only for now; French and dark theme are to be restored. Edit
-> `index.html` directly. The previous version is kept at the git tag `pre-redesign-2026-12-07`
-> (restore with `git checkout pre-redesign-2026-12-07 -- index.html`).
+> `index.html` directly. The previous version is commit `3fca2ff` (Nov 30, 2026)
+> (restore with `git checkout 3fca2ff -- index.html`).
 > What changed: full-width chapter openers (own photos, a looping engine video for Hardware,
 > credited Unsplash/NASA images for Software, Experience and the footer), a filmstrip of real
 > pictures per project, the L1 build as an opt-in scroll sequence, a right-edge "where you are"

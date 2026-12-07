@@ -1,718 +1,288 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aboud Beroual – software and flight hardware</title>
 <meta name="description" content="Aboud Beroual is an aerospace engineering student at Concordia University in Montreal who builds software and flight hardware: a rewards-routing engine, a Chrome extension, a certified high-power rocket and a landing simulator.">
-<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#EEF1F2">
 <link rel="canonical" href="https://abboudberoual.github.io/portfolio/">
-<link rel="alternate" hreflang="en" href="https://abboudberoual.github.io/portfolio/">
-<link rel="alternate" hreflang="fr" href="https://abboudberoual.github.io/portfolio/?lang=fr">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abboudberoual.github.io/portfolio/">
 <meta property="og:locale" content="en_CA">
-<meta property="og:locale:alternate" content="fr_CA">
 <meta property="og:title" content="Aboud Beroual – software and flight hardware">
 <meta property="og:description" content="Aerospace engineering student at Concordia University, Montreal. Projects in software and flight hardware, with the build photos and working demos.">
-<meta property="og:image" content="https://abboudberoual.github.io/portfolio/assets/img/l1-launch.jpg">
+<meta property="og:image" content="assets/img/l1-launch.jpg">
 <meta property="og:image:width" content="1068">
 <meta property="og:image:height" content="1600">
 <meta property="og:image:alt" content="A yellow and black high-power rocket leaving the launch pad on a column of white smoke.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aboud Beroual – software and flight hardware">
 <meta name="twitter:description" content="Aerospace engineering student at Concordia University, Montreal. Projects in software and flight hardware.">
-<meta name="twitter:image" content="https://abboudberoual.github.io/portfolio/assets/img/l1-launch.jpg">
+<meta name="twitter:image" content="assets/img/l1-launch.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400..700&family=Radio+Canada:wght@300..700&display=swap">
+<style>
+/* Plan: the photographs lead. Light overcast-sky page taken from the launch photo; one dark stage for the build sequence;
+   every project is a filmstrip of real pictures that runs off the right edge; text sits left-aligned underneath, short. */
+:root{color-scheme:light;--sky:#EEF1F2;--band:#D3DADF;--well:#F8FAFA;--ink:#131A22;--steel:#55606B;--rule:#D2D8DB;--flight:#F0BC00;--on-dark:#EDF0F2;
+--display:"Radio Canada Big","Radio Canada","Avenir Next","Segoe UI",sans-serif;--text:"Radio Canada","Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
+--gut:clamp(16px,4vw,56px);--reel-h:clamp(260px,58vh,620px)}
+*{box-sizing:border-box}html{background:var(--sky);scroll-behavior:smooth}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 17px/1.5 var(--text);overflow-x:clip}
+img,video{display:block;max-width:100%}h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-color:var(--flight);text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--flight);outline-offset:3px}
+@font-face{font-family:"SI";src:url(assets/fonts/si-subset.woff2) format("woff2");font-display:block}
+.si-android::before{content:"\ea80"}.si-apple::before{content:"\eac5"}.si-arduino::before{content:"\eada"}.si-bluetooth::before{content:"\eb76"}.si-claude::before{content:"\ec14"}.si-cplusplus::before{content:"\ebbb"}.si-docker::before{content:"\ed1b"}.si-espressif::before{content:"\ed90"}.si-express::before{content:"\eda4"}.si-fastapi::before{content:"\edbd"}.si-firefoxbrowser::before{content:"\ede1"}.si-flask::before{content:"\edec"}.si-geopandas::before{content:"\ee51"}.si-githubactions::before{content:"\ee65"}.si-githubpages::before{content:"\ee67"}.si-googlechrome::before{content:"\ee9c"}.si-googleearthengine::before{content:"\eeab"}.si-googlemaps::before{content:"\eeb3"}.si-javascript::before{content:"\efcb"}.si-kotlin::before{content:"\f048"}.si-modelcontextprotocol::before{content:"\f166"}.si-nodedotjs::before{content:"\f1e8"}.si-notion::before{content:"\f1f8"}.si-numpy::before{content:"\f206"}.si-obsidian::before{content:"\f215"}.si-pandas::before{content:"\f292"}.si-pytest::before{content:"\f36b"}.si-python::before{content:"\f36c"}.si-react::before{content:"\f3b5"}.si-rust::before{content:"\f438"}.si-scikitlearn::before{content:"\f45d"}.si-selenium::before{content:"\f473"}.si-siemens::before{content:"\f49f"}.si-sqlite::before{content:"\f50e"}.si-strava::before{content:"\f53f"}.si-streamlit::before{content:"\f541"}.si-swift::before{content:"\f56c"}.si-typescript::before{content:"\f641"}.si-vite::before{content:"\f6ae"}.si-vitest::before{content:"\f6b1"}.si-webassembly::before{content:"\f6e8"}
+.stack-row{display:flex;flex-wrap:wrap;gap:7px 8px;margin-top:18px;max-width:46em}.stack-row li{display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--well);font-size:14px;font-weight:500;line-height:1.3}
+.stack-row i{font:normal 15px/1 "SI";color:var(--ink);margin-left:-2px}.also{color:var(--steel);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
 
-<!-- Theme and language are decided before first paint, so there is no flash.
-     Keep this tiny and in sync with the storage keys used in assets/js/site.js. -->
-<script>
-(function () {
-  var d = document.documentElement, t = null, l = null;
-  try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
-  if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
-  var q = /[?&]lang=(en|fr)\b/.exec(location.search), h = /^#(en|fr)$/.exec(location.hash);
-  if (q) l = q[1]; else if (h) l = h[1];
-  if (l !== 'en' && l !== 'fr') l = /^fr/i.test(navigator.language || '') ? 'fr' : 'en';
-  d.lang = l;
-  d.className = 'js' + (l === 'fr' ? ' i18n-pending' : '');
-  setTimeout(function () { d.classList.remove('i18n-pending'); }, 1500);
-})();
-</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400..700&family=Radio+Canada:ital,wght@0,300..700;1,300..700&display=swap">
-<link rel="stylesheet" href="assets/css/site.css">
-</head>
-
-<body>
-<a class="skip" href="#hardware" data-i18n="nav.skip">Skip to projects</a>
-
-<!-- ================================================================
-     Header
-     ================================================================ -->
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="#top" aria-label="Aboud Beroual, back to top" data-i18n-attrs="aria-label:nav.home">
-      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path d="M4 27 C8 6 14 5 17 5 C22 5 26 14 28 27" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="5" r="3.2" fill="var(--accent)"/></svg>
-      <span>Aboud Beroual</span>
-    </a>
-    <!-- Small screens: the page contents as a disclosure. Wide screens use the left rail instead.
-         Keep this list and the rail's list (nav#rail, below) identical. -->
-    <nav class="toc" aria-label="Contents" data-i18n-attrs="aria-label:rail.contents">
-      <details id="toc">
-        <summary data-i18n="rail.contents">Contents</summary>
-        <ul class="toc-list">
-          <li>
-            <a class="nav-group" href="#hardware" data-i18n="groups.hardware">Hardware</a>
-            <ul>
-              <li><a href="#l1-rocket" data-i18n="rail.l1">Level 1 certification flight</a></li>
-              <li><a href="#lander" data-i18n="rail.lander">Self-landing rocket</a></li>
-              <li><a href="#aft-section" data-i18n="rail.aft">Space Concordia structures</a></li>
-              <li><a href="#vt-1" data-i18n="rail.vt">Bike trainer controller</a></li>
-            </ul>
-          </li>
-          <li>
-            <a class="nav-group" href="#software" data-i18n="groups.software">Software</a>
-            <ul>
-              <li><a href="#alchemy" data-i18n="rail.alchemy">Credit-card rewards startup</a></li>
-              <li><a href="#lectern" data-i18n="rail.lectern">Lecture-notes extension</a></li>
-              <li><a href="#reviewhub" data-i18n="rail.reviewhub">Document review app (CSA)</a></li>
-              <li><a href="#cadence" data-i18n="rail.cadence">AI endurance coach app</a></li>
-              <li><a href="#patents" data-i18n="more.pat.title">Patent classification with LLMs</a></li>
-            </ul>
-          </li>
-          <li>
-            <a class="nav-group" href="#research" data-i18n="groups.research">Research</a>
-            <ul>
-              <li><a href="#alphaearth" data-i18n="rail.alphaearth">Satellite AI for solar siting</a></li><li><a href="#article" data-i18n="rail.article">The energy transition paradox</a></li>
-              <li><a href="#hydrogen" data-i18n="more.h2.title">Hydrogen for general-aviation airports</a></li>
-              <li><a href="#ultrasound" data-i18n="more.us.title">Training data for cardiac view classification</a></li>
-              <li><a href="#spaceport" data-i18n="rail.spaceport">Spaceport siting in Canada</a></li>
-            </ul>
-          </li>
-          <li>
-            <ul class="nav-rest">
-              <li><a class="nav-group" href="#experience" data-i18n="nav.experience">Experience</a></li>
-              <li><a class="nav-group" href="#about" data-i18n="nav.about">About</a></li>
-              <li><a class="nav-group" href="#contact" data-i18n="nav.contact">Contact</a></li>
-            </ul>
-          </li>
-        </ul>
-      </details>
-    </nav>
-    <!-- Controls need JavaScript, so they stay hidden until site.js shows them. -->
-    <div class="controls" id="controls" hidden>
-      <div class="seg seg-lang" role="group" aria-label="Language" data-i18n-attrs="aria-label:ui.language">
-        <button type="button" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
-        <button type="button" data-lang="fr" lang="fr" aria-pressed="false" aria-label="Français">FR</button>
-      </div>
-      <div class="seg seg-theme" role="group" aria-label="Theme" data-i18n-attrs="aria-label:ui.theme">
-        <button type="button" data-theme-set="system" aria-pressed="true" aria-label="Match system theme" title="Match system theme" data-i18n-attrs="aria-label:ui.themeSystem, title:ui.themeSystem">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2.5 A5.5 5.5 0 0 1 8 13.5 Z" fill="currentColor"/></svg>
-        </button>
-        <button type="button" data-theme-set="light" aria-pressed="false" aria-label="Light theme" title="Light theme" data-i18n-attrs="aria-label:ui.themeLight, title:ui.themeLight">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="currentColor"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.05 3.05l1.4 1.4M11.55 11.55l1.4 1.4M3.05 12.95l1.4-1.4M11.55 4.45l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-        </button>
-        <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme" data-i18n-attrs="aria-label:ui.themeDark, title:ui.themeDark">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5 6 6 0 1 0 13.5 9.6Z" fill="currentColor"/></svg>
-        </button>
-      </div>
-    </div>
-  </div>
-</header>
-
-<!-- .page: on wide screens a two-column grid, the rail and the page body. -->
-<!-- ================================================================
-     Hero: full-bleed photo (the Level 1 flight), text on the sky.
-     Below 760 px the photo sits above the text instead of behind it.
-     ================================================================ -->
-<section class="hero" id="top" aria-labelledby="hero-name">
-  <div class="hero-media">
-    <img src="assets/img/bands/hero-launch.jpg"
-         srcset="assets/img/bands/hero-launch-1200.jpg 1200w, assets/img/bands/hero-launch.jpg 2400w"
-         sizes="100vw" width="2400" height="2028" fetchpriority="high"
-         alt="My yellow and black Level 1 rocket climbing on its certification flight, above a line of trees."
-         data-i18n-attrs="alt:hero.photoAlt">
-  </div>
-  <div class="wrap hero-inner">
-    <div class="hero-text">
-      <h1 class="hero-name" id="hero-name">Aboud Beroual</h1>
-      <p class="hero-line" data-i18n="hero.line"><span>Aerospace engineering student.</span> <span>I build software and flight hardware.</span></p>
-      <p class="hero-sub" data-i18n="hero.sub">Concordia University, Montreal. Class of 2028.</p>
-      <p class="actions">
-        <a class="btn" data-ico="download" href="assets/Aboud_Beroual_Resume.pdf" data-i18n="hero.resume">Resume (PDF)</a>
-        <a data-ico="github" href="https://github.com/abboudberoual" rel="me">GitHub</a>
-        <a data-ico="linkedin" href="https://www.linkedin.com/in/aboudberoual/" rel="me">LinkedIn</a>
-        <a data-ico="mail" href="mailto:abboudberoual@gmail.com">abboudberoual@gmail.com</a>
-      </p>
-      <div class="now">
-        <h2 class="now-h" data-i18n="hero.now">Now</h2>
-        <ul>
-          <li><b data-i18n="hero.now2org">Canadian Space Agency</b> <span data-i18n="hero.now2">Program Integration Intern</span></li>
-          <li><b>Space Concordia</b> <span data-i18n="hero.now3">Structures and payload liaison, Solid Rocketry</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<style>
+.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--gut);transition:transform .25s,background .25s}
+.top.solid{background:var(--sky);box-shadow:0 1px 0 var(--rule)}.top.away{transform:translateY(-100%)}
+.top b{font-family:var(--display);font-weight:600}.top nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}.top a{text-decoration:none}
+@media(max-width:560px){.top nav a.opt{display:none}.top{padding:10px var(--gut)}.top b{white-space:nowrap;font-size:15px}.top nav{flex-wrap:nowrap;gap:12px;font-size:14px}}
+.hero{position:relative;height:100svh;min-height:520px;overflow:hidden;display:flex;align-items:center}
+.hero-ph{position:absolute;inset:0;overflow:hidden}.hero-ph img{width:100%;height:124%;object-fit:cover;object-position:62% 40%;will-change:transform}
+.hero-txt{position:relative;padding:0 var(--gut);max-width:min(52vw,760px)}
+.hero h1{font-size:clamp(52px,9.2vw,150px);font-weight:700;letter-spacing:-.035em;line-height:.9}
+.hero .line{font:500 clamp(19px,1.9vw,27px)/1.25 var(--display);margin-top:22px;max-width:20em}.hero .line span{display:block}
+.hero .sub{color:var(--steel);margin-top:8px}
+.cue{position:absolute;left:var(--gut);bottom:22px;font-size:14px;color:var(--ink)}
+@media(max-width:760px){.hero{height:auto;min-height:0;display:block}.hero-ph{position:relative;height:66svh}.hero-ph img{object-position:60% 45%}
+.hero-txt{max-width:none;padding:26px var(--gut) 8px}.cue{display:none}}
+</style>
+<style>
+.prog{position:fixed;right:12px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;gap:12px;transition:opacity .25s,visibility .25s}
+.prog.off{opacity:0;visibility:hidden}.prog ol{display:flex;flex-direction:column;gap:1px}
+.prog a{display:flex;align-items:center;justify-content:flex-end;gap:8px;height:15px;text-decoration:none}
+.prog a::after{content:"";flex:none;height:2px;width:10px;background:var(--steel);opacity:.6;transition:width .2s,background .2s,opacity .2s}
+.prog a span{font-size:12.5px;font-weight:600;line-height:1.3;color:var(--ink);background:var(--sky);padding:1px 7px;border-radius:2px;box-shadow:0 0 0 1px var(--rule);white-space:nowrap;opacity:0;transform:translateX(4px);transition:opacity .2s,transform .2s;pointer-events:none}
+.prog a:hover span,.prog a:focus-visible span,.prog a.on span{opacity:1;transform:none}
+.prog a:hover::after{opacity:1;width:16px}.prog a.on::after{width:26px;background:var(--flight);opacity:1}
+.prog a.done::after{opacity:.95;background:var(--ink)}
+@media(max-width:900px){.prog{top:0;left:0;right:0;transform:none;flex-direction:row;gap:5px;padding:0 4px;z-index:25}.prog ol{flex-direction:row;flex:1;gap:2px}.prog ol:last-child{flex:.4}
+.prog li{flex:1}.prog a{height:5px;justify-content:stretch}.prog a::after{width:100%!important;height:3px;flex:1}.prog a span{display:none}}
+</style>
+<nav class="prog" id="prog" aria-label="Where you are on the page"><ol><li><a href="#l1-rocket"><span>Level 1 certification flight</span></a></li><li><a href="#lander"><span>Self-landing rocket</span></a></li><li><a href="#aft-section"><span>Space Concordia structures</span></a></li><li><a href="#vt-1-hw"><span>Trainer controller</span></a></li></ol><ol><li><a href="#alchemy"><span>Credit-card rewards startup</span></a></li><li><a href="#lectern"><span>Lecture-notes extension</span></a></li><li><a href="#cadence"><span>AI endurance coach app</span></a></li><li><a href="#vt-1-sw"><span>Trainer web app</span></a></li><li><a href="#reviewhub"><span>Document review app (CSA)</span></a></li><li><a href="#patents"><span>Patent classification with LLMs</span></a></li></ol><ol><li><a href="#alphaearth"><span>Satellite AI for solar siting</span></a></li><li><a href="#spaceport"><span>Spaceport siting in Canada</span></a></li><li><a href="#hydrogen"><span>Hydrogen for general-aviation airports</span></a></li><li><a href="#ultrasound"><span>Training data for cardiac view classification</span></a></li><li><a href="#article"><span>The energy transition paradox</span></a></li></ol><ol><li><a href="#experience"><span>Experience</span></a></li><li><a href="#about"><span>About</span></a></li></ol></nav>
+<header class="top" id="top"><b>Aboud Beroual</b><nav aria-label="Sections"><a href="#hardware">Hardware</a><a href="#software">Software</a><a href="#research">Research</a><a class="opt" href="#experience">Experience</a><a class="opt" href="#about">About</a></nav></header>
+<section class="hero" aria-labelledby="name">
+<div class="hero-ph"><img data-par=".16" src="assets/img/bands/hero-launch.jpg" srcset="assets/img/bands/hero-launch-1200.jpg 1200w, assets/img/bands/hero-launch.jpg 2400w" sizes="100vw" width="2400" height="2028" fetchpriority="high" alt="My yellow and black Level 1 rocket climbing on its certification flight, above a line of trees."></div>
+<div class="hero-txt"><h1 id="name">Aboud Beroual</h1><p class="line" data-i18n="hero.line"><span>Aerospace engineering student.</span> <span>I build software and flight hardware.</span></p><p class="sub" data-i18n="hero.sub">Concordia University, Montreal. Class of 2028.</p></div>
 </section>
 
-<!-- Key figures: real numbers only, each also stated in its project. -->
-<section class="keyfigs" aria-label="Key figures" data-i18n-attrs="aria-label:kf.label">
-  <div class="wrap">
-    <dl>
-      <div><dd data-i18n="kf.n1">75%+</dd><dt data-i18n="kf.l1">less contract review time with the tool I built at the Canadian Space Agency</dt></div>
-      <div><dd data-i18n="kf.n2">2,100 ft</dd><dt data-i18n="kf.l2">Level 1 high-power rocket certification flight</dt></div>
-      <div><dd data-i18n="kf.n3">3,500+</dd><dt data-i18n="kf.l3">cardiac ultrasound images classified to train an AI model</dt></div>
-      <div><dd data-i18n="kf.n4">3,472</dd><dt data-i18n="kf.l4">US solar farms used to test Google DeepMind’s satellite AI</dt></div>
-    </dl>
-  </div>
-</section>
-
-<div class="page">
-
-<!-- ================================================================
-     Left rail (wide screens): the page contents, grouped.
-     Plain anchor links; site.js (block 9) only marks where the visitor is.
-     To add a project: add its link here AND in the header's "Contents" list.
-     ================================================================ -->
-<nav class="rail" id="rail" aria-label="On this page" data-i18n-attrs="aria-label:rail.label">
-  <ul class="rail-list">
-    <li>
-      <a class="nav-group" href="#hardware" data-i18n="groups.hardware">Hardware</a>
-      <ul>
-        <li><a href="#l1-rocket" data-i18n="rail.l1">Level 1 certification flight</a></li>
-        <li><a href="#lander" data-i18n="rail.lander">Self-landing rocket</a></li>
-        <li><a href="#aft-section" data-i18n="rail.aft">Space Concordia structures</a></li>
-        <li><a href="#vt-1" data-i18n="rail.vt">Bike trainer controller</a></li>
-      </ul>
-    </li>
-    <li>
-      <a class="nav-group" href="#software" data-i18n="groups.software">Software</a>
-      <ul>
-        <li><a href="#alchemy" data-i18n="rail.alchemy">Credit-card rewards startup</a></li>
-        <li><a href="#lectern" data-i18n="rail.lectern">Lecture-notes extension</a></li>
-        <li><a href="#reviewhub" data-i18n="rail.reviewhub">Document review app (CSA)</a></li>
-        <li><a href="#cadence" data-i18n="rail.cadence">AI endurance coach app</a></li>
-        <li><a href="#patents" data-i18n="more.pat.title">Patent classification with LLMs</a></li>
-      </ul>
-    </li>
-    <li>
-      <a class="nav-group" href="#research" data-i18n="groups.research">Research</a>
-      <ul>
-        <li><a href="#alphaearth" data-i18n="rail.alphaearth">Satellite AI for solar siting</a></li><li><a href="#article" data-i18n="rail.article">The energy transition paradox</a></li>
-        <li><a href="#hydrogen" data-i18n="more.h2.title">Hydrogen for general-aviation airports</a></li>
-        <li><a href="#ultrasound" data-i18n="more.us.title">Training data for cardiac view classification</a></li>
-              <li><a href="#spaceport" data-i18n="rail.spaceport">Spaceport siting in Canada</a></li>
-      </ul>
-    </li>
-    <li>
-      <ul class="nav-rest">
-        <li><a class="nav-group" href="#experience" data-i18n="nav.experience">Experience</a></li>
-        <li><a class="nav-group" href="#about" data-i18n="nav.about">About</a></li>
-        <li><a class="nav-group" href="#contact" data-i18n="nav.contact">Contact</a></li>
-      </ul>
-    </li>
-  </ul>
-</nav>
-
-<div class="page-body">
-<main id="main">
+<style>
+.nums dd{font:600 clamp(30px,3.6vw,56px)/1 var(--display);letter-spacing:-.03em}
+.nums dt{color:var(--steel);font-size:15px;line-height:1.35;margin-top:8px;max-width:17em}
+</style>
 
 
-<!-- ================================================================
-     Hardware
-     Featured projects first (<article class="project">), then a compact
-     index (<article class="row"> inside .index). A new entry also needs its
-     link in the rail and in the header's "Contents" list.
-     ================================================================ -->
-<section class="section group" id="hardware" aria-labelledby="hardware-h">
-  <div class="band band-photo band-parts">
-    <div class="wrap"><header class="chapter chapter-band"><span class="chapter-n" aria-hidden="true">01</span><h2 class="section-h chapter-h" id="hardware-h" data-i18n="groups.hardware">Hardware</h2><p class="chapter-sub" data-i18n="case.ch.hardware">Flight hardware, test stands and embedded systems</p></header></div>
-    <p class="band-credit" data-i18n="band.hardware">Parts for my Level 1 rocket, laid out before assembly.</p>
-  </div>
-  <div class="wrap">
-    <div class="tiles">
-<article class="case case-wide" id="l1-rocket">
-<div class="tile"><div class="tile-fig tile-row" aria-hidden="true"><img style="--r:.75" src="assets/img/l1-parts-800.jpg" width="600" height="800" loading="lazy" alt=""><img style="--r:.75" src="assets/img/l1-field-800.jpg" width="600" height="800" loading="lazy" alt=""><img style="--r:.668" src="assets/img/l1-launch-800.jpg" width="534" height="800" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.l1.c1">Personal project</li><li data-i18n="case.l1.c2">October 2026</li><li class="status is-on" data-i18n="l1.status">Flown</li></ul><h3 id="l1-rocket-h"><a class="tile-link" href="#l1-rocket-d" aria-controls="l1-rocket-d" data-i18n="l1.title">High-power rocketry: Level 1 certification flight</a></h3><p class="lede" data-i18n="case.l1.lede">I designed, built and flew a high-power rocket to earn my Level 1 certification. It reached 2,100 ft and came back intact.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="l1-rocket-d" role="region" aria-labelledby="l1-rocket-h"><div class="dt-gallery"><div class="dt-block"><div class="build" id="build">
-<h4 class="build-h" data-i18n="l1.buildH">The build, from the parts table to the recovery field</h4>
-<div class="build-stage" id="build-stage"></div>
-<ol class="build-list" id="build-list">
-<li><figure>
-<a data-h="1600" data-w="1200" href="assets/img/l1-parts.jpg"><img alt="Rocket parts on a workbench: a white body tube, a red PETG nosecone, three black plywood fins and a plywood bulkhead." data-i18n-attrs="alt:l1.s1alt" height="800" loading="lazy" src="assets/img/l1-parts-800.jpg" width="600"></a>
-<figcaption><b data-i18n="l1.s1t">Parts</b> <span data-i18n="l1.s1">Everything laid out before assembly: body tube, PETG-printed nosecone, and laser-cut plywood fins and bulkhead.</span></figcaption>
-</figure></li>
-<li><figure>
-<a data-h="1600" data-w="900" href="assets/img/l1-fin-can.jpg"><img alt="Black plywood fins slotted around a motor tube, held by a red 3D-printed fin can." data-i18n-attrs="alt:l1.s2alt" height="800" loading="lazy" src="assets/img/l1-fin-can-800.jpg" width="450"></a>
-<figcaption><b data-i18n="l1.s2t">Fin can</b> <span data-i18n="l1.s2">Plywood fins and motor tube assembled on the 3D-printed fin can.</span></figcaption>
-</figure></li>
-<li><figure>
-<a data-h="1280" data-w="720" href="assets/img/l1-assembled.jpg"><img alt="The assembled rocket standing upright in a workshop, white body with a red nosecone." data-i18n-attrs="alt:l1.s3alt" height="800" loading="lazy" src="assets/img/l1-assembled-800.jpg" width="450"></a>
-<figcaption><b data-i18n="l1.s3t">Assembled</b> <span data-i18n="l1.s3">The airframe together and standing in the workshop, before paint.</span></figcaption>
-</figure></li>
-<li><figure>
-<a data-h="1600" data-w="1200" href="assets/img/l1-painted.jpg"><img alt="The rocket in a spray booth, painted yellow with a black fin section." data-i18n-attrs="alt:l1.s4alt" height="800" loading="lazy" src="assets/img/l1-painted-800.jpg" width="600"></a>
-<figcaption><b data-i18n="l1.s4t">Painted</b> <span data-i18n="l1.s4">Yellow and black, in the spray booth.</span></figcaption>
-</figure></li>
-<li><figure>
-<a data-h="1397" data-w="1048" href="assets/img/l1-field.jpg"><img alt="Aboud kneeling in a harvested field beside the yellow and black rocket, with launch rails and other fliers in the background." data-i18n-attrs="alt:l1.s7alt" height="800" loading="lazy" src="assets/img/l1-field-800.jpg" width="600"></a>
-<figcaption><b data-i18n="l1.s7t">On the field</b> <span data-i18n="l1.s7">At the Ciel d’Octobre launch.</span></figcaption>
-</figure></li>
-<li><figure>
-<a data-h="1600" data-w="1068" href="assets/img/l1-launch.jpg"><img alt="The rocket leaving the pad above a cloud of white smoke." data-i18n-attrs="alt:l1.s5alt" height="800" loading="lazy" src="assets/img/l1-launch-800.jpg" width="534"></a>
-<figcaption><b data-i18n="l1.s5t">Launch</b> <span data-i18n="l1.s5">Leaving the pad on an H135 motor, 18 October 2026.</span></figcaption>
-</figure></li>
-<li><figure>
-<a data-h="1399" data-w="1049" href="assets/img/l1-recovered.jpg"><img alt="The rocket lying in grass with its orange parachute beside it." data-i18n-attrs="alt:l1.s6alt" height="800" loading="lazy" src="assets/img/l1-recovered-800.jpg" width="600"></a>
-<figcaption><b data-i18n="l1.s6t">Recovered</b> <span data-i18n="l1.s6">Found in the grass with the parachute attached. Intact.</span></figcaption>
-</figure></li>
-</ol>
-</div></div><div class="dt-row"><figure style="--r:1.557">
-<video aria-label="Time-lapse of the red fin can being 3D printed, 52 seconds, no sound." controls data-i18n-attrs="aria-label:l1.videoLabel" height="822" loop muted playsinline poster="assets/img/l1-fincan-print-poster.jpg" preload="none" width="1280">
-<source src="assets/img/l1-fincan-print.mp4" type="video/mp4">
-<a data-i18n="l1.videoFallback" href="assets/img/l1-fincan-print.mp4">Download the time-lapse (MP4, 6.9 MB)</a>
-</video>
-<figcaption data-i18n="l1.videoCap">Printing the fin can. 52-second time-lapse, no sound.</figcaption>
-</figure><figure style="--r:1.395">
-<a class="zoomable" data-h="734" data-w="1024" href="assets/img/l1-openrocket-profile.png">
-<img alt="OpenRocket chart of the planned Level 1 flight, plotting altitude, vertical velocity and vertical acceleration against time." data-i18n-attrs="alt:l1.profileAlt" height="734" loading="lazy" src="assets/img/l1-openrocket-profile.png" width="1024">
-</a>
-<figcaption data-i18n="l1.profileCap">The OpenRocket flight profile used to plan the flight.</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.l1.n1">2,100 ft</dd><dt data-i18n="case.l1.n1l">apogee</dt></div><div><dd data-i18n="case.l1.n2">H135</dd><dt data-i18n="case.l1.n2l">motor</dt></div><div><dd data-i18n="case.l1.n3">Level 1</dd><dt data-i18n="case.l1.n3l">high-power certification</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="l1.b1">Simulated the flight in OpenRocket and tuned stability for a windy launch day.</li>
+<style>
+.chapter{padding:clamp(56px,9vw,140px) var(--gut) clamp(20px,3vw,40px)}
+.chapter h2{font-size:clamp(56px,13vw,220px);font-weight:700;letter-spacing:-.045em;line-height:.86}
+.chapter-photo{position:relative;height:clamp(340px,78svh,820px);padding:0;overflow:hidden;background:var(--ink);display:flex;align-items:flex-end}
+.chapter-vid::after{inset:0;background:linear-gradient(to top,rgba(9,13,20,.85),rgba(9,13,20,.4) 45%,rgba(9,13,20,.12))}
+.chapter-photo video.bg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.chapter-photo img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;will-change:transform}
+.chapter-dark img{object-position:50% 46%}.chapter-photo::after{content:"";position:absolute;inset:40% 0 0 0;background:linear-gradient(to bottom,rgba(9,13,20,0),rgba(9,13,20,.72))}
+.credit{position:absolute;right:var(--gut);bottom:10px;z-index:2;max-width:46%;text-align:right;font-size:12px;line-height:1.3;color:rgba(237,240,242,.72);text-decoration:none}.credit:hover{color:var(--on-dark);text-decoration:underline}
+@media(max-width:700px){.credit{max-width:none;left:var(--gut);right:var(--gut);bottom:6px;text-align:left;font-size:11px}.chapter-photo h2{padding-bottom:46px}}
+.chapter-photo h2{position:relative;z-index:1;color:var(--on-dark);padding:0 var(--gut) clamp(18px,3vw,40px)}
+</style>
+<header class="chapter chapter-photo chapter-vid"><video class="bg" data-src-small="assets/img/bands/hw-engines-1280.mp4" data-src="assets/img/bands/hw-engines.mp4" poster="assets/img/bands/hw-engines-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><h2 id="hardware">Hardware</h2></header>
+
+<style>
+.seq{position:relative;height:calc(7 * 85svh + 100svh);background:var(--ink);color:var(--on-dark)}
+.stage{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) auto;align-items:center;gap:var(--gut);padding:64px var(--gut) 28px;overflow:hidden}
+.seq-cap{position:relative;min-height:13em}.seq-cap li{position:absolute;inset:0;opacity:0;transition:opacity .35s;display:flex;flex-direction:column;justify-content:center}
+.seq-cap li.on{opacity:1}.seq-cap b{font:700 clamp(40px,6.4vw,104px)/.92 var(--display);letter-spacing:-.04em}
+.seq-cap span{margin-top:18px;max-width:22em;color:#B9C2CA}
+.seq-count{font:500 15px/1 var(--display);font-variant-numeric:tabular-nums;color:#B9C2CA;margin-bottom:14px}
+.seq-ph{position:relative;height:100%;min-height:0}.seq-ph li{position:absolute;inset:0;opacity:0;transition:opacity .5s,transform .7s;transform:scale(1.035);display:flex;align-items:center;justify-content:center}
+.seq-ph li.on{opacity:1;transform:none}.seq-ph img{max-height:100%;width:auto;height:auto;max-width:100%;border-radius:3px}
+.ticks{display:flex;flex-direction:column;gap:6px}.ticks button{display:block;width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.ticks button::after{content:"";position:absolute;right:0;top:12px;height:2px;width:12px;background:#6B7783;transition:width .25s,background .25s}
+.ticks li.on button::after{width:26px;background:var(--flight)}
+@media(max-width:760px){.stage{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto;gap:14px;padding:58px var(--gut) 18px}
+.seq-ph{grid-row:1}.seq-txt{grid-row:2}.ticks{grid-row:3}.seq-cap{min-height:8.2em}.seq-cap li{justify-content:flex-start}.seq-cap span{margin-top:8px;font-size:15.5px}.ticks{flex-direction:row}
+.ticks button::after{left:0;right:auto;top:12px;width:18px}.ticks li.on button::after{width:26px}.seq-count{margin-bottom:6px}}
+</style>
+
+
+<style>
+.build-open{font:inherit;font-weight:600;color:var(--ink);background:var(--flight);border:0;border-radius:999px;padding:10px 18px;cursor:pointer}.build-open:hover{background:var(--ink);color:var(--on-dark)}
+.seq-close{position:absolute;top:18px;right:var(--gut);z-index:3;font:inherit;font-weight:600;color:var(--on-dark);background:transparent;border:1.5px solid #6B7783;border-radius:999px;padding:8px 16px;cursor:pointer}.seq-close:hover{border-color:var(--flight);color:var(--flight)}
+.seq{margin-top:clamp(32px,5vw,64px)}
+.proj{padding:clamp(48px,6.5vw,96px) 0}.proj.alt{background:var(--band)}.proj.alt .reel img{box-shadow:0 0 0 1px rgba(19,26,34,.06)}.proj + .proj,.seq + .proj{margin-top:0}
+.reel-wrap{position:relative}
+.reel{display:flex;gap:10px;height:var(--reel-h);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;padding:0 var(--gut);scroll-padding-left:var(--gut);scrollbar-width:none;cursor:grab}
+.reel::-webkit-scrollbar{display:none}.reel li{flex:none;height:100%;scroll-snap-align:start}
+.reel img,.reel video{height:100%;width:auto;max-width:none;background:#fff;border-radius:3px}
+.reel-ctl{position:absolute;right:var(--gut);bottom:14px;display:flex;gap:6px}
+.reel-ctl button{width:46px;height:46px;border:0;border-radius:50%;background:var(--ink);color:var(--on-dark);font:500 19px/1 var(--text);cursor:pointer}
+.reel-ctl button:hover{background:var(--flight);color:var(--ink)}.reel-ctl button:disabled{opacity:.25;cursor:default;background:var(--ink);color:var(--on-dark)}
+.proj-txt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px var(--gut);padding:26px var(--gut) 0}
+.proj-plain .proj-txt{border-top:1px solid var(--ink);margin:0 var(--gut);padding:26px 0 0}
+.proj h3{font-size:clamp(28px,3.3vw,52px)}.meta{color:var(--steel);font-size:15px;margin-bottom:10px}
+.status{display:inline-block;background:var(--flight);color:var(--ink);font-weight:600;padding:1px 8px;border-radius:2px;margin-left:6px;white-space:nowrap}
+.nums{display:flex;flex-wrap:wrap;gap:20px 44px;margin-bottom:22px}.nums div{display:flex;flex-direction:column;min-width:7em}
+.lede{font-size:19px;line-height:1.45;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-weight:600}
+.more{margin-top:18px;max-width:46em}.more summary{cursor:pointer;display:inline-block;list-style:none;font-weight:600;padding:9px 16px;border:1.5px solid var(--ink);border-radius:999px}
+.more summary::-webkit-details-marker{display:none}.more summary::after{content:" +";font-weight:400}.more[open] summary::after{content:" \2212"}
+.more summary:hover{background:var(--ink);color:var(--on-dark)}
+.more-in{padding-top:16px;display:grid;gap:18px}.more-in li{padding:9px 0;border-top:1px solid var(--rule)}.more-in .stack{color:var(--steel);font-size:15.5px}
+.feat{position:relative;margin:0 var(--gut);height:clamp(380px,74svh,780px);overflow:hidden;border-radius:3px;background:var(--ink)}
+.feat img{position:absolute;left:0;top:-8%;width:100%;height:116%;max-width:none;object-fit:cover;object-position:var(--pos);will-change:transform}
+.feat::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(to bottom,rgba(9,13,20,0),rgba(9,13,20,.8))}
+.feat-txt{position:absolute;z-index:1;left:clamp(18px,3vw,48px);right:clamp(18px,3vw,48px);bottom:clamp(20px,3.4vw,48px);color:var(--on-dark)}
+.feat-txt h3{font-size:clamp(34px,5.6vw,92px);font-weight:700;letter-spacing:-.035em;line-height:.95;max-width:14em}.feat-txt .meta{color:#C9D1D8}
+@media(max-width:700px){.feat{height:66svh}}
+@media(max-width:820px){.proj-txt{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.reel img,.reel video{max-width:calc(100vw - 2*var(--gut));object-fit:contain;background:none}}
+</style>
+<article class="proj" id="l1-rocket" aria-labelledby="l1-h">
+<div class="proj-txt" style="padding-top:0"><div class="proj-head"><p class="meta">Personal project, October 2026 <span class="status" data-i18n="l1.status">Flown</span></p><h3 id="l1-h" data-i18n="l1.title">High-power rocketry: Level 1 certification flight</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd data-i18n="case.l1.n1">2,100 ft</dd><dt data-i18n="case.l1.n1l">apogee</dt></div><div><dd data-i18n="case.l1.n2">H135</dd><dt data-i18n="case.l1.n2l">motor</dt></div><div><dd data-i18n="case.l1.n3">Level 1</dd><dt data-i18n="case.l1.n3l">high-power certification</dt></div></dl><p class="lede" data-i18n="case.l1.lede">I designed, built and flew a high-power rocket to earn my Level 1 certification. It reached 2,100 ft and came back intact.</p><ul class="stack-row" aria-label="Built with"><li><span>SolidWorks</span></li><li><span>Onshape</span></li><li><span>OpenRocket</span></li><li><span>3D printing</span></li></ul>
+<p class="links"><button type="button" class="build-open" id="build-open" aria-controls="build" aria-expanded="false">Step through the build</button></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="l1.b1">Simulated the flight in OpenRocket and tuned stability for a windy launch day.</li>
 <li data-i18n="l1.b2">Designed the fins, bulkhead and motor retainer in SolidWorks and the nosecone in Onshape. Printed the nosecone and motor retainer in PETG, laser-cut the fins and bulkhead from plywood, and assembled the airframe with epoxy.</li>
-<li data-i18n="l1.b3">Earned Level 1 High-Power Rocketry certification after passing the Transport Canada and Canadian Association of Rocketry (CAR) exams. Member of CAR and CQF.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.l1.s1">OpenRocket: flight simulation and stability for a windy day</li><li data-i18n="case.l1.s2">SolidWorks and Onshape: fins, bulkhead, motor retainer and nosecone</li><li data-i18n="case.l1.s3">PETG 3D printing, laser-cut plywood, epoxy assembly</li></ul></div></div></div></div>
+<li data-i18n="l1.b3">Earned Level 1 High-Power Rocketry certification after passing the Transport Canada and Canadian Association of Rocketry (CAR) exams. Member of CAR and CQF.</li></ul></div></details></div></div>
+<div class="reel-wrap" style="margin-top:34px"><ul class="reel" tabindex="0" aria-label="Pictures: the Level 1 build, the fin can print and the flight profile"><li><img src="assets/img/l1-parts.jpg" srcset="assets/img/l1-parts-800.jpg 600w, assets/img/l1-parts.jpg 1200w" sizes="(max-width:700px) 90vw, 50vw" width="1200" height="1600" alt="Rocket parts on a workbench: a white body tube, a red PETG nosecone, three black plywood fins and a plywood bulkhead." loading=lazy></li><li><img src="assets/img/l1-fin-can.jpg" srcset="assets/img/l1-fin-can-800.jpg 450w, assets/img/l1-fin-can.jpg 900w" sizes="(max-width:700px) 90vw, 50vw" width="900" height="1600" alt="Black plywood fins slotted around a motor tube, held by a red 3D-printed fin can." loading=lazy></li><li><img src="assets/img/l1-assembled.jpg" srcset="assets/img/l1-assembled-800.jpg 450w, assets/img/l1-assembled.jpg 720w" sizes="(max-width:700px) 90vw, 50vw" width="720" height="1280" alt="The assembled rocket standing upright in a workshop, white body with a red nosecone." loading=lazy></li><li><img src="assets/img/l1-painted.jpg" srcset="assets/img/l1-painted-800.jpg 600w, assets/img/l1-painted.jpg 1200w" sizes="(max-width:700px) 90vw, 50vw" width="1200" height="1600" alt="The rocket in a spray booth, painted yellow with a black fin section." loading=lazy></li><li><img src="assets/img/l1-field.jpg" srcset="assets/img/l1-field-800.jpg 600w, assets/img/l1-field.jpg 1048w" sizes="(max-width:700px) 90vw, 50vw" width="1048" height="1397" alt="Aboud kneeling in a harvested field beside the yellow and black rocket, with launch rails and other fliers in the background." loading=lazy></li><li><img src="assets/img/l1-launch.jpg" srcset="assets/img/l1-launch-800.jpg 534w, assets/img/l1-launch.jpg 1068w" sizes="(max-width:700px) 90vw, 50vw" width="1068" height="1600" alt="The rocket leaving the pad above a cloud of white smoke." loading=lazy></li><li><img src="assets/img/l1-recovered.jpg" srcset="assets/img/l1-recovered-800.jpg 600w, assets/img/l1-recovered.jpg 1049w" sizes="(max-width:700px) 90vw, 50vw" width="1049" height="1399" alt="The rocket lying in grass with its orange parachute beside it." loading=lazy></li><li><video src="assets/img/l1-fincan-print.mp4" poster="assets/img/l1-fincan-print-poster.jpg" width="1280" height="822" muted loop playsinline preload="none" aria-label="Time-lapse of the red fin can being 3D printed, 52 seconds, no sound."></video></li><li><img src="assets/img/l1-openrocket-profile.png" width="1024" height="734" alt="OpenRocket chart of the planned Level 1 flight, plotting altitude, vertical velocity and vertical acceleration against time." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
 </article>
-<article class="case" id="lander">
-<div class="tile"><div class="tile-fig tile-contain" aria-hidden="true"><img src="assets/img/vtol-spread.webp" width="720" height="480" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.vt.c1">Personal project</li><li data-i18n="case.vt.c2">November 2026 – present</li><li class="status" data-i18n="vtol.status">Design phase</li></ul><h3 id="lander-h"><a class="tile-link" href="#lander-d" aria-controls="lander-d" data-i18n="vtol.title">Self-landing rocket: simulator and thrust stand</a></h3><p class="lede" data-i18n="case.vt.lede">A small solid-fuel rocket meant to land upright under its own thrust. My simulator showed that timing the landing burn is not enough: real motors vary too much.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="lander-d" role="region" aria-labelledby="lander-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.5" class="plot">
-<a class="zoomable" data-h="480" data-w="720" href="assets/img/vtol-spread.webp"><img alt="Line chart of landing success against motor-to-motor thrust spread for 660 g and 750 g vehicles: 100% at 0%, about 40% at 1%, under 10% from 5% on, near 0 at 15%, with a dashed 70% target line." data-i18n-attrs="alt:vtol.fig3alt" height="480" loading="lazy" src="assets/img/vtol-spread.webp" width="720"></a>
-<figcaption data-i18n="vtol.fig3cap">Landing success falls fast as motors vary. Dashed: the 70% target.</figcaption>
-</figure><figure style="--r:1.0" class="plot">
-<a class="zoomable" data-h="1600" data-w="1600" href="assets/img/vtol-flight.webp"><img alt="Matplotlib figure with three stacked plots against time: tilt and gimbal angle, altitude, and speed, with the two motor burns shaded." data-i18n-attrs="alt:vtol.fig1alt" height="1600" loading="lazy" src="assets/img/vtol-flight.webp" width="1600"></a>
-<figcaption data-i18n="vtol.fig1cap">One simulated flight: tilt, altitude and speed. Shaded: the two motor burns.</figcaption>
-</figure></div><div class="dt-row"><figure style="--r:2.5" class="plot">
-<a class="zoomable" data-h="640" data-w="1600" href="assets/img/vtol-montecarlo.webp"><img alt="Matplotlib figure titled 0 of 100 success: touchdown speed against landing-motor thrust for 100 simulated cases, all above the dashed limit line, and apogee against boost-motor thrust." data-i18n-attrs="alt:vtol.fig2alt" height="640" loading="lazy" src="assets/img/vtol-montecarlo.webp" width="1600"></a>
-<figcaption data-i18n="vtol.fig2cap">First sweep: none of 100 simulated landings stayed under the speed limit (dashed).</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.vt.n1">~2%</dd><dt data-i18n="case.vt.n1l">of landings succeed at ±15% motor variation</dt></div><div><dd data-i18n="case.vt.n2">200 Hz</dd><dt data-i18n="case.vt.n2l">attitude control loop</dt></div><div><dd data-i18n="case.vt.n3">17</dd><dt data-i18n="case.vt.n3l">tests run on every change</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><p class="aside-note" data-i18n="vtol.result"><b>Simulation result.</b> A well-timed burn lands softly (about 1 m/s) only if the motor matches its data sheet. Real motors vary, so timing alone almost never works: about 2% of landings succeed at ±15% variation. Next step: trimming thrust after ignition.</p><ul>
-<li data-i18n="vtol.b1">Python with NumPy and Matplotlib, stepping at 1 ms.</li>
+<section class="seq" id="build" hidden aria-label="The Level 1 rocket build, from the parts table to the recovery field">
+<div class="stage"><button type="button" class="seq-close" id="seq-close">Close the build</button>
+<div class="seq-txt"><p class="seq-count" aria-hidden="true"><span id="seq-i">1</span> of 7</p><ol class="seq-cap" aria-live="polite"><li class=on><b data-i18n="l1.s1t">Parts</b><span data-i18n="l1.s1">Everything laid out before assembly: body tube, PETG-printed nosecone, and laser-cut plywood fins and bulkhead.</span></li><li><b data-i18n="l1.s2t">Fin can</b><span data-i18n="l1.s2">Plywood fins and motor tube assembled on the 3D-printed fin can.</span></li><li><b data-i18n="l1.s3t">Assembled</b><span data-i18n="l1.s3">The airframe together and standing in the workshop, before paint.</span></li><li><b data-i18n="l1.s4t">Painted</b><span data-i18n="l1.s4">Yellow and black, in the spray booth.</span></li><li><b data-i18n="l1.s7t">On the field</b><span data-i18n="l1.s7">At the Ciel d’Octobre launch.</span></li><li><b data-i18n="l1.s5t">Launch</b><span data-i18n="l1.s5">Leaving the pad on an H135 motor, 18 October 2026.</span></li><li><b data-i18n="l1.s6t">Recovered</b><span data-i18n="l1.s6">Found in the grass with the parachute attached. Intact.</span></li></ol></div>
+<ol class="seq-ph"><li class=on><img src="assets/img/l1-parts.jpg" srcset="assets/img/l1-parts-800.jpg 600w, assets/img/l1-parts.jpg 1200w" sizes="(max-width:700px) 92vw, 46vw" width="1200" height="1600" alt="Rocket parts on a workbench: a white body tube, a red PETG nosecone, three black plywood fins and a plywood bulkhead."></li><li><img src="assets/img/l1-fin-can.jpg" srcset="assets/img/l1-fin-can-800.jpg 450w, assets/img/l1-fin-can.jpg 900w" sizes="(max-width:700px) 92vw, 46vw" width="900" height="1600" alt="Black plywood fins slotted around a motor tube, held by a red 3D-printed fin can."></li><li><img src="assets/img/l1-assembled.jpg" srcset="assets/img/l1-assembled-800.jpg 450w, assets/img/l1-assembled.jpg 720w" sizes="(max-width:700px) 92vw, 46vw" width="720" height="1280" alt="The assembled rocket standing upright in a workshop, white body with a red nosecone." loading=lazy></li><li><img src="assets/img/l1-painted.jpg" srcset="assets/img/l1-painted-800.jpg 600w, assets/img/l1-painted.jpg 1200w" sizes="(max-width:700px) 92vw, 46vw" width="1200" height="1600" alt="The rocket in a spray booth, painted yellow with a black fin section." loading=lazy></li><li><img src="assets/img/l1-field.jpg" srcset="assets/img/l1-field-800.jpg 600w, assets/img/l1-field.jpg 1048w" sizes="(max-width:700px) 92vw, 46vw" width="1048" height="1397" alt="Aboud kneeling in a harvested field beside the yellow and black rocket, with launch rails and other fliers in the background." loading=lazy></li><li><img src="assets/img/l1-launch.jpg" srcset="assets/img/l1-launch-800.jpg 534w, assets/img/l1-launch.jpg 1068w" sizes="(max-width:700px) 92vw, 46vw" width="1068" height="1600" alt="The rocket leaving the pad above a cloud of white smoke." loading=lazy></li><li><img src="assets/img/l1-recovered.jpg" srcset="assets/img/l1-recovered-800.jpg 600w, assets/img/l1-recovered.jpg 1049w" sizes="(max-width:700px) 92vw, 46vw" width="1049" height="1399" alt="The rocket lying in grass with its orange parachute beside it." loading=lazy></li></ol>
+<ol class="ticks" aria-label="Build steps"><li class=on><button type="button" aria-label="Parts"></button></li><li><button type="button" aria-label="Fin can"></button></li><li><button type="button" aria-label="Assembled"></button></li><li><button type="button" aria-label="Painted"></button></li><li><button type="button" aria-label="On the field"></button></li><li><button type="button" aria-label="Launch"></button></li><li><button type="button" aria-label="Recovered"></button></li></ol>
+</div></section>
+<article class="proj alt" id="lander"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Self-landing rocket: simulator and thrust stand"><li><img src="assets/img/vtol-flight.webp" width="1600" height="1600" alt="Matplotlib figure with three stacked plots against time: tilt and gimbal angle, altitude, and speed, with the two motor burns shaded." loading=lazy></li><li><img src="assets/img/vtol-montecarlo.webp" width="1600" height="640" alt="Matplotlib figure titled 0 of 100 success: touchdown speed against landing-motor thrust for 100 simulated cases, all above the dashed limit line, and apogee against boost-motor thrust." loading=lazy></li><li><img src="assets/img/vtol-spread.webp" width="720" height="480" alt="Line chart of landing success against motor-to-motor thrust spread for 660 g and 750 g vehicles: 100% at 0%, about 40% at 1%, under 10% from 5% on, near 0 at 15%, with a dashed 70% target line." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Personal project, November 2026 – present <span class="status">Design phase</span></p><h3 data-i18n="vtol.title">Self-landing rocket: simulator and thrust stand</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd data-i18n="case.vt.n1">~2%</dd><dt data-i18n="case.vt.n1l">of landings succeed at ±15% motor variation</dt></div><div><dd data-i18n="case.vt.n2">200 Hz</dd><dt data-i18n="case.vt.n2l">attitude control loop</dt></div><div><dd data-i18n="case.vt.n3">17</dd><dt data-i18n="case.vt.n3l">tests run on every change</dt></div></dl><p class="lede" data-i18n="case.vt.lede">A small solid-fuel rocket meant to land upright under its own thrust. My simulator showed that timing the landing burn is not enough: real motors vary too much.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-claude aria-hidden=true></i><span>Claude</span></li><li><i class=si-githubactions aria-hidden=true></i><span>GitHub Actions</span></li><li><i class=si-python aria-hidden=true></i><span>Python</span></li><li><i class=si-numpy aria-hidden=true></i><span>NumPy</span></li><li><i class=si-pytest aria-hidden=true></i><span>pytest</span></li><li><i class=si-cplusplus aria-hidden=true></i><span>C++</span></li><li><i class=si-espressif aria-hidden=true></i><span>ESP32</span></li></ul><p class="links"><a href="https://github.com/abboudberoual/scoudouc" data-i18n="projects.source">Source on GitHub</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="vtol.b1">Python with NumPy and Matplotlib, stepping at 1 ms.</li>
 <li data-i18n="vtol.b2">A 200 Hz PID attitude loop with servo lag and rate limits.</li>
 <li data-i18n="vtol.b3">Monte Carlo sweeps over motor thrust spread and initial tilt, an integrating landing-burn trigger, and 17 pytest tests run in GitHub Actions.</li>
 <li data-i18n="vtol.b4">ESP32 test-stand firmware in C++ with PlatformIO.</li>
-<li data-i18n="vtol.b5">Thrust stand v3 is generated by Python scripts (trimesh, Matplotlib): printed-part STL files, the bill of materials and costing, the numbered drawing and the strength hand checks.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.vt.s1">Python and NumPy: 2D flight simulator, 1 ms steps</li><li data-i18n="case.vt.s2">pytest and GitHub Actions: 17 tests on every change</li><li data-i18n="case.vt.s3">C++ on an ESP32: thrust-stand recorder</li><li data-i18n="case.vt.s4">Python (trimesh): stand parts, bill of materials and strength checks</li><li data-i18n="case.vt.s5">Agentic workflow: Claude agents and local models open pull requests I review</li></ul></div><p class="actions"><span hidden id="vtol-landing"></span><a data-i18n="projects.source" data-ico="github" href="https://github.com/abboudberoual/scoudouc">Source on GitHub</a></p></div></div><div class="dt-more"><figure class="arch"><h4 class="arch-h" data-i18n="case.vt.archH">How it is architected</h4><div class="arch-lane"><p class="arch-name" data-i18n="case.vt.l1">Simulation</p><ol><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/python.svg);mask-image:url(assets/img/logos/python.svg)" title="Python"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/numpy.svg);mask-image:url(assets/img/logos/numpy.svg)" title="NumPy"></i></span><b data-i18n="case.vt.l1n1">Flight simulator</b><span data-i18n="case.vt.l1n1s">2D, 200 Hz control</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/pytest.svg);mask-image:url(assets/img/logos/pytest.svg)" title="pytest"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/githubactions.svg);mask-image:url(assets/img/logos/githubactions.svg)" title="GitHub Actions"></i></span><b data-i18n="case.vt.l1n2">Tests in CI</b><span data-i18n="case.vt.l1n2s">17 tests, every change</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/python.svg);mask-image:url(assets/img/logos/python.svg)" title="Python"></i></span><b data-i18n="case.vt.l1n3">Monte Carlo sweeps</b><span data-i18n="case.vt.l1n3s">150 flights per case</span></li></ol></div><div class="arch-lane"><p class="arch-name" data-i18n="case.vt.l2">Hardware</p><ol><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/python.svg);mask-image:url(assets/img/logos/python.svg)" title="Python"></i></span><b data-i18n="case.vt.l2n1">Parts as code</b><span data-i18n="case.vt.l2n1s">STL, BOM, hand checks</span></li><li><span aria-hidden="true" class="lgs"></span><b data-i18n="case.vt.l2n2">Thrust stand</b><span data-i18n="case.vt.l2n2s">50 kg load cell</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/espressif.svg);mask-image:url(assets/img/logos/espressif.svg)" title="Espressif ESP32"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/cplusplus.svg);mask-image:url(assets/img/logos/cplusplus.svg)" title="C++"></i></span><b data-i18n="case.vt.l2n3">Recorder</b><span data-i18n="case.vt.l2n3s">Logs each burn</span></li></ol></div><div class="arch-lane"><p class="arch-name" data-i18n="case.vt.l3">Agents</p><ol><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/ollama.svg);mask-image:url(assets/img/logos/ollama.svg)" title="Ollama"></i></span><b data-i18n="case.vt.l3n1">Local models</b><span data-i18n="case.vt.l3n1s">Drafts and conversions</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/claude.svg);mask-image:url(assets/img/logos/claude.svg)" title="Claude"></i></span><b data-i18n="case.vt.l3n2">Claude agents</b><span data-i18n="case.vt.l3n2s">Nightly build work</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/github.svg);mask-image:url(assets/img/logos/github.svg)" title="GitHub"></i></span><b data-i18n="case.vt.l3n3">Pull requests</b><span data-i18n="case.vt.l3n3s">I review and merge</span></li></ol></div><figcaption data-i18n="case.vt.archCap">One sourced library feeds both lanes. Measured thrust curves load back into the simulator.</figcaption></figure><details class="more">
-<summary data-i18n="vtol.toyH">Try the landing problem</summary>
-<div class="toy" id="toy">
-<p class="toy-head" data-i18n="vtol.toyFlag"><b>Toy model.</b> A simplified JavaScript illustration, not the project’s Python simulator. Its numbers are not project results.</p>
-<div class="toy-body" id="toy-body">
-<p class="quiet" data-i18n="vtol.toyNoJs">With JavaScript on, this panel runs a small Monte Carlo toy: a point mass dropped from 40 m with a fixed-length burn that starts at an altitude you choose.</p>
-</div>
-<!-- The numbers in this note mirror the constants at the top of the toy block in site.js. -->
-<details class="more">
-<summary data-i18n="vtol.toyHowH">How the toy works</summary>
-<p data-i18n="vtol.toyHow">A point mass falls from 40 m (the plot shows the last 27 m). At the trigger altitude a motor fires for a fixed 1.14 s and cannot throttle. Each trial draws a random thrust error and a random fixed tilt, with no attitude control. A trial counts as landed if it touches down slower than 2 m/s vertically and 1 m/s sideways. Set both spreads to zero and the fixed trigger lands every time; add spread and it stops working. These numbers come from this toy only. The project’s own results are the simulator figures above.</p>
-</details>
-</div>
-</details></div></div>
-</article>
-<article class="case" id="aft-section">
-<div class="tile"><div class="tile-fig tile-cover" aria-hidden="true"><img src="assets/img/sc-boat-tail.webp" width="1500" height="1000" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.sc.c1">Space Concordia team</li><li data-i18n="more.aft.when">May 2026 – present</li><li class="status" data-i18n="more.inProgress">In progress</li></ul><h3 id="aft-section-h"><a class="tile-link" href="#aft-section-d" aria-controls="aft-section-d" data-i18n="more.aft.title">Space Concordia: solid rocket structures designer</a></h3><p class="lede" data-i18n="more.aft.sum">I am designing the carbon-fibre boat tail of a two-stage rocket that targets Mach 3.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="aft-section-d" role="region" aria-labelledby="aft-section-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.5"><a class="zoomable" data-h="1000" data-w="1500" href="assets/img/sc-boat-tail.webp"><img alt="Siemens NX model of the boat tail, a short tapered ring seen from its wide end." data-i18n-attrs="alt:more.aft.i2alt" height="1000" loading="lazy" src="assets/img/sc-boat-tail.webp" width="1500"></a><figcaption data-i18n="case.sc.figCap">The boat tail in Siemens NX.</figcaption></figure></div><div class="dt-block"><div class="row-media" data-zoom>
-<a data-h="600" data-w="900" href="assets/img/sc-nosecone.webp"><img alt="Siemens NX model of a long tapered nosecone with a cylindrical shoulder." data-i18n-attrs="alt:more.aft.i1alt" height="600" loading="lazy" src="assets/img/sc-nosecone.webp" width="900"></a>
-<a data-h="1000" data-w="1500" href="assets/img/sc-boat-tail.webp"><img alt="Siemens NX model of the boat tail, a short tapered ring seen from its wide end." data-i18n-attrs="alt:more.aft.i2alt" height="1000" loading="lazy" src="assets/img/sc-boat-tail.webp" width="1500"></a>
-</div><p class="row-cap" data-i18n="more.aft.cap">Nosecone and boat tail in Siemens NX.</p></div><div class="dt-row"><figure style="--r:0.562" class="row-video">
-<video aria-label="Cutting a tube section for the competition rocket on a wet saw, 12 seconds, no sound." controls data-i18n-attrs="aria-label:more.aft.videoLabel" height="960" loop muted playsinline poster="assets/img/sc-tube-cut-poster.jpg" preload="none" width="540">
-<source src="assets/img/sc-tube-cut.mp4" type="video/mp4">
-<a data-i18n="more.aft.videoFallback" href="assets/img/sc-tube-cut.mp4">Download the clip (MP4, 0.5 MB)</a>
-</video>
-<figcaption data-i18n="more.aft.videoCap">Cutting a tube section in the shop. 12 seconds, no sound.</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.sc.n1">Mach 3</dd><dt data-i18n="case.sc.n1l">target speed</dt></div><div><dd data-i18n="case.sc.n2">2</dd><dt data-i18n="case.sc.n2l">stages</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="more.aft.b1">Modelled the boat tail in Siemens NX as a fully parametric part driven by named expressions, plus the nose cone and nose tip, and produced the manufacturing drawings.</li>
+<li data-i18n="vtol.b5">Thrust stand v3 is generated by Python scripts (trimesh, Matplotlib): printed-part STL files, the bill of materials and costing, the numbered drawing and the strength hand checks.</li></ul></div></details></div></div></article><article class="proj" id="aft-section"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Space Concordia: solid rocket structures designer"><li><video src="assets/img/sc-tube-cut.mp4" poster="assets/img/sc-tube-cut-poster.jpg" width="540" height="960" muted loop playsinline preload="none" aria-label="Cutting a tube section for the competition rocket on a wet saw, 12 seconds, no sound."></video></li><li><img src="assets/img/sc-boat-tail.webp" width="1500" height="1000" alt="Siemens NX model of the boat tail, a short tapered ring seen from its wide end." loading=lazy></li><li><img src="assets/img/sc-nosecone.webp" width="900" height="600" alt="Siemens NX model of a long tapered nosecone with a cylindrical shoulder." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Space Concordia team, May 2026 – present <span class="status">In progress</span></p><h3 data-i18n="more.aft.title">Space Concordia: solid rocket structures designer</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd data-i18n="case.sc.n1">Mach 3</dd><dt data-i18n="case.sc.n1l">target speed</dt></div><div><dd data-i18n="case.sc.n2">2</dd><dt data-i18n="case.sc.n2l">stages</dt></div></dl><p class="lede" data-i18n="more.aft.sum">I am designing the carbon-fibre boat tail of a two-stage rocket that targets Mach 3.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-siemens aria-hidden=true></i><span>Siemens NX</span></li></ul><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="more.aft.b1">Modelled the boat tail in Siemens NX as a fully parametric part driven by named expressions, plus the nose cone and nose tip, and produced the manufacturing drawings.</li>
 <li data-i18n="more.aft.b4">I am the structures team’s payload liaison.</li>
-<li data-i18n="more.aft.b5">Next: finite element analysis (FEA) of the structures in Siemens NX.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.sc.s1">Siemens NX: parametric boat tail, nose cone and tip</li><li data-i18n="case.sc.s2">Manufacturing drawings for the shop</li><li data-i18n="case.sc.s3">Payload liaison for the structures team</li></ul></div></div></div></div>
-</article>
-<article class="case" id="vt-1">
-<div class="tile"><div class="tile-fig tile-phones" aria-hidden="true"><img src="assets/img/vt1-app-erg.webp" width="780" height="1560" loading="lazy" alt=""><img src="assets/img/vt1-app-slope.webp" width="780" height="1560" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.bt.c1">Personal project</li><li data-i18n="more.vt.when">Oct 2026 – present</li><li class="status is-on" data-i18n="case.bt.c3">Web app live</li></ul><h3 id="vt-1-h"><a class="tile-link" href="#vt-1-d" aria-controls="vt-1-d" data-i18n="more.vt.title">Smart bike trainer controller: hardware and web app</a></h3><p class="lede" data-i18n="case.bt.lede">A web app that controls a Bluetooth smart bike trainer: pick power, resistance or slope, then adjust. A matching handheld controller runs the same modes.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="vt-1-d" role="region" aria-labelledby="vt-1-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.0" class="strip strip-app" data-zoom>
-<div class="strip-row">
-<a data-h="1560" data-w="780" href="assets/img/vt1-app-erg.webp" style="flex:.5"><img alt="The VT-1 web app on a phone in ERG mode: a round gauge with a 150-watt target, live power, cadence and time, and minus and plus buttons." data-i18n-attrs="alt:more.vt.app1alt" height="1560" loading="lazy" src="assets/img/vt1-app-erg.webp" width="780"></a>
-<a data-h="1560" data-w="780" href="assets/img/vt1-app-slope.webp" style="flex:.5"><img alt="The VT-1 web app on a phone in slope mode, set to a 4 percent grade." data-i18n-attrs="alt:more.vt.app2alt" height="1560" loading="lazy" src="assets/img/vt1-app-slope.webp" width="780"></a>
-</div>
-<figcaption data-i18n="more.vt.appCap">The web app in demo mode on a phone: ERG at a 150 W target, then slope at +4%.</figcaption>
-</figure></div><div class="dt-block"><div class="row-media" data-zoom>
-<a data-h="1035" data-w="1600" href="assets/img/vt1-render.webp"><img alt="Render of the VT-1: a wedge-shaped box with a round power gauge, a mode toggle, a button and a large knob." data-i18n-attrs="alt:more.vt.i1alt" height="1035" loading="lazy" src="assets/img/vt1-render.webp" width="1600"></a>
-<a data-h="600" data-w="900" href="assets/img/vt1-shell-top.webp"><img alt="CAD view of the printed shell from above, with cutouts for the display, knob and controls." data-i18n-attrs="alt:more.vt.i2alt" height="600" loading="lazy" src="assets/img/vt1-shell-top.webp" width="900"></a>
-<a data-h="600" data-w="900" href="assets/img/vt1-shell-underside.webp"><img alt="CAD view of the shell from below, with four corner bosses for the inserts." data-i18n-attrs="alt:more.vt.i3alt" height="600" loading="lazy" src="assets/img/vt1-shell-underside.webp" width="900"></a>
-<a data-h="1600" data-w="1200" href="assets/img/vt1-print-top.webp"><img alt="The printed top deck of the case, with holes for the gauge, knob, toggle, lamps and hold button." data-i18n-attrs="alt:more.vt.i4alt" height="1600" loading="lazy" src="assets/img/vt1-print-top.webp" width="1200"></a>
-<a data-h="1600" data-w="1200" href="assets/img/vt1-display-fit.webp"><img alt="Inside the printed shell: the round display seated behind its opening." data-i18n-attrs="alt:more.vt.i5alt" height="1600" loading="lazy" src="assets/img/vt1-display-fit.webp" width="1200"></a>
-<a data-h="1600" data-w="1200" href="assets/img/vt1-parts.webp"><img alt="The parts laid out: printed case and cover, blue knob and bezels, ribbon cable, encoder and other electronics." data-i18n-attrs="alt:more.vt.i6alt" height="1600" loading="lazy" src="assets/img/vt1-parts.webp" width="1200"></a>
-</div><p class="row-cap" data-i18n="more.vt.cap">Concept render and CAD, then the printed case, the display test fit and the parts.</p></div><div class="dt-row"><figure style="--r:0.562" class="row-video">
-<video aria-label="The round watt gauge running on the bench, 7 seconds, no sound." controls data-i18n-attrs="aria-label:more.vt.videoLabel" height="960" loop muted playsinline poster="assets/img/vt1-gauge-bench-poster.jpg" preload="none" width="540">
-<source src="assets/img/vt1-gauge-bench.mp4" type="video/mp4">
-<a data-i18n="more.vt.videoFallback" href="assets/img/vt1-gauge-bench.mp4">Download the clip (MP4, 1.7 MB)</a>
-</video>
-<figcaption data-i18n="more.vt.videoCap">The round gauge running on the bench. 7 seconds, no sound.</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.bt.n1">3</dd><dt data-i18n="case.bt.n1l">control modes</dt></div><div><dd data-i18n="case.bt.n2">FTMS</dd><dt data-i18n="case.bt.n2l">Bluetooth fitness protocol</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="more.vt.arch">Architecture: one repository with a shared, unit-tested TypeScript core (FTMS encoders, decoders and mode limits) under the web app, ESP32-S3 firmware for the hardware controller, and the printed case files.</li>
-<li data-i18n="more.vt.b1">Validated the control path first with a browser prototype that commanded an Elite Tuo trainer through a 30-minute ride test: power hold, step response, resistance scaling and reconnection.</li>
-<li data-i18n="more.vt.b5">Built the web app with Vite, TypeScript and Web Bluetooth. It runs in Chrome and Edge on desktop and Chrome on Android, with a demo mode for visitors without a trainer.</li>
-<li data-i18n="more.vt.b2">Designed a 150 × 92 mm wedge enclosure with an 11° viewing angle, with clearance checks, heat-set inserts and a fit-test coupon, then printed it: shell, bottom cover, display bezel, knob and LED bezels.</li>
-<li data-i18n="more.vt.b6">Hardware: ESP32-S3, a 1.28-inch round display, a rotary encoder, an illuminated hold button and three status LEDs. The electronics bill of materials is about $140 CAD.</li>
-<li data-i18n="more.vt.b7">Once the AI coach is on the App Store, the controller will link with it, so the coach’s custom workouts can be ridden on the trainer.</li>
-<li data-i18n="more.vt.b4">Next: the firmware bench test.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.bt.s1">TypeScript and Vite: the web app, with a demo mode</li><li data-i18n="case.bt.s2">Web Bluetooth and FTMS: talking to the trainer</li><li data-i18n="case.bt.s3">A unit-tested core package for the protocol</li><li data-i18n="case.bt.s4">C++ on an ESP32-S3: the handheld controller</li></ul></div><p class="actions"><a class="btn btn-small ext" data-i18n="more.vt.cta" href="https://abboudberoual.github.io/VT1/">Open the web app</a> <a data-i18n="projects.source" data-ico="github" href="https://github.com/abboudberoual/VT1">Source on GitHub</a></p></div></div></div>
-</article>
-    </div>
-  </div>
-</section>
-
-<!-- ================================================================
-     Software (same structure as Hardware)
-     ================================================================ -->
-<section class="section group" id="software" aria-labelledby="software-h">
-  <div class="band band-plain">
-    <div class="wrap"><header class="chapter chapter-band"><span class="chapter-n" aria-hidden="true">02</span><h2 class="section-h chapter-h" id="software-h" data-i18n="groups.software">Software</h2><p class="chapter-sub" data-i18n="case.ch.software">Products, platforms and applied AI</p></header></div>
-  </div>
-  <div class="wrap">
-    <div class="tiles">
-<article class="case case-half" id="alchemy">
-<div class="tile"><div class="tile-fig tile-cover" aria-hidden="true"><img src="assets/img/alchemy/checkout-suggest.webp" width="1280" height="800" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.al.c1">Co-founder</li><li data-i18n="case.al.c2">Fintech startup</li><li class="status" data-i18n="alchemy.status">Pre-launch</li></ul><h3 id="alchemy-h"><a class="tile-link" href="#alchemy-d" aria-controls="alchemy-d" data-i18n="alchemy.title">Fintech startup: credit-card rewards routing</a></h3><p class="lede" data-i18n="case.al.lede">At checkout, Alchemy picks the best card from the wallet you already have and fills it in. It never issues a card or touches the payment.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="alchemy-d" role="region" aria-labelledby="alchemy-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.6"><a class="zoomable" data-h="800" data-w="1280" href="assets/img/alchemy/checkout-suggest.webp"><img alt="A demo store checkout with the Alchemy suggestion in the corner: pay with the Maple card for 1.5% cash back." data-i18n-attrs="alt:case.al.figAlt" height="800" loading="lazy" src="assets/img/alchemy/checkout-suggest.webp" width="1280"></a><figcaption data-i18n="case.al.figCap">The extension at a demo checkout, suggesting the best card. Fictional store and cards.</figcaption></figure><figure style="--r:1.6"><a class="zoomable" data-h="800" data-w="1280" href="assets/img/alchemy/checkout-filled.webp"><img alt="The same checkout after Alchemy filled the card details." data-i18n-attrs="alt:case.al.p1alt" height="800" loading="lazy" src="assets/img/alchemy/checkout-filled.webp" width="1280"></a><figcaption data-i18n="case.al.p1">Card filled in one click.</figcaption></figure></div><div class="dt-row"><figure style="--r:1.6"><a class="zoomable" data-h="800" data-w="1280" href="assets/img/alchemy/vault.webp"><img alt="The extension popup listing the user’s fictional cards, stored encrypted on the device." data-i18n-attrs="alt:case.al.p2alt" height="800" loading="lazy" src="assets/img/alchemy/vault.webp" width="1280"></a><figcaption data-i18n="case.al.p2">Cards stay encrypted on the device.</figcaption></figure><figure style="--r:1.098"><a class="zoomable" data-h="716" data-w="786" href="assets/img/alchemy/android-tap.webp"><img alt="Android app after a tap: paid with the Maple card at a grocery store, with the other cards ranked below." data-i18n-attrs="alt:case.al.p3alt" height="716" loading="lazy" src="assets/img/alchemy/android-tap.webp" width="786"></a><figcaption data-i18n="case.al.p3">Android prototype: the best card answers each tap.</figcaption></figure><figure style="--r:1.562" class="plot plot-solo">
-<a class="zoomable" data-h="1024" data-w="1600" href="assets/img/alchemy-sim.webp"><img alt="Horizontal bar chart of 13 spending profiles. For each, a dark bar shows the extra rewards per year from routing against the wallet's best single card, from $14 to $136, and a light bar shows the same against always using the default card, from $73 to $778." data-i18n-attrs="alt:alchemy.chartAlt" height="1024" loading="lazy" src="assets/img/alchemy-sim.webp" width="1600"></a>
-<figcaption data-i18n="alchemy.chartCap">Extra rewards per year for each of the 13 simulated households.</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.al.n1">8.8%</dd><dt data-i18n="case.al.n1l">median gain over the best single card (simulated)</dt></div><div><dd data-i18n="case.al.n2">41</dd><dt data-i18n="case.al.n2l">Canadian cards modelled</dt></div><div><dd data-i18n="case.al.n3">1,085</dd><dt data-i18n="case.al.n3l">merchant rules</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><p class="aside-note" data-i18n="alchemy.sim"><b>Simulation result.</b> Across 13 households, routing earned $14 to $136 more a year than each wallet’s best card (median 8.8%), and $73 to $778 more than always using the default card. Simulated; no real users yet.</p><ul>
-<li data-i18n="alchemy.b1">Pure-Python optimizer, a self-verifying simulator and a retroactive statement analyzer, with 17 unit tests and a data validator running in GitHub Actions.</li>
-<li data-i18n="alchemy.b2">A merchant dictionary of ordered regex rules that maps raw card descriptors to a merchant category code (MCC) and category. Order is precedence, so Uber Eats matches before Uber rides.</li>
-<li data-i18n="alchemy.b3">Descriptor anonymization and clustering tools, run over about 930 anonymized statement lines.</li>
-<li data-i18n="alchemy.b4">A Manifest V3 TypeScript extension with a local card vault, and a Vitest test that proves no card number leaves the vault.</li>
-<li data-i18n="alchemy.b5">I designed the agent operating model: scheduled AI agents run nightly (data maintenance, merchant dictionary, a retry pass) with a weekly orchestrator. Data commits go through CI checks; code arrives as pull requests the founders approve.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.al.s1">Python: reward optimizer, simulator and statement analyzer</li><li data-i18n="case.al.s2">TypeScript, Manifest V3: the Chrome and Firefox extension</li><li data-i18n="case.al.s3">Swift: Safari on iPhone. Kotlin: Android wallet and tap-to-pay prototype</li><li data-i18n="case.al.s4">Agentic workflow: nightly Claude agents behind 17 unit tests; code arrives as pull requests</li></ul></div><p class="actions"><a class="btn ext" data-i18n="alchemy.cta" href="https://abboudberoual.github.io/alchemy-site/">Alchemy landing page</a> <span class="quiet" data-i18n="alchemy.private">The repository is private.</span></p></div></div><div class="dt-more"><figure class="arch"><h4 class="arch-h" data-i18n="case.al.archH">How it is architected</h4><div class="arch-lane"><p class="arch-name" data-i18n="case.al.l1">Engine</p><ol><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/python.svg);mask-image:url(assets/img/logos/python.svg)" title="Python"></i></span><b data-i18n="case.al.l1n1">Reward optimizer</b><span data-i18n="case.al.l1n1s">Picks the card per purchase</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/python.svg);mask-image:url(assets/img/logos/python.svg)" title="Python"></i></span><b data-i18n="case.al.l1n2">Simulator</b><span data-i18n="case.al.l1n2s">13 household profiles</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/githubactions.svg);mask-image:url(assets/img/logos/githubactions.svg)" title="GitHub Actions"></i></span><b data-i18n="case.al.l1n3">CI checks</b><span data-i18n="case.al.l1n3s">17 tests and a validator</span></li></ol></div><div class="arch-lane"><p class="arch-name" data-i18n="case.al.l2">Where it runs</p><ol><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/googlechrome.svg);mask-image:url(assets/img/logos/googlechrome.svg)" title="Chrome"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/firefoxbrowser.svg);mask-image:url(assets/img/logos/firefoxbrowser.svg)" title="Firefox"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/typescript.svg);mask-image:url(assets/img/logos/typescript.svg)" title="TypeScript"></i></span><b data-i18n="case.al.l2n1">Browser extension</b><span data-i18n="case.al.l2n1s">Fills the checkout</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/safari.svg);mask-image:url(assets/img/logos/safari.svg)" title="Safari"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/swift.svg);mask-image:url(assets/img/logos/swift.svg)" title="Swift"></i></span><b data-i18n="case.al.l2n2">iPhone</b><span data-i18n="case.al.l2n2s">Safari extension</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/android.svg);mask-image:url(assets/img/logos/android.svg)" title="Android"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/kotlin.svg);mask-image:url(assets/img/logos/kotlin.svg)" title="Kotlin"></i></span><b data-i18n="case.al.l2n3">Android</b><span data-i18n="case.al.l2n3s">Wallet and tap-to-pay</span></li></ol></div><div class="arch-lane"><p class="arch-name" data-i18n="case.al.l3">Agents</p><ol><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/claude.svg);mask-image:url(assets/img/logos/claude.svg)" title="Claude"></i></span><b data-i18n="case.al.l3n1">Nightly agents</b><span data-i18n="case.al.l3n1s">Card and merchant data</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/githubactions.svg);mask-image:url(assets/img/logos/githubactions.svg)" title="GitHub Actions"></i></span><b data-i18n="case.al.l3n2">Checks pass</b><span data-i18n="case.al.l3n2s">Or nothing is committed</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/github.svg);mask-image:url(assets/img/logos/github.svg)" title="GitHub"></i></span><b data-i18n="case.al.l3n3">Pull requests</b><span data-i18n="case.al.l3n3s">Founders approve code</span></li></ol></div><figcaption data-i18n="case.al.archCap">Card numbers stay on the device in every client.</figcaption></figure><dl aria-label="Verified data figures" class="figures" data-i18n-attrs="aria-label:alchemy.figuresLabel">
-<div><dd data-i18n="alchemy.n1">41</dd><dt data-i18n="alchemy.n1l">Canadian cards modelled, 39 verified</dt></div>
-<div><dd data-i18n="alchemy.n2">1,085</dd><dt data-i18n="alchemy.n2l">ordered regex rules in the merchant dictionary</dt></div>
-<div><dd data-i18n="alchemy.n3">844</dd><dt data-i18n="alchemy.n3l">brands on the coverage roster</dt></div>
-<div><dd data-i18n="alchemy.n4">13</dd><dt data-i18n="alchemy.n4l">sourced spending profiles</dt></div>
-</dl><div class="tiers">
-<p class="tiers-h" data-i18n="alchemy.tiersH">Confidence of the 1,085 rules</p>
-<div aria-label="Rule confidence tiers: 24 dual-source verified, 78 community-sourced, 451 statement-sourced, 532 seed." class="tiers-bar" data-i18n-attrs="aria-label:alchemy.tiersAlt" role="img">
-<span class="t1" style="flex:24"></span><span class="t2" style="flex:78"></span><span class="t3" style="flex:451"></span><span class="t4" style="flex:532"></span>
-</div>
-<ul class="tiers-key">
-<li><i class="t1"></i><b>24</b> <span data-i18n="alchemy.t1">dual-source verified</span></li>
-<li><i class="t2"></i><b>78</b> <span data-i18n="alchemy.t2">community-sourced</span></li>
-<li><i class="t3"></i><b>451</b> <span data-i18n="alchemy.t3">statement-sourced</span></li>
-<li><i class="t4"></i><b>532</b> <span data-i18n="alchemy.t4">seed</span></li>
-</ul>
-</div></div></div>
-</article>
-<article class="case case-half" id="lectern">
-<div class="tile"><div class="tile-fig tile-cover" aria-hidden="true"><img src="assets/img/lectern/1-notes.webp" width="1280" height="800" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.le.c1">Personal project</li><li data-i18n="case.le.c2">2026</li><li class="status is-on" data-i18n="lectern.status">Live</li></ul><h3 id="lectern-h"><a class="tile-link" href="#lectern-d" aria-controls="lectern-d"><img alt height="128" src="assets/img/lectern/icon128.png" width="128"><span data-i18n="lectern.title">Chrome extension for YouTube lecture notes</span></a></h3><p class="lede" data-i18n="lectern.summary">Published on the Chrome Web Store as Lectern. It runs entirely on your machine: no server, no account.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="lectern-d" role="region" aria-labelledby="lectern-h"><div class="dt-gallery"><div class="dt-block"><div aria-label="Lectern screenshots, scroll sideways" class="shots" data-i18n-attrs="aria-label:lectern.shotsLabel" data-zoom id="shots" role="group" tabindex="0">
-<figure>
-<a data-h="800" data-w="1280" href="assets/img/lectern/1-notes.webp"><img alt="Lectern side panel next to a lecture video, with a summary and a list of time-stamped notes." data-i18n-attrs="alt:lectern.s1alt" height="800" loading="lazy" src="assets/img/lectern/1-notes.webp" width="1280"></a>
-<figcaption><b data-i18n="lectern.s1t">Notes</b> <span data-i18n="lectern.s1">Press Enter and the note is stamped with the video time. Click the time to jump back.</span></figcaption>
-</figure>
-<figure>
-<a data-h="800" data-w="1280" href="assets/img/lectern/2-folders.webp"><img alt="Lectern folder view: four lecture videos in study order, each showing how far it was watched." data-i18n-attrs="alt:lectern.s2alt" height="800" loading="lazy" src="assets/img/lectern/2-folders.webp" width="1280"></a>
-<figcaption><b data-i18n="lectern.s2t">Folders</b> <span data-i18n="lectern.s2">Group videos the way a course groups lectures.</span></figcaption>
-</figure>
-<figure>
-<a data-h="800" data-w="1280" href="assets/img/lectern/3-ask.webp"><img alt="Lectern ask view showing a question about the video and an answer that cites video times." data-i18n-attrs="alt:lectern.s3alt" height="800" loading="lazy" src="assets/img/lectern/3-ask.webp" width="1280"></a>
-<figcaption><b data-i18n="lectern.s3t">Ask</b> <span data-i18n="lectern.s3">Question the video with your own API key; answers cite timestamps.</span></figcaption>
-</figure>
-<figure>
-<a data-h="800" data-w="1280" href="assets/img/lectern/4-transcript.webp"><img alt="Lectern transcript tab with a search for one word and the matching lines highlighted." data-i18n-attrs="alt:lectern.s4alt" height="800" loading="lazy" src="assets/img/lectern/4-transcript.webp" width="1280"></a>
-<figcaption><b data-i18n="lectern.s4t">Transcript</b> <span data-i18n="lectern.s4">Search the captured transcript and jump to where a phrase was said.</span></figcaption>
-</figure>
-<figure>
-<a data-h="800" data-w="1280" href="assets/img/lectern/5-sync.webp"><img alt="Lecture notes from Lectern open as a Notion page, with summary and questions sections." data-i18n-attrs="alt:lectern.s5alt" height="800" loading="lazy" src="assets/img/lectern/5-sync.webp" width="1280"></a>
-<figcaption><b data-i18n="lectern.s5t">Sync</b> <span data-i18n="lectern.s5">Notes sync to Notion and Obsidian, and export to Markdown, Word and PDF.</span></figcaption>
-</figure>
-</div></div></div><div class="dt-cols dt-cols-2"><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="lectern.b1">Notes are stamped with the video time. Click a timestamp to jump back.</li>
+<li data-i18n="more.aft.b5">Next: finite element analysis (FEA) of the structures in Siemens NX.</li></ul></div></details></div></div></article><article class="proj alt" id="vt-1-hw"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Smart bike trainer controller: hardware"><li><video src="assets/img/vt1-gauge-bench.mp4" poster="assets/img/vt1-gauge-bench-poster.jpg" width="540" height="960" muted loop playsinline preload="none" aria-label="The round watt gauge running on the bench, 7 seconds, no sound."></video></li><li><img src="assets/img/vt1-render.webp" width="1600" height="1035" alt="Render of the VT-1: a wedge-shaped box with a round power gauge, a mode toggle, a button and a large knob." loading=lazy></li><li><img src="assets/img/vt1-print-top.webp" width="1200" height="1600" alt="The printed top deck of the case, with holes for the gauge, knob, toggle, lamps and hold button." loading=lazy></li><li><img src="assets/img/vt1-parts.webp" width="1200" height="1600" alt="The parts laid out: printed case and cover, blue knob and bezels, ribbon cable, encoder and other electronics." loading=lazy></li><li><img src="assets/img/vt1-display-fit.webp" width="1200" height="1600" alt="Inside the printed shell: the round display seated behind its opening." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Personal project, Oct 2026 – present <span class="status">Case printed</span></p><h3>Smart bike trainer controller: hardware</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd>$140</dd><dt>electronics, CAD</dt></div><div><dd>150 × 92 mm</dd><dt>printed case</dt></div><div><dd>11°</dd><dt>viewing angle</dt></div></dl><p class="lede">A handheld controller for a Bluetooth smart trainer: turn the knob to set power, resistance or slope, and read the watts on a round gauge.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-cplusplus aria-hidden=true></i><span>C++</span></li><li><i class=si-espressif aria-hidden=true></i><span>ESP32-S3</span></li><li><i class=si-arduino aria-hidden=true></i><span>Arduino</span></li><li><i class=si-bluetooth aria-hidden=true></i><span>Web Bluetooth</span></li><li><span>3D printing</span></li></ul><p class="links"><a href="https://github.com/abboudberoual/VT1">Source on GitHub</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li>Hardware: an ESP32-S3, a 1.28-inch round display, a rotary encoder, an illuminated hold button and three status LEDs. The electronics bill of materials is about $140 CAD.</li><li>Designed a 150 × 92 mm wedge enclosure with an 11° viewing angle, with clearance checks, heat-set inserts and a fit-test coupon, then printed it: shell, bottom cover, display bezel, knob and LED bezels.</li><li>ESP32-S3 firmware talks to the trainer directly over Bluetooth, using the same protocol rules as the web app.</li><li>Once the AI coach is on the App Store, the controller will link with it, so the coach’s custom workouts can be ridden on the trainer.</li><li>Next: the firmware bench test.</li></ul></div></details></div></div></article>
+<header class="chapter chapter-photo"><img data-par=".1" src="assets/img/bands/ngc3324.jpg" srcset="assets/img/bands/ngc3324-1200.jpg 1200w, assets/img/bands/ngc3324.jpg 2400w" sizes="100vw" alt="" loading="lazy"><a class="credit" href="https://unsplash.com/photos/YtYqU7fElHo">NGC 3324 by the Hubble Space Telescope. NASA, ESA and the Hubble Heritage Team (STScI/AURA), via Unsplash</a><h2 id="software" data-i18n="groups.software">Software</h2></header><article class="proj" id="alchemy"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Fintech startup: credit-card rewards routing"><li><img src="assets/img/alchemy/checkout-suggest.webp" width="1280" height="800" alt="A demo store checkout with the Alchemy suggestion in the corner: pay with the Maple card for 1.5% cash back." loading=lazy></li><li><img src="assets/img/alchemy/checkout-filled.webp" width="1280" height="800" alt="The same checkout after Alchemy filled the card details." loading=lazy></li><li><img src="assets/img/alchemy/android-tap.webp" width="786" height="716" alt="Android app after a tap: paid with the Maple card at a grocery store, with the other cards ranked below." loading=lazy></li><li><img src="assets/img/alchemy/vault.webp" width="1280" height="800" alt="The extension popup listing the user’s fictional cards, stored encrypted on the device." loading=lazy></li><li><img src="assets/img/alchemy-sim.webp" width="1600" height="1024" alt="Horizontal bar chart of 13 spending profiles. For each, a dark bar shows the extra rewards per year from routing against the wallet&#x27;s best single card, from $14 to $136, and a light bar shows the same against always using the default card, from $73 to $778." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Co-founder, Fintech startup <span class="status">Closed beta</span></p><h3>Fintech startup: credit-card rewards routing</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd>8.8%</dd><dt>median gain over the best single card (simulated)</dt></div><div><dd>68</dd><dt>Canadian cards modelled</dt></div><div><dd>1,803</dd><dt>merchant rules</dt></div></dl><p class="lede">At checkout, Alchemy picks the best card from the wallet you already have and fills it in. It never issues a card or touches the payment.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-modelcontextprotocol aria-hidden=true></i><span>MCP</span></li><li><i class=si-claude aria-hidden=true></i><span>Claude</span></li><li><i class=si-docker aria-hidden=true></i><span>Docker</span></li><li><i class=si-rust aria-hidden=true></i><span>Rust</span></li><li><i class=si-webassembly aria-hidden=true></i><span>WebAssembly</span></li><li><i class=si-fastapi aria-hidden=true></i><span>FastAPI</span></li><li><i class=si-typescript aria-hidden=true></i><span>TypeScript</span></li><li><i class=si-swift aria-hidden=true></i><span>Swift</span></li></ul><p class="links"><a href="https://chromewebstore.google.com/detail/bhgemnaiogekegbnldhenbfnanngfbob">Get the Chrome extension</a><a href="https://abboudberoual.github.io/alchemy-site/">Alchemy landing page</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li>Filled a live Shopify checkout with the card Alchemy chose on November 20, 2026. The extension fills card forms from Stripe, Shopify, Adyen, Braintree and PayPal from an encrypted vault that stays on the device.</li><li>Decision engine: a Python reference optimizer and a shared Rust core compiled to WebAssembly that runs inside the extension, plus a self-verifying simulator and a statement analyzer that measures what a real year of spending would have earned.</li><li>An engine API (FastAPI in Docker) that also serves an MCP tool, so AI assistants can ask which card to use. It is read-only and refuses anything that looks like a card number.</li><li>Data: 68 Canadian cards, 67 verified against two sources, and 1,803 merchant rules that map raw card descriptors to a spending category. Rule order is precedence, so Uber Eats matches before Uber rides.</li><li>Beyond Chrome: Firefox and Safari on iPhone builds, and an Android tap-to-pay prototype that reads the terminal’s merchant category and amount before choosing which card answers (test cards only).</li><li>I designed the agent operating model: nightly AI agents maintain the card and merchant data and open up to three pull requests a night. The founders approve every merge, and CI runs the data validator and the tests on every change.</li></ul><p class="also">Also used: Kotlin, GitHub Actions, Python, Chrome extension, Firefox, Android</p></div></details></div></div></article><article class="proj alt" id="lectern"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Chrome extension for YouTube lecture notes"><li><img src="assets/img/lectern/1-notes.webp" width="1280" height="800" alt="Lectern side panel next to a lecture video, with a summary and a list of time-stamped notes." loading=lazy></li><li><img src="assets/img/lectern/2-folders.webp" width="1280" height="800" alt="Lectern folder view: four lecture videos in study order, each showing how far it was watched." loading=lazy></li><li><img src="assets/img/lectern/3-ask.webp" width="1280" height="800" alt="Lectern ask view showing a question about the video and an answer that cites video times." loading=lazy></li><li><img src="assets/img/lectern/4-transcript.webp" width="1280" height="800" alt="Lectern transcript tab with a search for one word and the matching lines highlighted." loading=lazy></li><li><img src="assets/img/lectern/5-sync.webp" width="1280" height="800" alt="Lecture notes from Lectern open as a Notion page, with summary and questions sections." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Personal project, 2026 <span class="status">Live</span></p><h3><span data-i18n="lectern.title">Chrome extension for YouTube lecture notes</span></h3></div>
+<div class="proj-body"><p class="lede" data-i18n="lectern.summary">Published on the Chrome Web Store as Lectern. It runs entirely on your machine: no server, no account.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-modelcontextprotocol aria-hidden=true></i><span>MCP</span></li><li><i class=si-claude aria-hidden=true></i><span>Claude API</span></li><li><span>OpenAI API</span></li><li><span>Playwright</span></li><li><i class=si-notion aria-hidden=true></i><span>Notion</span></li><li><i class=si-obsidian aria-hidden=true></i><span>Obsidian</span></li><li><i class=si-javascript aria-hidden=true></i><span>JavaScript</span></li><li><i class=si-googlechrome aria-hidden=true></i><span>Chrome extension</span></li></ul><p class="links"><a href="https://chromewebstore.google.com/detail/bhgemnaiogekegbnldhenbfnanngfbob?utm_source=item-share-cb" data-i18n="lectern.cta">Get it on Chrome</a><a href="https://github.com/abboudberoual/lectern" data-i18n="projects.source">Source on GitHub</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="lectern.b1">Notes are stamped with the video time. Click a timestamp to jump back.</li>
 <li data-i18n="lectern.b2">Captures the transcript and makes it searchable.</li>
 <li data-i18n="lectern.b3">Folders work like courses.</li>
 <li data-i18n="lectern.b4">Ask the video a question with your own Claude or OpenAI key. Answers cite clickable timestamps.</li>
 <li data-i18n="lectern.b5">Syncs to Notion and Obsidian; exports Markdown, Word and PDF.</li>
-<li data-i18n="lectern.b6">Architecture: a Chrome Manifest V3 service worker captures transcripts and runs the sync; the side panel and the library page share one local data layer and modules for AI, Notion, Markdown and Word export. Vanilla JavaScript, no server, with Playwright end-to-end tests.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.le.s1">JavaScript, Chrome Manifest V3: side panel, library and service worker</li><li data-i18n="case.le.s2">Claude or OpenAI API, with the user’s own key</li><li data-i18n="case.le.s3">Notion and Obsidian sync; Markdown, Word and PDF export</li><li data-i18n="case.le.s4">Playwright end-to-end tests</li></ul></div><p class="actions"><a class="btn ext" data-i18n="lectern.cta" href="https://chromewebstore.google.com/detail/bhgemnaiogekegbnldhenbfnanngfbob?utm_source=item-share-cb">Get it on Chrome</a> <a data-i18n="projects.source" data-ico="github" href="https://github.com/abboudberoual/lectern">Source on GitHub</a></p></div></div></div>
-</article>
-<article class="case" id="reviewhub">
-<div class="tile"><div class="tile-fig tile-illus illus" aria-hidden="true">
-<div class="illus-row"><span class="illus-doc">PDF · Word</span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-notes"><span data-i18n="case.rh.i1">Comments</span></span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-list"><span data-i18n="case.rh.i2">Discrepancy list</span></span></div>
-</div><div class="tile-txt"><ul class="chips"><li data-i18n="case.rh.c1">Canadian Space Agency internship</li><li data-i18n="case.rh.c2">2026</li><li class="status" data-i18n="more.rh.status">Rollout under review</li></ul><h3 id="reviewhub-h"><a class="tile-link" href="#reviewhub-d" aria-controls="reviewhub-d" data-i18n="more.rh.title">Canadian Space Agency: engineering document review app</a></h3><p class="lede" data-i18n="case.rh.lede">A web app where engineers draft and comment on review discrepancies in PDF and Word deliverables.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="reviewhub-d" role="region" aria-labelledby="reviewhub-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.8" aria-label="Illustration: a PDF or Word deliverable, reviewers' comments on it, and the list of discrepancies the app produces." class="illus" data-i18n-attrs="aria-label:case.rh.figAlt" role="img">
-<div class="illus-row"><span class="illus-doc">PDF · Word</span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-notes"><span data-i18n="case.rh.i1">Comments</span></span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-list"><span data-i18n="case.rh.i2">Discrepancy list</span></span></div>
-<figcaption data-i18n="case.rh.figCap">Illustration of the workflow. The tool itself is internal to the agency.</figcaption></figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.rh.n1">75%+</dd><dt data-i18n="case.rh.n1l">less contract review time, tested with 10 reviewers</dt></div><div><dd data-i18n="case.rh.n2">30+</dd><dt data-i18n="case.rh.n2l">engineers in the department using it</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="more.rh.b1">Started by surveying about 10 engineering reviewers.</li>
+<li data-i18n="lectern.b6">Architecture: a Chrome Manifest V3 service worker captures transcripts and runs the sync; the side panel and the library page share one local data layer and modules for AI, Notion, Markdown and Word export. Vanilla JavaScript, no server, with Playwright end-to-end tests.</li></ul></div></details></div></div></article><article class="proj" id="cadence"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: iOS app: AI coach for endurance athletes"><li><video src="assets/img/cadence/tour.mp4" poster="assets/img/cadence/tour-poster.jpg" width="700" height="1360" muted loop playsinline preload="none" aria-label="A 15-second tour of the Cadence iOS app: Today, check-in, week and month plans, the coach proposing and applying a plan, and the profile. No sound."></video></li><li><img src="assets/img/cadence/1-today.webp" width="1000" height="1250" alt="The Today screen of the iOS app in a phone frame: sleep, body and training scores." loading=lazy></li><li><img src="assets/img/cadence/2-checkin.webp" width="1000" height="1250" alt="The daily check-in sheet: a readiness choice from Drained to Fresh and dot scales for sleep, fatigue, soreness, stress and motivation." loading=lazy></li><li><img src="assets/img/cadence/3-week.webp" width="1000" height="1250" alt="The Plan tab in week view: run, swim, bike and mobility sessions placed on a calendar grid." loading=lazy></li><li><img src="assets/img/cadence/4-month.webp" width="1000" height="1250" alt="The Plan tab in month view, with session icons on each day of November 2026." loading=lazy></li><li><img src="assets/img/cadence/5-coach.webp" width="1000" height="1250" alt="The coach chat: a request for a conservative endurance plan and a proposed one-week plan with sessions listed by day." loading=lazy></li><li><img src="assets/img/cadence/6-you.webp" width="1000" height="1250" alt="The You tab: the race goal, selected training days, preferred training time and the Apple Health integration." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Personal project, 2025 – present <span class="status">iOS app in development</span></p><h3 data-i18n="more.cad.title">iOS app: AI coach for endurance athletes</h3></div>
+<div class="proj-body"><p class="lede" data-i18n="case.cd.lede">An AI coach that plans training around an athlete’s calendar and recovery. It started as a web app on Strava data; the iOS app is in development.</p><ul class="stack-row" aria-label="Built with"><li><span>OpenAI API</span></li><li><i class=si-swift aria-hidden=true></i><span>Swift</span></li><li><i class=si-python aria-hidden=true></i><span>Python</span></li><li><i class=si-flask aria-hidden=true></i><span>Flask</span></li><li><i class=si-strava aria-hidden=true></i><span>Strava</span></li><li><i class=si-apple aria-hidden=true></i><span>Apple Health</span></li><li><span>WHOOP</span></li></ul><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="more.cad.b1">V0 was a Flask web app with Strava OAuth and API, OpenAI-generated training sessions, and a schedule and calendar view.</li>
+<li data-i18n="more.cad.b3">Now co-building Cadence as an iOS app: an AI coach that drafts training plans around the athlete’s calendar and reads WHOOP or Apple Health data. Once it is on the App Store, its custom workouts will run on a smart trainer through my controller.</li>
+<li data-i18n="more.cad.b2">For product research, a Python and GPT-5 pipeline with map-reduce chunking turned 47 podcast and lecture transcripts into individual reports and cross-episode meta-analyses.</li></ul></div></details></div></div></article><article class="proj alt" id="vt-1-sw"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Smart bike trainer web app"><li><img src="assets/img/vt1-app-erg.webp" width="780" height="1560" alt="The VT-1 web app on a phone in ERG mode: a round gauge with a 150-watt target, live power, cadence and time, and minus and plus buttons." loading=lazy></li><li><img src="assets/img/vt1-app-slope.webp" width="780" height="1560" alt="The VT-1 web app on a phone in slope mode, set to a 4 percent grade." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Personal project, Oct 2026 – present <span class="status">Web app live</span></p><h3>Smart bike trainer web app</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd>3</dd><dt>control modes</dt></div><div><dd>FTMS</dd><dt>Bluetooth fitness protocol</dt></div></dl><p class="lede">Controls a Bluetooth smart trainer from the browser: pick power, resistance or slope, then adjust. A demo mode works without a trainer.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-typescript aria-hidden=true></i><span>TypeScript</span></li><li><i class=si-vite aria-hidden=true></i><span>Vite</span></li><li><i class=si-vitest aria-hidden=true></i><span>Vitest</span></li><li><i class=si-bluetooth aria-hidden=true></i><span>Web Bluetooth</span></li><li><i class=si-githubpages aria-hidden=true></i><span>GitHub Pages</span></li></ul><p class="links"><a href="https://abboudberoual.github.io/VT1/">Open the web app</a><a href="https://github.com/abboudberoual/VT1">Source on GitHub</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li>Architecture: one repository with a shared, unit-tested TypeScript core (FTMS encoders, decoders and mode limits) used by the web app and mirrored in the controller firmware.</li><li>Validated the control path first with a browser prototype that commanded an Elite Tuo trainer through a 30-minute ride test: power hold, step response, resistance scaling and reconnection.</li><li>Built the web app with Vite, TypeScript and Web Bluetooth. It runs in Chrome and Edge on desktop and Chrome on Android, with a demo mode for visitors without a trainer.</li></ul></div></details></div></div></article><article class="proj proj-plain" id="reviewhub">
+<div class="proj-txt"><div class="proj-head"><p class="meta">Canadian Space Agency internship, 2026 <span class="status">Rollout under review</span></p><h3 data-i18n="more.rh.title">Canadian Space Agency: engineering document review app</h3></div>
+<div class="proj-body"><p class="lede" data-i18n="case.rh.lede">A web app where engineers draft and comment on review discrepancies in PDF and Word deliverables.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-react aria-hidden=true></i><span>React</span></li><li><i class=si-typescript aria-hidden=true></i><span>TypeScript</span></li><li><i class=si-nodedotjs aria-hidden=true></i><span>Node.js</span></li><li><i class=si-express aria-hidden=true></i><span>Express</span></li><li><i class=si-pandas aria-hidden=true></i><span>pandas</span></li><li><i class=si-sqlite aria-hidden=true></i><span>SQLite</span></li><li><i class=si-selenium aria-hidden=true></i><span>Selenium</span></li><li><span>Power Automate</span></li></ul><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="more.rh.b1">Started by surveying about 10 engineering reviewers.</li>
 <li data-i18n="more.rh.b2">Built with React and TypeScript on the front, Node and Express with SQLite behind.</li>
 <li data-i18n="more.rh.b3">Deployed as a multi-user team server and packaged as a Windows executable.</li>
 <li data-i18n="more.rh.b4">Demoed to reviewers, IT and management, and wrote the hosting proposal. A business case for rollout across the Lunar Exploration program is with the Director General.</li>
-<li data-i18n="more.rh.b5">Also built internal automation: a headless Selenium and pandas document scraper that exports to Excel and SharePoint, packaged with PyInstaller, and configuration-management workflows in Power Automate.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.rh.s1">React and TypeScript front end</li><li data-i18n="case.rh.s2">Node, Express and SQLite behind it</li><li data-i18n="case.rh.s3">Shipped as a team server and a Windows app</li><li data-i18n="case.rh.s4">Automation: Selenium, pandas, Power Automate</li></ul></div></div></div><div class="dt-more"><p class="quiet" data-i18n="more.rh.note">No screenshots: the tool is internal to the agency.</p></div></div>
-</article>
-<article class="case" id="cadence">
-<div class="tile"><div class="tile-fig tile-phone" aria-hidden="true"><img src="assets/img/cadence/1-today.webp" width="1000" height="1250" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.cd.c1">Personal project</li><li data-i18n="more.cad.when">2025 – present</li><li class="status" data-i18n="case.cd.c3">iOS app in development</li></ul><h3 id="cadence-h"><a class="tile-link" href="#cadence-d" aria-controls="cadence-d" data-i18n="more.cad.title">iOS app: AI coach for endurance athletes</a></h3><p class="lede" data-i18n="case.cd.lede">An AI coach that plans training around an athlete’s calendar and recovery. It started as a web app on Strava data; the iOS app is in development.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="cadence-d" role="region" aria-labelledby="cadence-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:0.8"><a class="zoomable" data-h="1250" data-w="1000" href="assets/img/cadence/1-today.webp"><img alt="The Today screen of the iOS app in a phone frame: sleep, body and training scores." data-i18n-attrs="alt:more.cad.c1alt" height="1250" loading="lazy" src="assets/img/cadence/1-today.webp" width="1000"></a></figure></div><div class="dt-block"><div aria-label="Cadence screenshots, scroll sideways" class="shots shots-phone" data-i18n-attrs="aria-label:more.cad.shotsLabel" data-zoom id="cadence-shots" role="group" tabindex="0">
-<figure>
-<a data-h="1250" data-w="1000" href="assets/img/cadence/1-today.webp"><img alt="The Cadence Today screen: a rest-day card, the morning check-in, the daily digest and three ring scores for sleep, body and training." data-i18n-attrs="alt:more.cad.c1alt" height="1250" loading="lazy" src="assets/img/cadence/1-today.webp" width="1000"></a>
-<figcaption><b data-i18n="more.cad.c1t">Today</b> <span data-i18n="more.cad.c1">A daily digest with sleep, body and training scores.</span></figcaption>
-</figure>
-<figure>
-<a data-h="1250" data-w="1000" href="assets/img/cadence/2-checkin.webp"><img alt="The daily check-in sheet: a readiness choice from Drained to Fresh and dot scales for sleep, fatigue, soreness, stress and motivation." data-i18n-attrs="alt:more.cad.c2alt" height="1250" loading="lazy" src="assets/img/cadence/2-checkin.webp" width="1000"></a>
-<figcaption><b data-i18n="more.cad.c2t">Check-in</b> <span data-i18n="more.cad.c2">A 20-second check-in on readiness, sleep, fatigue, soreness and stress shapes the session.</span></figcaption>
-</figure>
-<figure>
-<a data-h="1250" data-w="1000" href="assets/img/cadence/3-week.webp"><img alt="The Plan tab in week view: run, swim, bike and mobility sessions placed on a calendar grid." data-i18n-attrs="alt:more.cad.c3alt" height="1250" loading="lazy" src="assets/img/cadence/3-week.webp" width="1000"></a>
-<figcaption><b data-i18n="more.cad.c3t">Week</b> <span data-i18n="more.cad.c3">The week’s sessions laid out on a calendar.</span></figcaption>
-</figure>
-<figure>
-<a data-h="1250" data-w="1000" href="assets/img/cadence/4-month.webp"><img alt="The Plan tab in month view, with session icons on each day of November 2026." data-i18n-attrs="alt:more.cad.c4alt" height="1250" loading="lazy" src="assets/img/cadence/4-month.webp" width="1000"></a>
-<figcaption><b data-i18n="more.cad.c4t">Month</b> <span data-i18n="more.cad.c4">The month view of the training block toward the race.</span></figcaption>
-</figure>
-<figure>
-<a data-h="1250" data-w="1000" href="assets/img/cadence/5-coach.webp"><img alt="The coach chat: a request for a conservative endurance plan and a proposed one-week plan with sessions listed by day." data-i18n-attrs="alt:more.cad.c5alt" height="1250" loading="lazy" src="assets/img/cadence/5-coach.webp" width="1000"></a>
-<figcaption><b data-i18n="more.cad.c5t">Coach</b> <span data-i18n="more.cad.c5">Ask the coach for a plan; it proposes one to review before applying.</span></figcaption>
-</figure>
-<figure>
-<a data-h="1250" data-w="1000" href="assets/img/cadence/6-you.webp"><img alt="The You tab: the race goal, selected training days, preferred training time and the Apple Health integration." data-i18n-attrs="alt:more.cad.c6alt" height="1250" loading="lazy" src="assets/img/cadence/6-you.webp" width="1000"></a>
-<figcaption><b data-i18n="more.cad.c6t">You</b> <span data-i18n="more.cad.c6">Race goal, training days, preferred times and connected apps.</span></figcaption>
-</figure>
-</div><p class="row-cap" data-i18n="more.cad.shotsNote">iOS Simulator screens, shown with the app’s built-in sample data.</p></div><div class="dt-row"><figure style="--r:0.515" class="row-video">
-<video aria-label="A 15-second tour of the Cadence iOS app: Today, check-in, week and month plans, the coach proposing and applying a plan, and the profile. No sound." controls data-i18n-attrs="aria-label:more.cad.tourLabel" height="1360" loop muted playsinline poster="assets/img/cadence/tour-poster.jpg" preload="none" width="700">
-<source src="assets/img/cadence/tour.mp4" type="video/mp4">
-<a data-i18n="more.cad.tourFallback" href="assets/img/cadence/tour.mp4">Download the tour (MP4, 0.8 MB)</a>
-</video>
-<figcaption data-i18n="more.cad.tourCap">A 15-second tour of the iOS app. No sound.</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-2"><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="more.cad.b1">V0 was a Flask web app with Strava OAuth and API, OpenAI-generated training sessions, and a schedule and calendar view.</li>
-<li data-i18n="more.cad.b3">Now co-building Cadence as an iOS app: an AI coach that drafts training plans around the athlete’s calendar and reads WHOOP or Apple Health data. Once it is on the App Store, its custom workouts will run on a smart trainer through my controller.</li>
-<li data-i18n="more.cad.b2">For product research, a Python and GPT-5 pipeline with map-reduce chunking turned 47 podcast and lecture transcripts into individual reports and cross-episode meta-analyses.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.cd.s1">Swift, iOS: the app, with an AI plan agent</li><li data-i18n="case.cd.s2">Apple Health and WHOOP data for recovery</li><li data-i18n="case.cd.s3">Python, Flask, Strava API: the first web app</li><li data-i18n="case.cd.s4">OpenAI API: training-session generation</li></ul></div></div></div></div>
-</article>
-<article class="case" id="patents">
-<div class="tile"><div class="tile-fig tile-illus illus" aria-hidden="true">
-<div class="illus-row"><span class="illus-doc"><span data-i18n="case.pt.i1">Patent text</span></span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-notes"><span data-i18n="case.pt.i2">LLM + category definition</span></span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-list"><span data-i18n="case.pt.i3">Category</span></span></div></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.pt.c1">Personal project</li><li data-i18n="case.pt.c2">October 2025</li></ul><h3 id="patents-h"><a class="tile-link" href="#patents-d" aria-controls="patents-d" data-i18n="more.pat.title">Patent classification with LLMs</a></h3><p class="lede" data-i18n="more.pat.sum">A Python script that classifies patent records against a category definition using the OpenAI API.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="patents-d" role="region" aria-labelledby="patents-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.8" aria-label="Illustration: patent text goes to a language model with a category definition, which returns a category." class="illus" data-i18n-attrs="aria-label:case.pt.figAlt" role="img">
-<div class="illus-row"><span class="illus-doc"><span data-i18n="case.pt.i1">Patent text</span></span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-notes"><span data-i18n="case.pt.i2">LLM + category definition</span></span><span aria-hidden="true" class="illus-arrow"></span><span class="illus-doc illus-list"><span data-i18n="case.pt.i3">Category</span></span></div></figure></div></div><div class="dt-cols dt-cols-1"><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.pt.s1">Python</li><li data-i18n="case.pt.s2">OpenAI API</li></ul></div><p class="actions"><a data-i18n="projects.source" data-ico="github" href="https://github.com/abboudberoual/patent-classification-with-openAI">Source on GitHub</a></p></div></div></div>
-</article>
-    </div>
-  </div>
-</section>
-
-<!-- ================================================================
-     Research (same structure: the article, then the index)
-     ================================================================ -->
-<section class="section group" id="research" aria-labelledby="research-h">
-  <div class="band band-photo band-desert">
-    <div class="wrap"><header class="chapter chapter-band"><span class="chapter-n" aria-hidden="true">03</span><h2 class="section-h chapter-h" id="research-h" data-i18n="groups.research">Research</h2><p class="chapter-sub" data-i18n="case.ch.research">Satellite AI, energy, aviation and medical imaging</p></header></div>
-    <p class="band-credit" data-i18n="band.research">Desert Sunlight solar farms, California. Copernicus Sentinel-2 imagery, from my satellite AI study.</p>
-  </div>
-  <div class="wrap">
-    <div class="tiles">
-<article class="case case-half" id="alphaearth">
-<div class="tile"><div class="tile-fig tile-cover" aria-hidden="true"><img src="assets/img/alphaearth/dulles-score.jpg" width="1024" height="802" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.ae.c1">Independent research</li><li data-i18n="case.ae.c2">November 2026</li><li class="status is-on" data-i18n="case.ae.c3">Results published</li></ul><h3 id="alphaearth-h"><a class="tile-link" href="#alphaearth-d" aria-controls="alphaearth-d" data-i18n="case.ae.title">Satellite AI: finding solar-ready land near airports</a></h3><p class="lede" data-i18n="case.ae.lede">Can Google DeepMind’s AlphaEarth satellite model learn what land looks like before a solar farm is built, from only a handful of examples? I tested it on US solar farms, then pointed it at the land around 20 airports.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="alphaearth-d" role="region" aria-labelledby="alphaearth-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.277"><a class="zoomable" data-h="802" data-w="1024" href="assets/img/alphaearth/dulles-score.jpg"><img alt="Satellite view of Washington Dulles International Airport with a 5 km circle; land the model scores as solar-like is shaded orange." data-i18n-attrs="alt:case.ae.leadAlt" height="802" loading="lazy" src="assets/img/alphaearth/dulles-score.jpg" width="1024"></a><figcaption data-i18n="case.ae.leadCap">Model score around Washington Dulles International Airport. Darker orange: more like land where solar farms were later built.</figcaption></figure></div><div class="dt-row"><figure style="--r:3.259" class="plot"><a class="zoomable" data-h="526" data-w="1714" href="assets/img/alphaearth/fig2_site_over_time.webp"><img alt="Three satellite views of one site in Yuma County, Arizona: untouched desert in 2021, cleared ground in 2022, an operating solar farm in 2024." data-i18n-attrs="alt:case.ae.figAlt" height="526" loading="lazy" src="assets/img/alphaearth/fig2_site_over_time.webp" width="1714"></a><figcaption data-i18n="case.ae.figCap">One Arizona site before, during and after construction. The model learns from the land two years before the panels.</figcaption></figure></div><div class="dt-row"><figure style="--r:2.523" class="plot"><a class="zoomable" data-h="677" data-w="1708" href="assets/img/alphaearth/fig1_label_efficiency.webp"><img alt="Two charts of average precision against the number of training examples, AlphaEarth embeddings above ordinary Sentinel-2 imagery at every size." data-i18n-attrs="alt:case.ae.f1alt" height="677" loading="lazy" src="assets/img/alphaearth/fig1_label_efficiency.webp" width="1708"></a><figcaption data-i18n="case.ae.f1cap">Accuracy against number of examples, on US states the model never saw. AlphaEarth with 100 examples matches ordinary imagery with 1,000.</figcaption></figure><figure style="--r:1.539" class="plot"><a class="zoomable" data-h="1136" data-w="1748" href="assets/img/alphaearth/fig5_airport_supply.webp"><img alt="Bar chart of usable open land and the hydrogen it could supply for each of the 20 airports." data-i18n-attrs="alt:case.ae.f5alt" height="1136" loading="lazy" src="assets/img/alphaearth/fig5_airport_supply.webp" width="1748"></a><figcaption data-i18n="case.ae.f5cap">Usable open land around each airport and the hydrogen solar on it could make (an upper bound).</figcaption></figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.ae.n1">10×</dd><dt data-i18n="case.ae.n1l">fewer examples for the same accuracy as ordinary satellite imagery</dt></div><div><dd data-i18n="case.ae.n2">0.85</dd><dt data-i18n="case.ae.n2l">average precision on 217 solar farms that opened in 2025</dt></div><div><dd data-i18n="case.ae.n3">187 km²</dd><dt data-i18n="case.ae.n3l">of usable open land around the 20 airports</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul class="more-list"><li data-i18n="case.ae.m1">The hypothesis held on the main test but not on the robustness check: one year before opening, ordinary imagery did better.</li><li data-i18n="case.ae.m2">Against open land only, AlphaEarth kept a ROC AUC of 0.73; ordinary imagery fell to 0.59.</li><li data-i18n="case.ae.m3">67% of the usable land lies within 2 km of a transmission line.</li><li data-i18n="case.ae.m4">Limit: land that looks like it got built on is not land that can be built on. Zoning, ownership and grid connections are invisible from space.</li></ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.ae.s1">Google Earth Engine: AlphaEarth embeddings and Sentinel-2 imagery</li><li data-i18n="case.ae.s2">Python, scikit-learn, pandas, GeoPandas</li><li data-i18n="case.ae.s3">Hypothesis committed before training; held-out US states for testing</li><li data-i18n="case.ae.s4">Interactive Google Maps results page on GitHub Pages</li></ul></div><p class="actions"><a class="btn ext" data-i18n="case.ae.cta" href="https://abboudberoual.github.io/alphaearth-airport-solar/">Read the results</a> <a data-i18n="projects.source" data-ico="github" href="https://github.com/abboudberoual/alphaearth-airport-solar">Source on GitHub</a></p></div></div><div class="dt-more"><figure class="arch"><h4 class="arch-h" data-i18n="case.ae.archH">How the study works</h4><div class="arch-lane"><p class="arch-name" data-i18n="case.ae.l1">Pipeline</p><ol><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/googleearthengine.svg);mask-image:url(assets/img/logos/googleearthengine.svg)" title="Google Earth Engine"></i></span><b data-i18n="case.ae.l1n1">Sample the land</b><span data-i18n="case.ae.l1n1s">3,472 solar farms and nearby land, in Earth Engine</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/scikitlearn.svg);mask-image:url(assets/img/logos/scikitlearn.svg)" title="scikit-learn"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/pandas.svg);mask-image:url(assets/img/logos/pandas.svg)" title="pandas"></i></span><b data-i18n="case.ae.l1n2">Train and test</b><span data-i18n="case.ae.l1n2s">10 to 1,000 examples; whole states held out</span></li><li><span aria-hidden="true" class="lgs"><i class="lg" style="-webkit-mask-image:url(assets/img/logos/googlemaps.svg);mask-image:url(assets/img/logos/googlemaps.svg)" title="Google Maps"></i><i class="lg" style="-webkit-mask-image:url(assets/img/logos/githubpages.svg);mask-image:url(assets/img/logos/githubpages.svg)" title="GitHub Pages"></i></span><b data-i18n="case.ae.l1n3">Map the airports</b><span data-i18n="case.ae.l1n3s">Scores, land and grid lines on an interactive map</span></li></ol></div><figcaption data-i18n="case.ae.archCap">Every number on the results page comes from code in the repository.</figcaption></figure></div></div>
-</article>
-<article class="case case-half" id="article">
-<div class="tile"><div class="tile-fig tile-cover" aria-hidden="true"><img src="assets/img/esj-summit-talk.webp" width="985" height="748" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.ar.c1">Published article</li><li data-i18n="case.ar.c2">EconomicSense Undergraduate Journal</li><li class="status is-on" data-i18n="case.ar.c3">Presented at the ESJ Research Summit</li></ul><h3 id="article-h" class="paper-title"><a class="tile-link" href="#article-d" aria-controls="article-d">The Energy Transition Paradox and The Role of AI, Quantum Computing, and Mission-Oriented Industrial Policy in Navigating a Complex Landscape</a></h3><p class="lede" data-i18n="research.thesis">Electrification cuts emissions where energy is used, but it drives up electricity demand, which strains grids and raises emissions upstream. Clean supply is not scaling fast enough to cover the gap.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="article-d" role="region" aria-labelledby="article-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.317" class="paper-talk">
-<a class="zoomable" data-h="748" data-w="985" href="assets/img/esj-summit-talk.webp">
-<img alt="Aboud speaking with a microphone during the Q&amp;A, in front of a screen showing the talk's title slide." data-i18n-attrs="alt:research.talkAlt" height="748" loading="lazy" src="assets/img/esj-summit-talk.webp" width="985">
-</a>
-<figcaption data-i18n="research.talkCap">Taking questions at the Second Edition ESJ Research Summit.</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-2"><div class="dt-col dt-did"><h4 data-i18n="projects.argument">The argument</h4><p class="paper-q" data-i18n="research.q"><span class="quiet">Research question:</span> how can strategic deep-technology development help scale clean energy fast enough to ensure that electrification truly reduces emissions?</p><p data-i18n="research.argument">The article argues that AI and quantum computing can speed up innovation and cut costs, but only inside a mission-oriented industrial strategy that lines up public investment, regulation and private innovation.</p></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.methods">Methods</h4><ul><li data-i18n="case.ar.s1">Policy and literature review</li><li data-i18n="case.ar.s2">Energy data from Natural Resources Canada</li><li data-i18n="case.ar.s3">Advisor: Prof. Hani Sarkis, PhD</li></ul></div><p class="actions"><a class="btn" data-i18n="research.cta" data-ico="download" href="assets/Beroual_Energy_Transition_Paradox_ESJ.pdf">Read the article (PDF, 1.1 MB)</a></p></div></div><div class="dt-more"><div class="paper-figs">
-<h4 data-i18n="research.figsH">Three figures the article starts from</h4>
-<ul class="figs">
-<li><b data-i18n="research.f1n">76%</b><span aria-hidden="true" class="fig-bar"><i style="width:76%"></i></span><span data-i18n="research.f1">of Canada’s total primary-energy supply still comes from fossil fuels.</span></li>
-<li><b data-i18n="research.f2n">82%</b><span aria-hidden="true" class="fig-bar"><i style="width:82%"></i></span><span data-i18n="research.f2">of electricity generation is non-emitting.</span></li>
-<li><b data-i18n="research.f3n">5%</b><span aria-hidden="true" class="fig-bar"><i style="width:5%"></i></span><span data-i18n="research.f3">of the generation mix is coal, yet</span></li>
-<li class="is-key"><b data-i18n="research.f4n">61%</b><span aria-hidden="true" class="fig-bar"><i style="width:61%"></i></span><span data-i18n="research.f4">of electricity-related greenhouse gases come from it.</span></li>
-</ul>
-<p class="quiet" data-i18n="research.source">Source: Natural Resources Canada (2023), as cited in the article.</p>
-</div><p class="quiet" data-i18n="research.meta">EconomicSense Undergraduate Journal, Second Edition, pages 32–36. Research advisor: Prof. Hani Sarkis, PhD. Presented at the Second Edition ESJ Research Summit.</p></div></div>
-</article>
-<article class="case" id="hydrogen">
-<div class="tile"><div class="tile-fig tile-contain" aria-hidden="true"><img src="assets/img/h2-map.webp" width="1600" height="992" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.hy.c1">NSERC USRA research internship</li><li data-i18n="more.h2.when">May – Aug 2025</li></ul><h3 id="hydrogen-h"><a class="tile-link" href="#hydrogen-d" aria-controls="hydrogen-d" data-i18n="more.h2.title">Hydrogen for general-aviation airports</a></h3><p class="lede" data-i18n="case.hy.lede">Could the grid near small airports make clean hydrogen for aircraft? I built a dashboard of electricity and hydrogen indicators for the top 20 US general-aviation airports.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="hydrogen-d" role="region" aria-labelledby="hydrogen-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.613" class="plot">
-<a data-h="992" data-w="1600" href="assets/img/h2-map.webp"><img alt="Map of the contiguous United States divided into EIA electricity market regions, with 20 dots marking the top general-aviation airports." data-i18n-attrs="alt:more.h2.f1alt" height="992" loading="lazy" src="assets/img/h2-map.webp" width="1600"></a>
-<figcaption data-i18n="more.h2.f1cap">The 20 airports and the electricity regions behind them.</figcaption>
-</figure><figure style="--r:1.852" class="plot">
-<a data-h="864" data-w="1600" href="assets/img/h2-intensity.webp"><img alt="Line chart of median grid CO₂ intensity in g/kWh from 2024 to 2050 for three EIA scenarios. All three start near 290 and fall; in 2050 the reference line ends at 79, low oil and gas at 42, high oil and gas at 95." data-i18n-attrs="alt:more.h2.f2alt" height="864" loading="lazy" src="assets/img/h2-intensity.webp" width="1600"></a>
-<figcaption data-i18n="more.h2.f2cap">Grid CO₂ intensity near the airports: about 290 g/kWh in 2024, 42 to 95 by 2050 depending on the scenario.</figcaption>
-</figure></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.hy.n1">20</dd><dt data-i18n="case.hy.n1l">airports</dt></div><div><dd data-i18n="case.hy.n2">3</dd><dt data-i18n="case.hy.n2l">energy scenarios</dt></div><div><dd data-i18n="case.hy.n3">13</dd><dt data-i18n="case.hy.n3l">grid regions</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="more.h2.b1">Indicators by Electricity Market Module (EMM) region under three US Energy Information Administration scenarios: reference, high oil and gas, low oil and gas.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.stack">Tech stack</h4><ul><li data-i18n="case.hy.s1">Python, pandas, GeoPandas</li><li data-i18n="case.hy.s2">Streamlit dashboard with pydeck and Altair</li></ul></div><p class="actions"><a data-i18n="projects.source" data-ico="github" href="https://github.com/abboudberoual/hydrogen_aviation_dashboard">Source on GitHub</a></p></div></div></div>
-</article>
-<article class="case" id="ultrasound">
-<div class="tile"><div class="tile-fig tile-cover" aria-hidden="true"><img src="assets/img/echo-primer.webp" width="1440" height="900" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.us.c1">Researcher, HERE lab</li><li data-i18n="more.us.when">Apr 2026 – present</li></ul><h3 id="ultrasound-h"><a class="tile-link" href="#ultrasound-d" aria-controls="ultrasound-d" data-i18n="more.us.title">Training data for cardiac view classification</a></h3><p class="lede" data-i18n="case.us.lede">An AI that recognises which standard view a heart ultrasound shows needs labelled examples. I labelled them and wrote the guides other labellers follow.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="ultrasound-d" role="region" aria-labelledby="ultrasound-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.6"><a class="zoomable" data-h="900" data-w="1440" href="assets/img/echo-primer.webp"><img alt="Opening of the echocardiography primer I made, with a schematic of the heart." data-i18n-attrs="alt:case.us.figAlt" height="900" loading="lazy" src="assets/img/echo-primer.webp" width="1440"></a><figcaption data-i18n="case.us.figCap">The echocardiography primer I made. Schematics only, no patient images.</figcaption></figure></div><div class="dt-block"><div class="row-media" data-zoom>
-<a data-h="900" data-w="1440" href="assets/img/echo-primer.webp"><img alt="Opening of a web primer titled Echocardiography, from the wave to the diagnosis, with a schematic four-chamber view and a list of eight sections." data-i18n-attrs="alt:more.us.i1alt" height="900" loading="lazy" src="assets/img/echo-primer.webp" width="1440"></a>
-<a data-h="1052" data-w="1600" href="assets/img/echo-anatomy.webp"><img alt="Primer section on heart structure: a four-chamber diagram and a diagram of blood flow through the heart and lungs." data-i18n-attrs="alt:more.us.i2alt" height="1052" loading="lazy" src="assets/img/echo-anatomy.webp" width="1600"></a>
-<a data-h="622" data-w="1600" href="assets/img/echo-plax.webp"><img alt="Cheat sheet with two schematic parasternal long-axis views, diastole and systole, each with five numbered things to check." data-i18n-attrs="alt:more.us.i3alt" height="490" loading="lazy" src="assets/img/echo-plax-thumb.webp" width="735"></a>
-</div><p class="row-cap" data-i18n="more.us.cap">Training material I made: an echocardiography primer and a systole and diastole cheat sheet. Schematics only, no patient images.</p></div></div><div class="dt-cols dt-cols-3"><div class="dt-col dt-res"><h4 data-i18n="projects.results">Results</h4><dl class="nums"><div><dd data-i18n="case.us.n1">3,500+</dd><dt data-i18n="case.us.n1l">cardiac ultrasound images classified by imaging angle</dt></div></dl></div><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><ul>
-<li data-i18n="more.us.b1">Labelled more than 3,000 cardiac ultrasounds by standard view, and wrote the labelling guides new researchers use.</li>
-<li data-i18n="more.us.b2">Wrote a test procedure for probe contact pressure. The measurements have not been taken yet.</li>
-<li data-i18n="more.us.b3">Modelled the end-effector in SolidWorks.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.methods">Methods</h4><ul><li data-i18n="case.us.s1">Labelling by standard view</li><li data-i18n="case.us.s2">Visual labelling guides and a primer</li><li data-i18n="case.us.s3">SolidWorks: probe end-effector</li></ul></div><p class="actions"><a class="ext" data-i18n="more.us.link" href="https://www.heretech.ca/who-we-are">About HERE</a></p></div></div></div>
-</article>
-<article class="case" id="spaceport">
-<div class="tile"><div class="tile-fig tile-cover" aria-hidden="true"><img src="assets/img/spaceport/churchill-ice-800.jpg" width="800" height="400" loading="lazy" alt=""></div><div class="tile-txt"><ul class="chips"><li data-i18n="case.sp.c1">Independent research</li><li data-i18n="case.sp.c2">November 2026 – present</li><li class="status" data-i18n="case.sp.c3">Phase 1</li></ul><h3 id="spaceport-h"><a class="tile-link" href="#spaceport-d" aria-controls="spaceport-d" data-i18n="case.sp.title">Where could Canada launch rockets? A spaceport siting study</a></h3><p class="lede" data-i18n="case.sp.lede">Canada has satellites, customers and allies who want launches, but no orbital launch site in operation. I am building an open tool that scores Canadian land for each kind of orbit, and tests itself on real spaceports first.</p><span class="tile-cue" aria-hidden="true"><span class="cue-open" data-i18n="projects.details">Details</span><span class="cue-close" data-i18n="projects.closeDetails">Close</span></span></div></div>
-<div class="case-detail" id="spaceport-d" role="region" aria-labelledby="spaceport-h"><div class="dt-gallery"><div class="dt-row"><figure style="--r:1.998"><a class="zoomable" data-h="801" data-w="1600" href="assets/img/spaceport/churchill-ice.jpg"><img alt="Satellite image of the coast at Churchill, Manitoba, with sea ice across Hudson Bay." data-i18n-attrs="alt:case.sp.figAlt" height="801" loading="lazy" src="assets/img/spaceport/churchill-ice.jpg" width="1600"></a><figcaption data-i18n="case.sp.figCap">Churchill and the ice of Hudson Bay. Copernicus Sentinel-2 imagery I processed in Google Earth Engine.</figcaption></figure><figure style="--r:1.653" class="plot"><a class="zoomable" data-h="707" data-w="1169" href="assets/img/spaceport/fig-rotation.webp"><img alt="Line chart of the eastward speed from Earth’s rotation against latitude: 465 m/s at the equator, 329 at 45 degrees, 233 at 60 degrees, zero at the pole, with the Canadian mainland band shaded." data-i18n-attrs="alt:case.sp.f1alt" height="707" loading="lazy" src="assets/img/spaceport/fig-rotation.webp" width="1169"></a><figcaption data-i18n="case.sp.f1cap">Free eastward speed from Earth’s rotation: about 465 m/s at the equator, 329 m/s at 45° and 233 m/s at 60°. The Canadian mainland spans about 42–72°N.</figcaption></figure></div><div class="dt-row"><figure style="--r:1.64" class="plot"><a class="zoomable" data-h="769" data-w="1261" href="assets/img/spaceport/fig-inclination.webp"><img alt="Line chart of orbit inclination against launch direction for launches at 30, 45 and 60 degrees north, with the sun-synchronous band near 96 to 99 degrees shaded." data-i18n-attrs="alt:case.sp.f2alt" height="769" loading="lazy" src="assets/img/spaceport/fig-inclination.webp" width="1261"></a><figcaption data-i18n="case.sp.f2cap">Inclination from launch direction. Launching due east gives the lowest inclination, equal to the latitude; sun-synchronous orbits sit at about 96–99°.</figcaption></figure><figure style="--r:0.8"><a class="zoomable" data-h="1000" data-w="800" href="assets/img/spaceport/churchill-1968.jpg"><img alt="Black and white photo of a sounding rocket rising from the Churchill Research Range in 1968." data-i18n-attrs="alt:case.sp.f3alt" height="1000" loading="lazy" src="assets/img/spaceport/churchill-1968.jpg" width="800"></a><figcaption data-i18n="case.sp.f3cap">1968: a launch at the Churchill Research Range, Manitoba. Canada has launched rockets before. Credit: Canadian Space Agency.</figcaption></figure></div></div><div class="dt-cols dt-cols-2"><div class="dt-col dt-did"><h4 data-i18n="projects.did">What I did</h4><p class="aside-note" data-i18n="case.sp.note"><b>Phase 1.</b> Literature, factor taxonomy, case studies and data catalogue. There are no siting results yet; they come after the pre-registered test.</p><ul>
-<li data-i18n="case.sp.b1">Building the factor taxonomy from the literature: orbital mechanics, safety, geography, weather, infrastructure, environment, Indigenous rights, regulation, economics and operations.</li>
+<li data-i18n="more.rh.b5">Also built internal automation: a headless Selenium and pandas document scraper that exports to Excel and SharePoint, packaged with PyInstaller, and configuration-management workflows in Power Automate.</li></ul></div></details></div></div></article><article class="proj proj-plain alt" id="patents">
+<div class="proj-txt"><div class="proj-head"><p class="meta">Personal project, October 2025 </p><h3 data-i18n="more.pat.title">Patent classification with LLMs</h3></div>
+<div class="proj-body"><p class="lede" data-i18n="more.pat.sum">A Python script that classifies patent records against a category definition using the OpenAI API.</p><ul class="stack-row" aria-label="Built with"><li><span>OpenAI API</span></li><li><i class=si-python aria-hidden=true></i><span>Python</span></li></ul><p class="links"><a href="https://github.com/abboudberoual/patent-classification-with-openAI" data-i18n="projects.source">Source on GitHub</a></p></div></div></article>
+<header class="chapter chapter-photo"><img data-par=".1" src="assets/img/bands/solar-desert.jpg" srcset="assets/img/bands/solar-desert-1200.jpg 1200w, assets/img/bands/solar-desert.jpg 2400w" sizes="100vw" alt="" loading="lazy"><h2 id="research" data-i18n="groups.research">Research</h2></header><article class="proj" id="alphaearth"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Satellite AI: finding solar-ready land near airports"><li><img src="assets/img/alphaearth/dulles-score.jpg" width="1024" height="802" alt="Satellite view of Washington Dulles International Airport with a 5 km circle; land the model scores as solar-like is shaded orange." loading=lazy></li><li><img src="assets/img/alphaearth/fig2_site_over_time.webp" width="1714" height="526" alt="Three satellite views of one site in Yuma County, Arizona: untouched desert in 2021, cleared ground in 2022, an operating solar farm in 2024." loading=lazy></li><li><img src="assets/img/alphaearth/fig1_label_efficiency.webp" width="1708" height="677" alt="Two charts of average precision against the number of training examples, AlphaEarth embeddings above ordinary Sentinel-2 imagery at every size." loading=lazy></li><li><img src="assets/img/alphaearth/fig5_airport_supply.webp" width="1748" height="1136" alt="Bar chart of usable open land and the hydrogen it could supply for each of the 20 airports." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Independent research, November 2026 <span class="status">Results published</span></p><h3 data-i18n="case.ae.title">Satellite AI: finding solar-ready land near airports</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd data-i18n="case.ae.n1">10×</dd><dt data-i18n="case.ae.n1l">fewer examples for the same accuracy as ordinary satellite imagery</dt></div><div><dd data-i18n="case.ae.n2">0.85</dd><dt data-i18n="case.ae.n2l">average precision on 217 solar farms that opened in 2025</dt></div><div><dd data-i18n="case.ae.n3">187 km²</dd><dt data-i18n="case.ae.n3l">of usable open land around the 20 airports</dt></div></dl><p class="lede" data-i18n="case.ae.lede">Can Google DeepMind’s AlphaEarth satellite model learn what land looks like before a solar farm is built, from only a handful of examples? I tested it on US solar farms, then pointed it at the land around 20 airports.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-googleearthengine aria-hidden=true></i><span>Google Earth Engine</span></li><li><i class=si-scikitlearn aria-hidden=true></i><span>scikit-learn</span></li><li><i class=si-python aria-hidden=true></i><span>Python</span></li><li><i class=si-pandas aria-hidden=true></i><span>pandas</span></li><li><i class=si-geopandas aria-hidden=true></i><span>GeoPandas</span></li><li><i class=si-googlemaps aria-hidden=true></i><span>Google Maps</span></li><li><i class=si-githubpages aria-hidden=true></i><span>GitHub Pages</span></li></ul><p class="links"><a href="https://abboudberoual.github.io/alphaearth-airport-solar/" data-i18n="case.ae.cta">Read the results</a><a href="https://github.com/abboudberoual/alphaearth-airport-solar" data-i18n="projects.source">Source on GitHub</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="case.ae.m1">The hypothesis held on the main test but not on the robustness check: one year before opening, ordinary imagery did better.</li><li data-i18n="case.ae.m2">Against open land only, AlphaEarth kept a ROC AUC of 0.73; ordinary imagery fell to 0.59.</li><li data-i18n="case.ae.m3">67% of the usable land lies within 2 km of a transmission line.</li><li data-i18n="case.ae.m4">Limit: land that looks like it got built on is not land that can be built on. Zoning, ownership and grid connections are invisible from space.</li></ul></div></details></div></div></article><article class="proj alt" id="spaceport"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Where could Canada launch rockets? A spaceport siting study"><li><img src="assets/img/spaceport/churchill-ice.jpg" srcset="assets/img/spaceport/churchill-ice-800.jpg 800w, assets/img/spaceport/churchill-ice.jpg 1600w" sizes="(max-width:700px) 90vw, 50vw" width="1600" height="801" alt="Satellite image of the coast at Churchill, Manitoba, with sea ice across Hudson Bay." loading=lazy></li><li><img src="assets/img/spaceport/churchill-1968.jpg" width="800" height="1000" alt="Black and white photo of a sounding rocket rising from the Churchill Research Range in 1968." loading=lazy></li><li><img src="assets/img/spaceport/fig-rotation.webp" width="1169" height="707" alt="Line chart of the eastward speed from Earth’s rotation against latitude: 465 m/s at the equator, 329 at 45 degrees, 233 at 60 degrees, zero at the pole, with the Canadian mainland band shaded." loading=lazy></li><li><img src="assets/img/spaceport/fig-inclination.webp" width="1261" height="769" alt="Line chart of orbit inclination against launch direction for launches at 30, 45 and 60 degrees north, with the sun-synchronous band near 96 to 99 degrees shaded." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Independent research, November 2026 – present <span class="status">Phase 1</span></p><h3 data-i18n="case.sp.title">Where could Canada launch rockets? A spaceport siting study</h3></div>
+<div class="proj-body"><p class="lede" data-i18n="case.sp.lede">Canada has satellites, customers and allies who want launches, but no orbital launch site in operation. I am building an open tool that scores Canadian land for each kind of orbit, and tests itself on real spaceports first.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-googleearthengine aria-hidden=true></i><span>Google Earth Engine</span></li><li><i class=si-python aria-hidden=true></i><span>Python</span></li><li><span>Sentinel-2</span></li><li><span>Natural Earth</span></li></ul><p class="links"><a href="https://github.com/abboudberoual/canadian-spaceport-siting" data-i18n="projects.source">Source on GitHub</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="case.sp.b1">Building the factor taxonomy from the literature: orbital mechanics, safety, geography, weather, infrastructure, environment, Indigenous rights, regulation, economics and operations.</li>
 <li data-i18n="case.sp.b2">Next, hard exclusions (population, protected areas, open water, steep terrain), then a score for each orbit class: polar and sun-synchronous, mid-inclination, geostationary transfer, suborbital and engine testing.</li>
 <li data-i18n="case.sp.b3">The pre-registered test: the same tool runs on the US and Europe and must rank real, working launch sites highly. Where it fails is reported.</li>
-<li data-i18n="case.sp.b4">Reuses the hard exclusion masks, distance-to-grid and pre-registration methods of my satellite AI study.</li>
-</ul></div><div class="dt-col dt-stack"><div class="stack"><h4 data-i18n="projects.methods">Methods</h4><ul><li data-i18n="case.sp.s1">Literature review: a factor taxonomy, from orbital mechanics to regulation</li><li data-i18n="case.sp.s2">Multi-criteria decision analysis for each orbit class, plus launch-direction geometry</li><li data-i18n="case.sp.s3">Pre-registered backtest on US and European launch sites</li><li data-i18n="case.sp.s4">Open data only: Python, Google Earth Engine (Sentinel-2), Natural Earth</li></ul></div><p class="actions"><a data-i18n="projects.source" data-ico="github" href="https://github.com/abboudberoual/canadian-spaceport-siting">Source on GitHub</a></p></div></div></div>
-</article>
-    </div>
-  </div>
-</section>
+<li data-i18n="case.sp.b4">Reuses the hard exclusion masks, distance-to-grid and pre-registration methods of my satellite AI study.</li></ul></div></details></div></div></article><article class="proj" id="hydrogen"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Hydrogen for general-aviation airports"><li><img src="assets/img/h2-map.webp" width="1600" height="992" alt="Map of the contiguous United States divided into EIA electricity market regions, with 20 dots marking the top general-aviation airports." loading=lazy></li><li><img src="assets/img/h2-intensity.webp" width="1600" height="864" alt="Line chart of median grid CO₂ intensity in g/kWh from 2024 to 2050 for three EIA scenarios. All three start near 290 and fall; in 2050 the reference line ends at 79, low oil and gas at 42, high oil and gas at 95." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">NSERC USRA research internship, May – Aug 2025 </p><h3 data-i18n="more.h2.title">Hydrogen for general-aviation airports</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd data-i18n="case.hy.n1">20</dd><dt data-i18n="case.hy.n1l">airports</dt></div><div><dd data-i18n="case.hy.n2">3</dd><dt data-i18n="case.hy.n2l">energy scenarios</dt></div><div><dd data-i18n="case.hy.n3">13</dd><dt data-i18n="case.hy.n3l">grid regions</dt></div></dl><p class="lede" data-i18n="case.hy.lede">Could the grid near small airports make clean hydrogen for aircraft? I built a dashboard of electricity and hydrogen indicators for the top 20 US general-aviation airports.</p><ul class="stack-row" aria-label="Built with"><li><i class=si-python aria-hidden=true></i><span>Python</span></li><li><i class=si-streamlit aria-hidden=true></i><span>Streamlit</span></li><li><i class=si-pandas aria-hidden=true></i><span>pandas</span></li><li><i class=si-geopandas aria-hidden=true></i><span>GeoPandas</span></li></ul><p class="links"><a href="https://github.com/abboudberoual/hydrogen_aviation_dashboard" data-i18n="projects.source">Source on GitHub</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="more.h2.b1">Indicators by Electricity Market Module (EMM) region under three US Energy Information Administration scenarios: reference, high oil and gas, low oil and gas.</li></ul></div></details></div></div></article><article class="proj alt" id="ultrasound"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: Training data for cardiac view classification"><li><img src="assets/img/echo-anatomy.webp" width="1600" height="1052" alt="Primer section on heart structure: a four-chamber diagram and a diagram of blood flow through the heart and lungs." loading=lazy></li><li><img src="assets/img/echo-primer.webp" width="1440" height="900" alt="Opening of the echocardiography primer I made, with a schematic of the heart." loading=lazy></li><li><img src="assets/img/echo-plax.webp" width="1600" height="622" alt="" loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Researcher, HERE lab, Apr 2026 – present </p><h3 data-i18n="more.us.title">Training data for cardiac view classification</h3></div>
+<div class="proj-body"><dl class="nums"><div><dd data-i18n="case.us.n1">3,500+</dd><dt data-i18n="case.us.n1l">cardiac ultrasound images classified by imaging angle</dt></div></dl><p class="lede" data-i18n="case.us.lede">An AI that recognises which standard view a heart ultrasound shows needs labelled examples. I labelled them and wrote the guides other labellers follow.</p><ul class="stack-row" aria-label="Built with"><li><span>SolidWorks</span></li></ul><p class="links"><a href="https://www.heretech.ca/who-we-are" data-i18n="more.us.link">About HERE</a></p><details class="more"><summary>More details</summary><div class="more-in"><ul class="did"><li data-i18n="more.us.b1">Labelled more than 3,000 cardiac ultrasounds by standard view, and wrote the labelling guides new researchers use.</li>
+<li data-i18n="more.us.b2">Wrote a test procedure for probe contact pressure. The measurements have not been taken yet.</li>
+<li data-i18n="more.us.b3">Modelled the end-effector in SolidWorks.</li></ul></div></details></div></div></article><article class="proj" id="article"><div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: The Energy Transition Paradox and The Role of AI, Quantum Computing, and Mission-Oriented Industrial Policy in Navigating a Complex Landscape"><li><img src="assets/img/esj-summit-talk.webp" width="985" height="748" alt="Aboud speaking with a microphone during the Q&amp;A, in front of a screen showing the talk&#x27;s title slide." loading=lazy></li></ul></div>
+<div class="proj-txt"><div class="proj-head"><p class="meta">Published article, EconomicSense Undergraduate Journal <span class="status">Presented at the ESJ Research Summit</span></p><h3>The Energy Transition Paradox and The Role of AI, Quantum Computing, and Mission-Oriented Industrial Policy in Navigating a Complex Landscape</h3></div>
+<div class="proj-body"><p class="lede" data-i18n="research.thesis">Electrification cuts emissions where energy is used, but it drives up electricity demand, which strains grids and raises emissions upstream. Clean supply is not scaling fast enough to cover the gap.</p><p class="links"><a href="assets/Beroual_Energy_Transition_Paradox_ESJ.pdf" data-i18n="research.cta">Read the article (PDF, 1.1 MB)</a></p></div></div></article>
 
-<!-- ================================================================
-     Experience, education, recognition
-     School logos: a small mark on a white tile (<span class="logo">), alt="" because
-     the school is named beside it. No Canadian Space Agency logo: it is a protected mark.
-     Photo strips: <figure class="strip" data-zoom>; each link's flex value is the
-     photo's width / height, so the photos share one height without being cropped.
-     ================================================================ -->
-<section class="section" id="experience" aria-labelledby="exp-h">
-  <div class="wrap split">
-    <h2 class="section-h" id="exp-h" data-i18n="exp.h">Experience</h2>
-    <div>
-      <ul class="ledger">
-        <li>
-          <span class="when" data-i18n="exp.w1when">Jan – Dec 2026</span>
-          <p><strong><a href="https://www.asc-csa.gc.ca/eng/" data-i18n="exp.w1org" data-i18n-attrs="href:exp.w1url">Canadian Space Agency</a></strong> <span data-i18n="exp.w1role">Program Integration Intern</span><small data-i18n="exp.w1note">Built an engineering document review app and internal automation. Part-time from September.</small></p>
-          <figure class="strip strip-pair" data-zoom>
-            <div class="strip-row">
-              <a href="assets/img/csa-welcome.webp" data-w="1049" data-h="1399" style="flex:.75"><img src="assets/img/csa-welcome.webp" width="1049" height="1399" loading="lazy" alt="Aboud, wearing his badge, in front of a wall that reads Bienvenue and Welcome at the Canadian Space Agency." data-i18n-attrs="alt:exp.csa1alt"></a>
-              <a href="assets/img/csa-moon.webp" data-w="1049" data-h="1399" style="flex:.75"><img src="assets/img/csa-moon.webp" width="1049" height="1399" loading="lazy" alt="Aboud, arms crossed and wearing his badge, in front of a lit display of the Moon above the Earth, between two flags." data-i18n-attrs="alt:exp.csa2alt"></a>
-            </div>
-            <figcaption data-i18n="exp.csaCap">At the Canadian Space Agency, 2026.</figcaption>
-          </figure>
-        </li>
-        <li>
-          <span class="when" data-i18n="exp.w2when">Apr 2025 – May 2026</span>
-          <p><strong><a href="https://frontrow.ventures/team/">Front Row Ventures</a></strong> <span data-i18n="exp.w2role">Investment Associate</span><small data-i18n="exp.w2note">National VC fellowship with under 15% acceptance. Evaluated 50+ startups.</small></p>
-        </li>
-        <li>
-          <span class="when" data-i18n="exp.w3when">May – Aug 2025</span>
-          <p><strong>Aircraft Systems Lab, Concordia</strong> <span data-i18n="exp.w3role">Research Intern, NSERC USRA</span><small data-i18n="exp.w3note">Hydrogen aviation dashboard and life cycle assessment sensitivity analysis.</small></p>
-        </li>
-        <li>
-          <span class="when" data-i18n="exp.w4when">May 2023 – Jan 2025</span>
-          <p><strong>Vima Technology</strong> <span data-i18n="exp.w4role">Project Management Intern</span><small data-i18n="exp.w4note">Managed three ML engineers on diagnostic software. $80K in credits and funding.</small></p>
-        </li>
-        <li>
-          <span class="when" data-i18n="exp.w5when">Sep 2022 – Dec 2023</span>
-          <p><strong>Quantolio</strong> <span data-i18n="exp.w5role">Research Analyst</span><small data-i18n="exp.w5note">AI-based model predictive control for HVAC, with ÉTS. Six-figure funding.</small></p>
-        </li>
-      </ul>
+<style>
+.exp{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px var(--gut);padding:0 var(--gut) clamp(48px,7vw,96px)}
+.exp h3{font-size:22px;margin:34px 0 6px}.exp h3:first-child{margin-top:0}
+.ledger li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 18px;padding:13px 0;border-top:1px solid var(--rule)}
+.ledger .when{color:var(--steel);font-variant-numeric:tabular-nums;font-size:15.5px}.ledger strong{font-family:var(--display);font-weight:600;display:block}
+.exp-ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-self:start;position:sticky;top:76px}.exp-ph img{border-radius:3px;width:100%;height:auto}
+.exp-ph figcaption{grid-column:1/-1;color:var(--steel);font-size:15px}
+@media(max-width:900px){.exp{grid-template-columns:minmax(0,1fr)}.exp-ph{position:static}}@media(max-width:520px){.ledger li{grid-template-columns:minmax(0,1fr)}}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px var(--gut);padding:clamp(36px,5vw,72px) var(--gut)}
+.about p + p{margin-top:14px}.about .lede{font-size:clamp(21px,2.1vw,30px);line-height:1.3;font-family:var(--display);font-weight:500}
+.next{border-top:1px solid var(--ink);padding-top:18px}.next h3{font-size:clamp(24px,2.4vw,36px);margin-bottom:10px}
+.next .links a:first-child{background:var(--flight);padding:9px 16px;border-radius:999px;text-decoration:none}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+.foot{position:relative;overflow:hidden;background:var(--ink);color:var(--on-dark);padding:clamp(120px,22vw,320px) var(--gut) 28px;margin-top:clamp(48px,7vw,96px)}
+.foot>img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;object-position:50% 70%}
+.foot::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(9,13,20,.15),rgba(9,13,20,.42) 45%,rgba(9,13,20,.88))}
+.foot>*:not(img){position:relative;z-index:2}.foot>.credit{position:absolute;top:12px;bottom:auto}
+.foot .mail{font:600 clamp(26px,5.2vw,84px)/1 var(--display);letter-spacing:-.03em;overflow-wrap:anywhere}.foot .mail a{text-decoration:none}
+.foot .links{margin-top:26px}.foot small{display:block;margin-top:48px;color:#9AA5AF;font-size:14px;max-width:44em}
+</style>
+<header class="chapter chapter-photo chapter-dark"><img data-par=".1" src="assets/img/bands/iss.jpg" srcset="assets/img/bands/iss-1200.jpg 1200w, assets/img/bands/iss.jpg 2400w" sizes="100vw" alt="" loading="lazy"><a class="credit" href="https://unsplash.com/photos/wAkLQnT2TC0">International Space Station. NASA, via Unsplash</a><h2 id="experience">Experience</h2></header>
+<section class="exp" aria-labelledby="experience"><div><ul class="ledger"><li><span class="when" data-i18n="exp.w1when">Jan – Dec 2026</span><p><strong><a data-i18n="exp.w1org" data-i18n-attrs="href:exp.w1url" href="https://www.asc-csa.gc.ca/eng/">Canadian Space Agency</a></strong> <span data-i18n="exp.w1role">Program Integration Intern</span></p></li><li><span class="when" data-i18n="exp.w2when">Apr 2025 – May 2026</span><p><strong><a href="https://frontrow.ventures/team/">Front Row Ventures</a></strong> <span data-i18n="exp.w2role">Investment Associate</span></p></li><li><span class="when" data-i18n="exp.w3when">May – Aug 2025</span><p><strong>Aircraft Systems Lab, Concordia</strong> <span data-i18n="exp.w3role">Research Intern, NSERC USRA</span></p></li><li><span class="when" data-i18n="exp.w4when">May 2023 – Jan 2025</span><p><strong>Vima Technology</strong> <span data-i18n="exp.w4role">Project Management Intern</span></p></li><li><span class="when" data-i18n="exp.w5when">Sep 2022 – Dec 2023</span><p><strong>Quantolio</strong> <span data-i18n="exp.w5role">Research Analyst</span></p></li></ul><h3 data-i18n="exp.eduH">Education</h3><ul class="ledger"><li><span class="when" data-i18n="exp.e1when">Class of 2028</span><p><strong data-i18n="exp.e1">B.Eng Aerospace Engineering</strong> <span data-i18n="exp.e1org">Concordia University</span></p></li><li><span class="when" data-i18n="exp.e2when">Aug – Dec 2025</span><p><strong data-i18n="exp.e2">Exchange</strong> <span data-i18n="exp.e2org">National University of Singapore</span></p></li><li><span class="when">2019 – 2021</span><p><strong data-i18n="exp.e3">Pre-Medical Sciences diploma</strong> <span>Université de Moncton</span></p></li></ul><h3 data-i18n="exp.recH">Recognition</h3><ul class="ledger"><li><span class="when" data-i18n="exp.r1p">1st place</span><p><strong data-i18n="exp.r1">Concordia ECA consulting competition</strong></p></li><li><span class="when" data-i18n="exp.r2p">2nd place</span><p><strong>KPMG Ace the Case</strong></p></li><li><span class="when" data-i18n="exp.r3p">3rd place</span><p><strong>Tecsys x IISE</strong></p></li><li><span class="when" data-i18n="exp.r4p">Top 32 of 800</span><p><strong>Deloitte DC3</strong></p></li><li><span class="when" data-i18n="exp.r5p">Winner, 2025</span><p><strong data-i18n="exp.r5">Canadian Nuclear Association essay</strong></p></li></ul></div>
+<figure class="exp-ph"><img src="assets/img/csa-welcome.webp" width="1049" height="1399" alt="Aboud, wearing his badge, in front of a wall that reads Bienvenue and Welcome at the Canadian Space Agency." loading=lazy><img src="assets/img/csa-moon.webp" width="1049" height="1399" alt="Aboud, arms crossed and wearing his badge, in front of a lit display of the Moon above the Earth, between two flags." loading=lazy><figcaption data-i18n="exp.csaCap">At the Canadian Space Agency, 2026.</figcaption></figure></section>
 
-      <div class="twin">
-        <div>
-          <h3 class="minor-h" data-i18n="exp.eduH">Education</h3>
-          <ul class="ledger ledger-tight">
-            <li class="has-logo">
-              <span class="logo"><img src="assets/img/logo-concordia.webp" width="800" height="255" loading="lazy" alt=""></span>
-              <span class="when" data-i18n="exp.e1when">Class of 2028</span>
-              <p><strong data-i18n="exp.e1">B.Eng Aerospace Engineering</strong> <span data-i18n="exp.e1org">Concordia University</span><small data-i18n="exp.e1note">GPA 3.7 / 4.3, Dean’s List.</small></p>
-            </li>
-            <li class="has-logo">
-              <span class="logo"><img src="assets/img/logo-nus.webp" width="549" height="283" loading="lazy" alt=""></span>
-              <span class="when" data-i18n="exp.e2when">Aug – Dec 2025</span>
-              <p><strong data-i18n="exp.e2">Exchange</strong> <span data-i18n="exp.e2org">National University of Singapore</span><small data-i18n="exp.e2note">Included orbit simulation work in FreeFlyer.</small></p>
-              <figure class="strip" data-zoom>
-                <div class="strip-row">
-                  <a href="assets/img/nus-campus.webp" data-w="1600" data-h="1201" style="flex:1.332"><img src="assets/img/nus-campus.webp" width="1600" height="1201" loading="lazy" alt="Aboud sitting in front of a large sign that reads NUS, The best campus life, at the National University of Singapore." data-i18n-attrs="alt:exp.nus1alt"></a>
-                  <a href="assets/img/singapore-marina-night.webp" data-w="1049" data-h="1399" style="flex:.75"><img src="assets/img/singapore-marina-night.webp" width="1049" height="1399" loading="lazy" alt="Marina Bay Sands and the Singapore waterfront at night." data-i18n-attrs="alt:exp.nus2alt"></a>
-                  <a href="assets/img/singapore-ride.webp" data-w="1600" data-h="1201" style="flex:1.332"><img src="assets/img/singapore-ride.webp" width="1600" height="1201" loading="lazy" alt="Selfie of Aboud in a cycling cap on a bike ride along Marina Bay, his bike on the left." data-i18n-attrs="alt:exp.nus3alt"></a>
-                </div>
-                <figcaption data-i18n="exp.nusCap">Exchange semester at NUS, Aug–Dec 2025.</figcaption>
-              </figure>
-            </li>
-            <li class="has-logo">
-              <span class="logo"><img src="assets/img/logo-moncton.webp" width="697" height="400" loading="lazy" alt=""></span>
-              <span class="when">2019 – 2021</span>
-              <p><strong data-i18n="exp.e3">Pre-Medical Sciences diploma</strong> <span>Université de Moncton</span><small data-i18n="exp.e3note">GPA 4.06 / 4.3.</small></p>
-            </li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="minor-h" data-i18n="exp.recH">Recognition</h3>
-          <ul class="awards">
-            <li><span data-i18n="exp.r1">Concordia ECA consulting competition</span> <b data-i18n="exp.r1p">1st place</b></li>
-            <li><span>KPMG Ace the Case</span> <b data-i18n="exp.r2p">2nd place</b></li>
-            <li><span>Tecsys x IISE</span> <b data-i18n="exp.r3p">3rd place</b></li>
-            <li><span>Deloitte DC3</span> <b data-i18n="exp.r4p">Top 32 of 800</b></li>
-            <li><span data-i18n="exp.r5">Canadian Nuclear Association essay</span> <b data-i18n="exp.r5p">Winner, 2025</b></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<header class="chapter chapter-photo"><img data-par=".1" src="assets/img/bands/swim.jpg" srcset="assets/img/bands/swim-1200.jpg 1200w, assets/img/bands/swim.jpg 2400w" sizes="100vw" alt="Swim start of Ironman 70.3 Langkawi, with Aboud wading out in a white cap." loading="lazy"><h2 id="about">About</h2></header>
+<section class="about" aria-labelledby="about"><div><p class="lede" data-i18n="about.p1">I study aerospace engineering at Concordia University in Montreal and graduate in 2028. Most of what I make is either software someone can install or hardware that has to pass a test.</p><p data-i18n="about.p2">Before engineering I completed a pre-medical sciences diploma at Université de Moncton. I work in English and French.</p><p data-i18n="about.p3">Away from the desk I have summited Kilimanjaro, finished two Ironman 70.3 races and toured Taiwan by bike. I am working through ground school for a private pilot licence.</p></div>
+<div class="next"><h3 data-i18n="about.nextH">Next: 24 km across a frozen lake</h3><p data-i18n="about.next">On 20 February 2027 I am running 24 km across the frozen Lac Saint-Jean at Courses CRYO with Team Atlas. The race raises money for Sur la pointe des pieds, a foundation that takes young people aged 14 to 39 with cancer on free therapeutic adventure expeditions. Our goal is $1,500, and 100% of donations go to the foundation.</p><p class="links"><a class="btn ext" data-i18n="about.nextTeam" href="https://www.zeffy.com/fr-CA/team/atlas-2">Support Team Atlas</a><a class="ext" data-i18n="about.nextMine" href="https://www.zeffy.com/fr-CA/fundraising/abboud-beroual-2">My fundraising page</a></p></div></section>
+<div class="reel-wrap"><ul class="reel" tabindex="0" aria-label="Pictures: racing and the exchange in Singapore"><li><img src="assets/img/ironman-run.jpg" srcset="assets/img/ironman-run-800.jpg 521w, assets/img/ironman-run.jpg 1043w" sizes="(max-width:700px) 90vw, 50vw" width="1043" height="1600" alt="Aboud running down the red finish carpet at an Ironman 70.3 race." loading=lazy></li><li><img src="assets/img/singapore-ride.webp" width="1600" height="1201" alt="Selfie of Aboud in a cycling cap on a bike ride along Marina Bay, his bike on the left." loading=lazy></li><li><img src="assets/img/nus-campus.webp" width="1600" height="1201" alt="Aboud sitting in front of a large sign that reads NUS, The best campus life, at the National University of Singapore." loading=lazy></li></ul><div class="reel-ctl"><button type="button" class="prev" aria-label="Previous picture">&#8592;</button><button type="button" class="next" aria-label="Next picture">&#8594;</button></div></div>
 
-<!-- ================================================================
-     About
-     ================================================================ -->
-<div class="band band-photo band-swim" role="img" aria-label="Swim start of Ironman 70.3 Langkawi, with Aboud wading out in a white cap." data-i18n-attrs="aria-label:band.swimAlt">
-  <p class="band-credit" data-i18n="band.swim">Ironman 70.3 Langkawi, the swim start.</p>
-</div>
-<section class="section section-after-band" id="about" aria-labelledby="about-h">
-  <div class="wrap split">
-    <h2 class="section-h" id="about-h" data-i18n="about.h">About</h2>
-    <div class="about">
-      <div class="about-text">
-        <p class="lede" data-i18n="about.p1">I study aerospace engineering at Concordia University in Montreal and graduate in 2028. Most of what I make is either software someone can install or hardware that has to pass a test.</p>
-        <p data-i18n="about.p2">Before engineering I completed a pre-medical sciences diploma at Université de Moncton. I work in English and French.</p>
-        <p data-i18n="about.p3">Away from the desk I have summited Kilimanjaro, finished two Ironman 70.3 races and toured Taiwan by bike. I am working through ground school for a private pilot licence.</p>
+<footer class="foot" id="contact"><img data-par=".1" src="assets/img/bands/ridges.jpg" srcset="assets/img/bands/ridges-1200.jpg 1200w, assets/img/bands/ridges.jpg 2400w" sizes="100vw" alt="" loading="lazy"><a class="credit" href="https://unsplash.com/photos/Z2720kCJg6I">Alpstein ridges at dusk. Photo by Pascal Debrunner on Unsplash</a><p class="mail"><a href="mailto:abboudberoual@gmail.com">abboudberoual@gmail.com</a></p>
+<p class="links"><a href="assets/Aboud_Beroual_Resume.pdf">Resume (PDF)</a><a href="https://github.com/abboudberoual" rel="me">GitHub</a><a href="https://www.linkedin.com/in/aboudberoual/" rel="me">LinkedIn</a></p>
+<small>Montreal, Quebec.</small></footer>
 
-        <div class="about-next">
-          <h3 data-i18n="about.nextH">Next: 24 km across a frozen lake</h3>
-          <p data-i18n="about.next">On 20 February 2027 I am running 24 km across the frozen Lac Saint-Jean at Courses CRYO with Team Atlas. The race raises money for Sur la pointe des pieds, a foundation that takes young people aged 14 to 39 with cancer on free therapeutic adventure expeditions. Our goal is $1,500, and 100% of donations go to the foundation.</p>
-          <p class="actions">
-            <a class="btn ext" href="https://www.zeffy.com/fr-CA/team/atlas-2" data-i18n="about.nextTeam">Support Team Atlas</a>
-            <a class="ext" href="https://www.zeffy.com/fr-CA/fundraising/abboud-beroual-2" data-i18n="about.nextMine">My fundraising page</a>
-          </p>
-        </div>
-      </div>
-      <figure class="about-photo">
-        <img src="assets/img/ironman-run-800.jpg" srcset="assets/img/ironman-run-800.jpg 521w, assets/img/ironman-run.jpg 1043w" sizes="(max-width: 820px) 60vw, 260px" width="1043" height="1600" loading="lazy" alt="Aboud running down the red finish carpet at an Ironman 70.3 race." data-i18n-attrs="alt:about.photoAlt">
-        <figcaption data-i18n="about.photoCap">Ironman 70.3 Langkawi, the run finish.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-</main>
-
-<!-- ================================================================
-     Contact
-     ================================================================ -->
-<footer class="foot" id="contact">
-  <div class="wrap split">
-    <h2 class="section-h" data-i18n="contact.h">Contact</h2>
-    <div>
-      <p class="foot-mail"><a href="mailto:abboudberoual@gmail.com">abboudberoual@gmail.com</a></p>
-      <p class="actions">
-        <a data-ico="download" href="assets/Aboud_Beroual_Resume.pdf" data-i18n="hero.resume">Resume (PDF)</a>
-        <a data-ico="github" href="https://github.com/abboudberoual" rel="me">GitHub</a>
-        <a data-ico="linkedin" href="https://www.linkedin.com/in/aboudberoual/" rel="me">LinkedIn</a>
-      </p>
-      <p class="foot-note"><span data-i18n="contact.place">Montreal, Quebec</span> <span data-i18n="contact.updated">Last updated <time datetime="2026-11">Nov 2026</time></span></p>
-    </div>
-  </div>
-</footer>
-</div>
-</div>
-
-<script src="assets/js/i18n.js" defer></script>
-<script src="assets/js/site.js" defer></script>
-</body>
-</html>
+<script>
+(function(){
+var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches,$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var top=document.getElementById("top"),lastY=0,seq=document.querySelector(".seq"),N=$$(".seq-ph li").length,cur=0,
+ sets=[$$(".seq-ph li"),$$(".seq-cap li"),$$(".ticks li")],count=document.getElementById("seq-i"),pars=$$("[data-par]"),ticking=false;
+function seqTotal(){return seq.offsetHeight-innerHeight;}
+function frame(){ticking=false;var y=scrollY;
+ top.classList.toggle("solid",y>innerHeight*.7);top.classList.toggle("away",y>lastY&&y>innerHeight);lastY=y;
+ if(seq.hidden)return;var r=seq.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/seqTotal())),i=Math.min(N-1,Math.floor(p*N));
+ if(r.top<innerHeight&&r.bottom>0&&r.top<=0)top.classList.add("away");
+ if(i!==cur){sets.forEach(function(s){s[cur].classList.remove("on");s[i].classList.add("on");});cur=i;count.textContent=i+1;}
+ if(!reduce)pars.forEach(function(el){var b=el.parentNode.getBoundingClientRect();if(b.bottom<-200||b.top>innerHeight+200)return;
+  var d=(b.top+b.height/2-innerHeight/2)*parseFloat(el.dataset.par);el.style.transform="translate3d(0,"+(-d).toFixed(1)+"px,0)";});}
+addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(frame);}},{passive:true});addEventListener("resize",frame);frame();
+var ob=document.getElementById("build-open"),cb=document.getElementById("seq-close");
+ob.addEventListener("click",function(){seq.hidden=false;ob.setAttribute("aria-expanded","true");frame();scrollTo({top:seq.getBoundingClientRect().top+scrollY,behavior:reduce?"auto":"smooth"});});
+cb.addEventListener("click",function(){seq.hidden=true;ob.setAttribute("aria-expanded","false");var l=document.getElementById("l1-rocket");scrollTo({top:l.getBoundingClientRect().top+scrollY-20,behavior:"auto"});ob.focus({preventScroll:true});});
+$$(".ticks button").forEach(function(b,i){b.addEventListener("click",function(){scrollTo({top:seq.getBoundingClientRect().top+scrollY+(i+.5)/N*seqTotal(),behavior:reduce?"auto":"smooth"});});});
+var prog=document.getElementById("prog"),pl=$$("a",prog),pt=pl.map(function(a){var el=document.getElementById(a.getAttribute("href").slice(1));return el.closest("header")||el;}),pcur=-1;
+function progUpd(){var y=innerHeight*.42,c=-1;pt.forEach(function(el,i){if(el.getBoundingClientRect().top<=y)c=i;});
+ if(c!==pcur){pl.forEach(function(a,i){a.classList.toggle("on",i===c);a.classList.toggle("done",i<c);if(i===c)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");});pcur=c;}
+ var sr=seq.getBoundingClientRect(),inSeq=!seq.hidden&&sr.top<innerHeight*.5&&sr.bottom>innerHeight*.5;
+ prog.classList.toggle("off",scrollY<innerHeight*.6||inSeq);}
+addEventListener("scroll",function(){requestAnimationFrame(progUpd);},{passive:true});addEventListener("resize",progUpd);progUpd();
+$$(".reel-wrap").forEach(function(w){var reel=w.querySelector(".reel"),pv=w.querySelector(".prev"),nx=w.querySelector(".next");if(!pv)return;
+ function upd(){pv.disabled=reel.scrollLeft<4;nx.disabled=reel.scrollLeft+reel.clientWidth>reel.scrollWidth-4;}
+ pv.addEventListener("click",function(){reel.scrollBy({left:-reel.clientWidth*.8,behavior:reduce?"auto":"smooth"});});
+ nx.addEventListener("click",function(){reel.scrollBy({left:reel.clientWidth*.8,behavior:reduce?"auto":"smooth"});});
+ reel.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);addEventListener("load",upd);upd();
+ var down=false,sx=0,sl=0,moved=false;
+ reel.addEventListener("pointerdown",function(e){if(e.pointerType!=="mouse")return;down=true;moved=false;sx=e.clientX;sl=reel.scrollLeft;});
+ addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;reel.style.scrollSnapType="none";reel.scrollLeft=sl-dx;}});
+ addEventListener("pointerup",function(){if(down){down=false;reel.style.scrollSnapType="";}});
+ reel.addEventListener("dragstart",function(e){e.preventDefault();});});
+var bgs=$$("video.bg");bgs.forEach(function(v){v.src=innerWidth<900?v.dataset.srcSmall:v.dataset.src;});
+if(!reduce&&"IntersectionObserver" in window){var bio=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:0});bgs.forEach(function(v){v.preload="auto";bio.observe(v);});}
+var vids=$$("video:not(.bg)");
+if(reduce||!("IntersectionObserver" in window)){vids.forEach(function(v){v.controls=true;});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.intersectionRatio>.55){var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true;});}else v.pause();});},{threshold:[0,.55,1]});
+ vids.forEach(function(v){io.observe(v);});}
+})();
+</script></body></html>

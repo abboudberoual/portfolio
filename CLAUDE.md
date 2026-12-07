@@ -1,5 +1,18 @@
 # Aboud Beroual – portfolio (notes for Claude Code)
 
+> **Dec 7, 2026: redesign live.** `index.html` is now a self-contained page (its CSS and JS are
+> inline; it no longer uses `assets/css/site.css`, `assets/js/site.js` or `assets/js/i18n.js`).
+> It is English only and light only for now; French and dark theme are to be restored. Edit
+> `index.html` directly. The previous version is kept at the git tag `pre-redesign-2026-12-07`
+> (restore with `git checkout pre-redesign-2026-12-07 -- index.html`).
+> What changed: full-width chapter openers (own photos, a looping engine video for Hardware,
+> credited Unsplash/NASA images for Software, Experience and the footer), a filmstrip of real
+> pictures per project, the L1 build as an opt-in scroll sequence, a right-edge "where you are"
+> tick rail, alternating project bands, tech-stack logo chips (a 41-icon Simple Icons subset in
+> `assets/fonts/si-subset.woff2`) and "More details" toggles. The sections below describe the
+> previous version; their content rules (facts, privacy, voice, no placeholders) still apply.
+> No impact numbers for the Canadian Space Agency role (owner's request, Dec 2026).
+
 A one-page personal engineering portfolio. Static, no build step, no dependencies.
 Live at **https://abboudberoual.github.io/portfolio/** (GitHub Pages project site, so the
 page lives under `/portfolio/`: **every URL in the site must be relative**, never start with `/`).

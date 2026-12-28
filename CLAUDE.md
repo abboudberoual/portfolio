@@ -37,7 +37,6 @@ assets/img/             Photos, print time-lapse (mp4 + poster), Lectern screens
                         - exchange photos: nus-campus, singapore-marina-night, singapore-ride;
                         - CSA photos: csa-welcome, csa-moon.
 assets/favicon.svg      Tab icon (flight arc with the apogee dot).
-assets/Aboud_Beroual_Resume.pdf
 .nojekyll               Tells GitHub Pages to serve files as they are.
 README.md               Short guide for humans.
 ```

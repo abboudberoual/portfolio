@@ -13,7 +13,6 @@ assets/js/site.js       language and theme switches, photo viewer, build slider,
 assets/img/             photos, the print time-lapse, Lectern screenshots, figures made by
                         the projects' own code, school logos
 assets/favicon.svg      browser tab icon
-assets/Aboud_Beroual_Resume.pdf
 CLAUDE.md               rules and file map for Claude Code sessions
 .nojekyll               tells GitHub Pages to serve the files as they are
 ```

@@ -782,7 +782,7 @@ window.I18N = {
       w3role: 'Stagiaire de recherche, BRPC du CRSNG',
       w3note: 'Tableau de bord sur l’hydrogène en aviation et analyse de sensibilité d’une analyse du cycle de vie.',
       w4when: 'Mai 2023 – janv. 2025',
-      w4role: 'Stagiaire en gestion de projet',
+      w4role: 'Stagiaire en apprentissage automatique',
       w4note: 'Gestion de trois ingénieurs en apprentissage automatique sur un logiciel de diagnostic. 80&nbsp;000&nbsp;$ en crédits et en financement.',
       w5when: 'Sept. 2022 – déc. 2023',
       w5role: 'Analyste de recherche',
